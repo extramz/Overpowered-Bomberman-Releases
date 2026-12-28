@@ -1,0 +1,12 @@
+TEMPLATE
+template
+0
+English
+en
+0
+Português (BR)
+pt
+0
+Español
+es
+0

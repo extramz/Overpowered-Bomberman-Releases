@@ -1,0 +1,3663 @@
+@POWER_BOMBERMAN_LANG_CURRENT
+
+@SECTION MAIN_MENU
+PULSA START
+Menú Principal
+Comenzar Juego
+Tienda
+Glosario
+Personalizado
+Opciones
+Salir
+Selecciona un Modo de Juego
+Modo Normal
+Modo Batalla
+Modo Puntaje
+Modo Resistencia
+Viendo la demostración
+Configurando una batalla
+
+@SECTION COMMON_VALUES
+Rojo
+Azul
+Amarillo
+Verde
+Rosa
+Cian
+Sin Equipo
+Sí
+No
+Aleatorio
+∞
+Normal
+Rápido
+Larga
+Permanente
+Solo la Primera
+Todas
+Bajo
+Predeterminado
+Alto
+Extremo
+
+@SECTION CONFIRMATION_MESSAGES
+¿Guardar la configuración de la Fase?
+¿Restaurar la configuración?\nTodas tus personalizaciones se perderán.
+¿Cambiar todos los números de Items a 0?
+¿Restaurar todas las configuraciones de Hándicap?
+¿Copiar el Hándicap de este jugador a todos los demás?
+Tienes cambios sin guardar.\n¿Los quieres descartar?
+¿Guardar las configuraciones de esta Fase?\nEsto afectará a la Batalla Local.
+¿Cargar las configuraciones de esta Fase?
+
+@SECTION STARTUP
+MOD INSPIRADO EN LA COMUNIDAD\nCreado a partir de ideas y comentarios de la comunidad.\n\nEste mod se basa en POWER BOMBERMAN.\nTodo el mérito del juego original de fans corresponde a su creador JEI\ny al equipo de desarrollo de Power Bomberman.\n\nPower Bomberman [T1]
+CREADO EN RETROBADAS
+
+@SECTION BATTLE_MENU
+Opciones de Modo de Batalla
+Batalla Rápida
+Batalla Local
+Batalla en Línea
+Desafíos
+Torneo
+[T1] humanos / [T2] CPU
+Batalla contra CPU
+[T1]/[T2] jugadores
+
+@SECTION COM_DIFFICULTY
+Selecciona Nivel de COM
+Fácil
+Normal
+Difícil
+Maestro
+
+@SECTION BATTLE_SETUP
+Tamaño de la Fase
+Tipos de Jugadores
+Elige a los Personajes
+Modo de Juego
+Tipo de Juego
+Configura la Partida
+Elige una Fase
+Ajustes Específicos
+Estándar
+Grande
+Supervivencia
+Bloques
+Ataque Aéreo
+Batalla de puntuación
+Individual
+¡Todos vs todos!
+Por Equipos
+¡Haz equipo!
+¡¡Listos!!
+Bloqueado
+Elige los Equipos
+Elige una Variante de la Fase
+Iniciar
+Confirmar
+
+@SECTION BATTLE_RULES
+Nivel de COM
+Ajusta la dificultad de los jugadores COM.
+Fácil
+Difícil
+Intenso
+Maestro
+Sets
+Define las victorias necesarias para ganar la partida.
+Tipo de juego
+Elige una batalla individual o por equipos.
+Tiempo de Batalla
+Define el límite de tiempo de cada ronda.
+Velocidad de Juego
+Ajusta la escala de velocidad del juego.
+Fija
+Agarrar al Jugador
+Define cuándo se permite cargar a otros jugadores.
+Pre-Prisa
+Siempre
+Tipo de Items
+Configura qué objetos resisten el fuego.
+Todos Inflamables
+Maldición Ignífuga
+Todos Ignífugos
+Esparcir objetos
+Activa o desactiva la dispersión de objetos.
+Sin traspasar bordes hasta
+Limita el paso de un borde al opuesto durante un tiempo.
+Alcance del guante
+Ajusta la distancia de lanzamiento del guante.
+Soltar objetos al aturdirse
+Define cuántos objetos se sueltan al aturdirse.
+Minijuego
+
+@SECTION BATTLE_RULES_LIFE
+Tipo de vida
+Elige el sistema clásico de corazones o la barra de salud.
+Clásica
+Barra de salud
+Máximo de corazones
+Limita la cantidad de corazones.
+Invencibilidad tras recibir daño
+Define el tiempo de invencibilidad tras recibir daño.
+Protección de Louie
+Permite que Louie proteja al jugador del daño.
+Protección de disfraz
+Permite que el disfraz proteja al jugador del daño.
+Salud máxima
+Define el límite máximo de salud.
+Salud inicial
+Define la salud al comenzar la ronda.
+Daño
+Ajusta el nivel de daño en el modo de salud.
+Regeneración
+Configura la velocidad de regeneración de salud.
+Retraso de regeneración
+Ajusta el retraso antes de regenerar salud.
+Curación máxima
+Limita la curación máxima.
+
+@SECTION BATTLE_RULES_HURRY_UP
+Muerte Súbita
+Configura el modo de muerte súbita.
+Caótica
+Tiempo de Prisa
+Define cuándo comienza Hurry Up.
+Prisa Termina en
+Define cuándo termina la caída de bloques de prisa.
+Bloques de presión
+Elige si los bloques de presión causan daño o muerte instantánea.
+Daño
+Muerte instantánea
+Tamaño zona final
+Define el tamaño de la zona final libre de bloques.
+Forma zona final
+Elige la forma de la zona final.
+Rectángulo
+Círculo
+Rombo
+Cruz
+ESPIRAL
+LÍNEAS
+ARRIBA/ABAJO
+ANILLOS
+SERPIENTE
+SERPIENTE-V
+ESQUINAS
+DIAGONAL
+ESTRECHAR
+CUADRO
+ONDA ESQUINAS
+DOBLE DIAGONAL
+CAÓTICO
+ALEATORIO
+CRUZ
+CUADRANTES
+CREMALLERA
+RELOJ DE ARENA
+ONDA ZIGZAG
+ROMBO
+
+@SECTION BATTLE_RULES_REVENGE
+Venganza
+Configura el modo de venganza de jugadores eliminados.
+Súper
+Híper
+Tipo de Venganza
+Elige el tipo de bomba de venganza.
+Rápida
+Resaltada
+Resbaladiza
+Potente
+Bloqueo de venganza
+Ajusta el tiempo de bloqueo de la venganza.
+Recarga
+Ajusta el tiempo de recarga de la bomba de venganza.
+Alcance de fuego
+Define el alcance del fuego de venganza.
+
+@SECTION BATTLE_RULES_BOMBS
+Reglas de las bombas
+Configura la mecha y el comportamiento de las explosiones.
+Tiempo de Bomba
+Ajusta el tiempo de la mecha antes de explotar.
+Tipo de Explosión
+Elige cómo se propaga el fuego de las bombas.
+Dinámica
+El fuego avanza por etapas con propagación dinámica.
+Expansiva
+El fuego se expande por etapas; el ritmo depende del estilo de movimiento.
+Instantánea
+El fuego se propaga sin retraso entre casillas.
+Duración del fuego
+Ajusta cuánto tiempo permanece activo el fuego.
+Tiempo de desaparición
+Ajusta el tiempo de desaparición del fuego.
+
+@SECTION BATTLE_RULES_BOMB_INTERACTIONS
+Interacciones de bombas
+Configura las interacciones entre bombas y jugadores.
+Bombas especiales
+Define cuántas bombas pueden usar el tipo especial.
+Mientras te cargan
+Define qué sucede con la mecha mientras te cargan.
+Reiniciar mecha
+Pausar mecha
+Soltar al explotar
+Mientras eres invencible
+Configura el comportamiento de las bombas durante la invencibilidad.
+Sin Truco de Llamas
+Bombas Dominó
+Activa o desactiva las interacciones de bombas en dominó.
+Noqueo de Bomba
+Configura el noqueo causado por las bombas.
+Solo bombas de poder
+Letal
+
+@SECTION BATTLE_RULES_SKULL
+Maldición
+Elige cómo se transmite una maldición entre jugadores.
+Invasiva
+Contagiable
+Duración de Maldición
+Define cuánto dura una maldición.
+Acumulación
+Define si las nuevas maldiciones reemplazan o se acumulan.
+Reemplazar
+La nueva maldición sustituye a las anteriores.
+Acumular
+Pueden coexistir varias maldiciones con tiempos independientes.
+Efectos
+Selecciona los efectos de calavera disponibles.
+Velocidad inestable
+Fuego reducido
+Mecha corta
+Mecha larga
+Sin bombas
+Bombas automáticas
+
+@SECTION BATTLE_RULES_BASIC_STATS
+Estadísticas básicas al máximo
+Configura los límites básicos de mejoras.
+Máx. de bombas
+Limita la cantidad de bombas que se pueden colocar.
+Alcance máx. de fuego
+Limita el alcance máximo del fuego.
+Velocidad Máxima
+Limita la velocidad máxima de movimiento.
+
+@SECTION BATTLE_RULES_MOVESET
+Movimientos
+Configura el estilo de movimiento del jugador.
+Precisión subpíxel
+Ajusta la precisión de la posición subpíxel.
+Flotante nativo
+Giro en esquinas / Deslizamiento automático
+Ajusta la ayuda al girar en las esquinas.
+Estricto
+Leve
+Estándar
+Fuerte
+Agresivo
+Anchura de colisión
+Ajusta el ancho de la zona de colisión.
+Margen de giro
+Ajusta el margen para realizar giros.
+Curva de velocidad
+Elige la curva de velocidad de movimiento.
+Power Bomberman
+Super Bomberman 1
+Super Bomberman 2
+Super Bomberman 3
+Super Bomberman 4
+Super Bomberman 5
+Personalizado
+
+@SECTION BATTLE_HANDICAP
+Hándicap
+Elige el Hándicap
+Copiar Hándicap
+Vida de hándicap al revivir
+Sín Corazón Extra
+Reciclar corazones
+
+@SECTION BATTLE_ITEMS
+Items
+Elige los Items
+Información del objeto
+No hay descripción disponible para este objeto.
+Cantidad: [T1]
+Total: [T1]/[T2]
+Debug ON
+Sin límite
+(Restringido)
+Debug OFF
+
+@SECTION BATTLE_LOUIES
+Louies
+Elige a los Louies
+Mínimo de Louies
+Número mínimo de huevos de Louie que pueden aparecer en la fase.
+El menor número de huevos\nque aparecerán en los Bloques blandos.
+Máximo de Louies
+Número máximo de huevos de Louie que pueden aparecer en la fase.
+El mayor número de huevos\nque aparecerán en los Bloques blandos.
+
+@SECTION BATTLE_MUSIC
+Música
+Elige la Música
+Música Aleatoria
+
+@SECTION BATTLE_PRESETS
+Presets de batalla
+Configuración completa
+Una opción
+Opción
+Guardar nuevo preset
+Sin espacios disponibles
+Guardado
+Cargado
+Eliminado
+Cancelado
+Nombre del preset
+¿Sobrescribir este preset?
+¿Eliminar este preset?
+No hay presets guardados
+Nivel CPU
+Batalla por equipos
+Victorias
+Tiempo de ronda
+Muerte súbita
+Revenge Bomber
+Fusible y efectos
+Interacciones de bombas
+Movimiento
+Vida y salud
+Calavera
+Protección de ítems
+Transportar jugadores
+Velocidad
+Límites de mejoras
+Dispersión de ítems
+Guante y presión
+Bonificación
+Spawns y Rotation
+Ítems del mapa
+Louies
+Música de batalla
+Guardar nuevo Custom
+
+@SECTION BATTLE_SPAWNS
+Fase Estándar
+Fase Grande
+Rotación
+Rotación
+Intercambiable
+En Todas Partes
+Centro
+Esquinas
+Bordes
+Cruz
+Anillo
+Cuadrantes
+Compacto
+Vista previa del diseño
+Predeterminado: [T1]
+[T1] casillas
+
+@SECTION TURBO_MODE
+Inventario
+TURBO - INVENTARIO
+FASE: [T1]    VIDAS: [T2]
+TIEMPO: [T1]s    PUNTOS: [T2]
+BOMBAS: [T1]/[T2]  FUEGO: [T3]/[T4]  PATÍN: [T5]/[T6]
+JUGADOR NO DISPONIBLE
+Objetos
+Efectos
+Ninguno actualmente
+[T1] en total
+Objeto #[T1]
+BONUS
+ x
+MAX. [T1] +1
+BOMBAS
+FUEGO
+PATINES
+MAXIMO ALCANZADO
+Estadísticas
+BOMBAS: [T1]/[T2]
+FUEGO: [T1]/[T2]
+PATÍN: [T1]/[T2]
+
+@SECTION FOOTERS
+[B^][Bv] Elegir [BA] Confirmar
+[B^][Bv] Elegir [BA] Confirmar [BB] Regresar
+[BA] Confirmar   [B<][B^][Bv][B>] Mover   [BT] Cambiar
+[B^][Bv][B<][B>] Elegir [BA] Confirmar [BB] Regresar
+[B<][B>] Elegir [BA] Confirmar [BB] Regresar
+[B<][B>] Elegir [BA] Confirmar [BB] Regresar[BC] Aleatorio
+[B^][Bv][B<][B>] Elegir [BA]/[BS] Confirmar [BB] Volver\n[BA] Variantes [BC] Aleatorio [BD] Favorito [BL]/[BR] Paleta
+[BA] Confirmar [BB] Regresar
+[B^][Bv] Elegir   [BA] Confirmar   [BB] Volver\n[BC] Guardar ajustes   [BD] Restablecer
+[BC] -1  [BA] +1  [BB] Iniciar  [BT] Info. del objeto\n[BL] Poner a 0  [BR] Completar restantes  [BD] Borrar todos los objetos
+[B^][Bv][B<][B>] Elegir [BS] Confirmar [BA] Activar [BB] Cancelar
+[B^][Bv] Jugador  [B<][B>] Sección  [BC] -1  [BA] +1/Elegir\n[BL] Copiar  [BD] Borrar todo  [BS] Guardar  [BB] Volver
+[B^][Bv] Jugador  [BA] Pegar  [BB]/[BL] Cancelar\n[BD] Copiar a todos  [BS] Finalizar copia
+[B^][Bv][B<][B>] Objeto  [BC] -1  [BA] +1\n[BB] Volver
+[B^][Bv][B<][B>] Louie  [BC] Anterior  [BA] Elegir\n[BB] Volver
+Canciones elegidas: [T1]/[T2]\n[B^][Bv] Elegir [BS] Confirmar [BA] Activar [BB] Regresar [BC] Reproducir/Detener
+[BA] Siguiente Ronda [BB] Cancelar Partida [BC] Tabla de Marcadores
+[BA] Terminar Partida [BC] Tabla de Marcadores
+[BA] OK
+[B^][Bv] Desplazar [BA] OK
+[B^][Bv] Elegir [B<][B>] Cambiar [BB] Regresar
+[B^][Bv][B<][B>] Elegir [BA] Cambiar Controles\n[BC]+[BD] Eliminar Jugador [BB] Regresar
+[BA] Unirse/Confirmar [BB] Regresar
+Presiona Enter para confirmar o Escape para cancelar
+[B^][Bv] Elegir [BA] Confirmar [BB] Regresar [BC] Eliminar
+[B^][Bv] Elegir [BA] Cambiar [BB] Eliminar
+Presiona Enter para confirmar o Escape para cancelar\nDéjalo en blanco por si no quieres poner clave
+[B^][Bv] Elegir [BA] Confirmar [BC] Actualizar [BB] Regresar
+[BS] Empezar [BA] Listo [BB] Abandonar Sala [BC] Acciones
+[BA] Listo [BB] Abandonar Sala [BC] Acciones
+[B^][Bv][B<][B>] Elegir [BA] Expulsar [BB] Cancelar
+[B^][Bv][B<][B>] Elegir [BA] Cambiar de Equipo [BB] Cancelar
+[BA] Siguiente batalla [BC] Marcadores
+[BS] Empezar [BA] Listo [BC] Acciones
+[BA] Listo
+[B^][Bv] Elegir [B<][B>] Cambiar [BB] Regresar
+[B^][Bv][B<][B>] Elegir [BA] Comprar [BB] Regresar
+[B^][Bv] Elegir [B<][B>] Cambiar [BB] OK
+[B^][Bv] Elegir [BA] Cambiar [BB] OK
+Presiona la tecla que quieras usar para activar el Chat.
+[BA] Insertar Monedas [BB] Regresar
+[BS] Empezar [BA] Listo [BC] Cambiar fase [BB] Regresar
+[BA] Listo [BB] Regresar
+[BA] Cancelar
+[B^][Bv] Elegir   [BA] Confirmar   [BB] Volver\n[BC] Guardar ajustes   [BD] Cargar ajustes
+[B<][B>] Elegir  [BC] Anterior [BA] Siguiente  [Bv] Reglas\n[BS] Confirmar [BB] Regresar
+[B^][Bv] Elegir  [B<]/[BC] Anterior  [B>]/[BA] Siguiente\n[BS] Confirmar [BB] Regresar
+[B^][Bv][B<][B>] Elegir   [BL]/[BR] Paleta   [BT] Otra variante   [BB] Regresar
+Paleta
+Variante
+[B<][B>] Variante [B^][Bv]/[BL][BR] Paleta [BD] Favorito\n[BA] Aceptar [BB] Regresar
+[B^][Bv][B<][B>] Elegir   [BL]/[BR] Paleta   [BB] Regresar
+[B^][Bv] Elegir [B<][B>] Ajustar [BA] Activar/desactivar\n[BS] Aplicar [BB] Cancelar
+[BS] Empezar [BA] Listo [BC] Menú [BD] Ver ajustes [BB] Regresar\n[BL] Opciones
+[BA] Listo [BC] Menú [BD] Ver ajustes [BB] Regresar\n[BL] Opciones
+[B^][Bv][B<][B>] Explorar [BB] Regresar\nConfiguración actual: solo lectura
+[B^][Bv][B<][B>] Mover  [BL]/[BR]: Categoría  [BA] Activar\n[BB] Guardar/Regresar  [BC] Avanzado  [BD] Favorito
+[B^][Bv] Opción  [B<][B>] Cambiar  [BA] Guardar  [BB] Cancelar\n[BC] Restablecer  [BD] Predeterminado  [BL]/[BR]: Restablecer todo
+[BD]: Avanzado
+[B^][Bv][B<][B>] Elegir [BA]/[BD] Activar/desactivar [BB] Regresar
+[B^][Bv] Elegir  [B<]/[BC] Anterior  [B>]/[BA] Siguiente\n[BD] Avanzado  [BS] Confirmar [BB] Regresar
+Configura la actividad de Discord y su privacidad.
+[B^][Bv] Seleccionar  [BA] Cambiar  [BB] Volver
+[BA] Confirmar [BB] Volver [BC] Random [BD] Favorito\n[BL]/[BR] Paleta [BT] Variante [BT]+[BL]/[BR] Apariencia
+Selector de apariencias de P[T1]\n[BA] Abrir [BB] Volver
+Selector de apariencias de P[T1]\n[BL]/[BR] Paleta [BA] Guardar [BB] Volver
+[T1]\n[BA] Variante [BL]/[BR] Paleta  [BC] Restablecer [BB] Volver
+[BA] Confirmar [BB] Regresar [BT]+[BL]/[BR] Apariencias
+[T1]\n[BL]/[BR] Paleta [BB] Volver
+[T1]\n[BA] Confirmar [BB] Cancelar
+[T1]\n[BC]/[BA] Paleta [BL]/[BR] Jugador [BB] Volver
+[T1]\n[BA] Variante [BC] Restablecer [BB] Volver
+[T1]\n[BL]/[BR] Paleta  [BC] Restablecer [BB] Volver
+[T1]\n[BC] Restablecer [BB] Volver
+[T1]\n[BB] Volver
+[T1]\n[BL]/[BR] Jugador [BB] Volver
+[T1]\n[B^][Bv][B<][B>] Elegir   [BT] Otra variante   [BB] Regresar
+[T1]\n[B^][Bv][B<][B>] Elegir   [BB] Regresar
+[B<][B>] Variante [BD] Favorito\n[BA] Aceptar [BB] Regresar
+[B^][Bv]/[BL][BR] Paleta [BD] Favorito\n[BA] Aceptar [BB] Regresar
+[T1]\n[B^][Bv][B<][B>] Elegir   [BL]/[BR] Paleta   [BT] Otra variante   [BB] Regresar
+[T1]\n[B^][Bv][B<][B>] Elegir   [BL]/[BR] Paleta   [BB] Regresar
+P
+[B<][B>] Fase  [B^][Bv] Saltar 5  [BL][BR] Categoria\n[BA] Elegir  [BC] Al azar  [BD] Favorita  [BB] Volver
+[B^][Bv] Variante  [BA] Confirmar  [BB] Volver
+Añadir
+Vaciar
+Quitar
+Llenar
+Izquierda/derecha para cambiar de categoría.
+A Cargar / C Editar / D Borrar / Start Guardar / B Volver
+Select: Presets / A: Elegir / B: Volver
+Select: Presets avanzados
+A Cargar / C Renombrar / D Eliminar / Start Guardar / B Volver
+[B^][Bv] Elegir  [BA] Cargar  [BS] Guardar  [BB] Volver\n[BC] Renombrar  [BD] Eliminar
+[B^][Bv] Elegir  [BC][BA] Ajustar  [BB] Volver\n[BT] Presets
+Select: Guardar presets de esta regla
+[B^][Bv] Elegir  [B<][B>]/[BC][BA] Ajustar  [BD] Avanzado\n[BT] Presets  [BS] Confirmar  [BB] Volver
+[B^][Bv] Elegir  [B<][B>]/[BC][BA] Ajustar\n[BT] Presets  [BS] Confirmar  [BB] Volver
+[B<][B>] Panel  [BC][BA] Ajustar  [Bv] Reglas\n[BT] Presets  [BS] Confirmar  [BB] Volver
+[B^][Bv] Opción  [B<][B>]/[BC][BA] Ajustar\n[BT] Presets  [BB] Volver
+[B^][Bv] Patrón  [BA]/[BD] Activar/desactivar\n[BT] Presets  [BB] Volver
+[B^][Bv] Opción  [B<][B>] Tipo  [BA] Aplicar\n[BD] Variante  [BT] Presets  [BB] Volver
+[B^][Bv] Efecto  [B<][B>]/[BC][BA]/[BD] Alternar\n[BT] Presets  [BB] Volver
+[B^][Bv] Opción  Tiempo no disponible\n[BT] Presets  [BB] Volver
+[B^][Bv] Elegir  [BA]/[BS] Guardar nuevo\n[BT]/[BB] Volver
+[B^][Bv] Elegir  [BA] Cargar  [BS] Sobrescribir\n[BC] Renombrar  [BD] Eliminar  [BT]/[BB] Volver
+[B^][Bv] Elegir  Sin ranuras libres\n[BT]/[BB] Volver
+[B<][B>] Panel  [Bv] Reglas\n[BT] Presets  [BS] Confirmar  [BB] Volver
+[B^][Bv] Elegir  Opción bloqueada\n[BT] Presets  [BS] Confirmar  [BB] Volver
+[B^][Bv] Elegir  [BA]/[BS] Guardar nuevo\n[BB] Volver
+[B^][Bv] Elegir  [BA] Cargar  [BS] Sobrescribir\n[BC] Renombrar  [BD] Eliminar  [BB] Volver
+[B^][Bv] Elegir  Sin ranuras libres\n[BB] Volver
+[B^][Bv] Elegir  [B<]/[BC] Anterior  [B>]/[BA] Siguiente\n[BB] Regresar
+[B<][B>] Categoría  [BA] Activar/desactivar todo  [BD] Preajustes\n[Bv] Tarjetas  [BB] Volver
+[BA] Activar/desactivar [BC] Editar [BD] Favorito [BS] Finalizar texto\n[BL]/[BR] Categoría [B^][Bv][B<][B>] Mover [BB] Volver
+L/R: categorías
+B: volver
+IZQ./DER.: elegir  A: cargar  C: guardar personalizado  B: cerrar
+[B<][B>] Categoría  [BA] Activar/desactivar todo  [BD] Preajustes\n[Bv] Tarjetas  [BB] Volver
+[B<][B>] Valor  [BC] Restablecer  [BD] Predeterminado\n[BA]/[BS] Guardar  [BB] Cancelar
+C: Restablecer
+B: Volver
+[B^][Bv] Elegir  [BA] Activar/Reescanear\n[B<][B>] Copiar carpeta  [BB] Volver
+[B<][B>] Elegir  [BA] Confirmar  [BB] Menú principal
+[B^][Bv] Mover  [BA] Abrir  [BB] Volver  [BD] Explorador\n[BC] Eliminar  [BL] Renombrar  [BR] Crear mod\n[BT] Activar/desactivar  [B<][B>] Prioridad  F5: Reescanear
+[B^][Bv] Opción  [B<][B>] Prioridad\n[BA] Seleccionar  [BB] Volver  [BD] Abrir Explorador
+[B^][Bv] Evento  [BB] Volver\n[BD] Abrir Explorador  R: Reescanear
+[B^][Bv][B<][B>] Seleccionar\n[BB] Volver  [BD] Abrir Explorador
+[B^][Bv] Desplazar [BB] Regresar
+[B^][Bv] Desplazar [BA] Abrir enlace [BB] Regresar
+[B^][Bv] Elegir [B<][B>] Activar/desactivar [BD] Avanzado [BB] Regresar
+[B<][B>] Cambiar [BB] Regresar
+[BS]/Enter: ver resultados  [BC] teclado  [BB] volver
+[B^][Bv][B<][B>] Mover [BA] Abrir [BD] Buscar [BB] Volver
+[BS]/Enter Resultados [BC] Teclado [BB] Volver
+[B^][Bv] Mover [B<][B>] Ajustar [BA] Abrir [BS] Escribir [BB] Volver
+[B^][Bv][B<][B>] Mover [BA] Escribir [BS] Resultados [BB] Volver
+[BA] Cerrar  [BB] Volver
+Ctrl+Shift+F7: cerrar
+ARRIBA/ABAJO: jugador   IZQ./DER.: paleta
+L/R: jugador
+[B^][Bv] Elegir [BA] Unirse [BL] Jugadores [BR] Config. de fase\n[BD] Personalizar [BC] Actualizar [BB] Volver
+[B^][Bv] Desplazar [BL] Jugadores [BR] Config. de fase [BB] Volver
+[LEFT] Anterior     [RIGHT] Siguiente     [Esc] Cerrar
+Elegir: A    Volver: B
+Volver: B
+[BL]/[BR] PEST.  [B^]/[Bv] LISTA  [BB] MENÚ
+A: INVENTARIO  ARR/ABA: MENÚ  B: VOLVER
+[B^][Bv][B<][B>] Seleccionar\n[BC] Exportar sprites/paletas  [BD] Abrir Explorador  [BB] Volver
+[BB] Cancelar
+[BA] Entrar  [BB] Volver\n[BC] Nueva carpeta  [BD] Abrir Explorador  R: Reescanear
+F2 Renombrar  Supr Eliminar  M Mover
+F1: Cerrar | Rueda: Desplazar
+[BB] Volver  [BA] Inspeccionar  [BD] Explorador\n[BT] Paleta  [BC] Exportar  R: Reescanear  F2: Renombrar
+[B^][Bv] Desplazar  [BT] Paleta  [BB] Volver\n[BA] Pausa
+F1: Cerrar | Rueda: Desplazar
+F1: Cerrar | + Carpeta: Añadir | Quitar: Olvidar carpeta
+
+@SECTION MODIFIERS_SHARED_MENU
+Modificadores
+Configuración de modificadores
+General
+Favoritos
+Aún no tienes modificadores favoritos.
+Favorito
+Configuración Avanzada
+Este modificador todavía no tiene ajustes avanzados.
+Establecer predeterminado
+Restablecer todo
+Guardar y regresar
+Personalizar modificador
+Intensidad
+Reinicia Explosión
+Jugadores
+Fase
+Otros
+Items
+Bombas
+Configuración Avanzada
+Preajustes
+Clásica
+Caos
+Personalizado
+Cargar
+Guardar personalizado
+Falta el preajuste personalizado
+Preajuste cargado
+Preajuste guardado
+Activo
+Editado
+Activar todo
+Desactivar todo
+No hay modificadores en esta categoría
+TODOS
+NINGUNO
+Preajuste personalizado no disponible
+EN VIVO
+OBJETO RECOGIDO
+¡IMPACTO!
+BOMBA COLOCADA
+¡BOOM!
+
+@SECTION MODIFIERS_COMMON_VALUES
+Lento
+Poco frecuente
+Frecuente
+Corto
+Débil
+Fuerte
+Clara
+Oscura
+Oscuridad total
+Pocos
+Muchos
+Mínimo
+Instantánea
+Gradual
+Retardado
+Directo
+Ordenado
+Leve
+Media
+Jugadores
+Bombas
+Todo
+Pesado
+Velocidad
+Desacelerar
+Alternar
+Instantánea
+Suave
+Empujón
+Pesado
+Detener
+Todos los objetos
+Objetos básicos
+Potenciadores
+Objetos especiales
+Todos
+Rebotar
+Ilimitado
+Alta
+Máxima
+Mantener velocidad
+Blando
+Difícil
+Invertir
+Aleatorio
+Izquierda/derecha
+Continuo
+Pequeño
+Grande
+Baja
+Alta
+[T1] casilla
+ casillas
+
+@SECTION MODIFIER_FULL_POWER
+¡Máximo Poder!
+Todos comienzan con los potenciadores que elijas.\nLa densidad de bloques determina lo despejada que estará la arena.
+Comienzas con los potenciadores elegidos
+Densidad de bloques
+Cantidad de caídas
+Distribución de objetos
+Objetos iguales
+Objetos variados
+Objetos especiales
+PRIMEROS OBJETOS
+
+@SECTION MODIFIER_MAX_SPEED
+Velocidad Máxima
+Todos comienzan a velocidad máxima.\nAl seguir avanzando, puedes ganar aún más impulso.
+Todos los Bomberman se mueven a velocidad máxima
+Curva de velocidad
+Multiplicador de velocidad
+Aceleración
+Giro
+
+@SECTION MODIFIER_RAIN
+Lluvia
+Las tormentas oscurecen y empapan la arena.\nLa lluvia puede acortar el fuego y los truenos pueden deslumbrar o aturdir.
+La lluvia afecta la visibilidad y las bombas
+Duración
+Frecuencia
+Intensidad
+Debilitación del fuego
+Mitad del alcance
+Trueno
+Visual
+Aturdimiento
+TORMENTA
+TRUENO
+TRUENO + ATURDIMIENTO
+
+@SECTION MODIFIER_TIME_FLUCTUATION
+Fluctuación Temporal
+Toda la partida se acelera y desacelera con el tiempo.\nLos jugadores, las bombas y sus mechas siguen el ritmo cambiante.
+La velocidad del juego cambia durante la batalla
+Modo
+Caótica
+Velocidad mínima
+Velocidad máxima
+Intervalo de cambio
+Transición
+Curva de transición
+Suavizada
+TIEMPO x[T1]
+
+@SECTION MODIFIER_SOLID_PLAYERS
+Colisión entre jugadores
+Los Bomberman pueden chocar y empujarse entre sí.\nEscapar por pasillos estrechos será mucho más difícil.
+Los jugadores pueden chocar y empujarse
+Fuerza de empuje
+Colisión
+Empuje en cadena
+
+@SECTION MODIFIER_BOMBERVOROUS_PLANTS
+Plantas Bombernívoras
+Aparecen plantas hambrientas en las casillas libres.\nVigila tu camino entre jugadores, bombas y objetos.
+Aparecen plantas hambrientas en la arena
+Frecuencia de aparición
+APARECE UNA PLANTA
+
+@SECTION MODIFIER_METEORS
+Meteoritos
+Aparecen señales de advertencia antes de que caigan meteoritos.\nNo dejes de moverte para evitar el impacto.
+Caen meteoritos en el campo de batalla
+Frecuencia
+Tiempo de advertencia
+Selección de objetivo
+Cerca de jugadores
+Lejos de los jugadores
+Patrón de caída
+Uno solo
+Triple
+Andanada
+ALERTA DE METEORITO
+IMPACTO DE METEORITO
+
+@SECTION MODIFIER_BOMB_PUSHERS
+Empujabombas
+Unos camiones atraviesan la arena y empujan bombas móviles.\nUna bomba que parecía segura puede convertirse en un problema.
+Los camiones empujan las bombas por la arena
+Frecuencia de aparición
+EMPUJÓN DE BOMBA
+
+@SECTION MODIFIER_SPAWNING_SOFT_BLOCKS
+Aparecen Bloques Blandos
+Los bloques blandos destruidos vuelven a aparecer poco a poco.\nLos caminos pueden cerrarse de nuevo durante la partida.
+Los bloques blandos reaparecen tras destruirse
+Frecuencia de reaparición
+Frecuencia
+Tipo de reaparición
+Retraso de reaparición
+Selección de bloques
+Cerca de jugadores
+Cerca de bombas
+Probabilidad de regresar
+REAPARECE UN BLOQUE BLANDO
+
+@SECTION MODIFIER_DARKNESS
+Oscuridad
+La oscuridad oculta casi toda la arena.\nPermanece cerca de la luz y observa lo que aparece a tu alrededor.
+La oscuridad limita la visión de la arena
+Nivel de oscuridad:
+Pulso:
+Tiempo de oscuridad:
+Ocultar jugadores:
+Círculos de luz
+Tamaño de círculos
+
+@SECTION MODIFIER_SIDE_MAGNETS
+Imanes Laterales
+Los imanes laterales atraen bombas móviles por toda la arena.\nLas bombas pueden deslizarse lejos de donde las colocaste.
+Los imanes laterales atraen objetos móviles
+Fuerza magnética
+Velocidad del ciclo
+
+@SECTION MODIFIER_NO_SCREEN_WRAP
+Sin Bordes
+Salir por un borde ya no te lleva al lado contrario.\nLos límites de la arena ahora funcionan como paredes.
+Ya no puedes cruzar de un borde al otro
+
+@SECTION MODIFIER_MOVING_BLOCKS
+Bloques móviles
+Algunos bloques destructibles se mueven durante la partida.\nLos caminos pueden abrirse o cerrarse mientras juegas.
+Los bloques blandos se mueven por la arena
+Bloques desplazados
+Intervalo de movimiento
+Patrón de movimiento
+Horizontal
+Vertical
+Mixto
+Distancia de desplazamiento
+Tiempo de advertencia
+Comportamiento al chocar
+Esquivar obstáculos
+SE MUEVE UN BLOQUE
+
+@SECTION MODIFIER_ITEM_BURST
+Estallido de objetos
+Al destruir algunos bloques aparecen copias adicionales de sus objetos.\nUn solo premio puede desatar una carrera para recogerlos.
+Los bloques destruidos sueltan objetos extra
+Objetos adicionales
+Probabilidad de estallido
+Probabilidad de ráfaga
+Objetos adicionales
+Patrón de ráfaga
+Direcciones aleatorias
+Patrón en cruz
+Direcciones mixtas
+Casillas adyacentes
+Radio de ráfaga
+Selección de objetos
+Mismo objeto
+Aleatorio ponderado
+Incluir objetos especiales
+
+@SECTION MODIFIER_ITEM_DECAY
+Desaparición de objetos
+Los objetos que quedan en el suelo desaparecen al cabo de un tiempo.\nRecógelos antes de que sea tarde.
+Los objetos desaparecen al cabo de un tiempo
+Tiempo de vida
+OBJETO DESAPARECIDO
+
+@SECTION MODIFIER_ITEM_MAGNETISM
+Magnetismo de objetos
+Los objetos cercanos saltan hacia el jugador más próximo.\nPueden llegar a ti... o antes a un rival.
+Los objetos cercanos se acercan a los jugadores
+Radio de atracción
+Velocidad de atracción
+Preferencia de objetivo
+Jugador más cercano
+Menor potencia
+Jugador aleatorio
+A través de obstáculos
+Objetos afectados
+Mantener objetivo
+
+@SECTION MODIFIER_SLIPPERY_FLOOR
+Piso Resbaladizo
+Los Bomberman siguen deslizándose al soltar la dirección.\nFrenar y girar requiere mayor cuidado.
+El movimiento continúa sobre las casillas resbaladizas
+Tiempo de deslizamiento
+Duración del deslizamiento
+Fricción
+Muy resbaladizo
+
+@SECTION MODIFIER_SWAP_POSITIONS
+Intercambio de posiciones
+Dos Bomberman vivos intercambian posiciones periódicamente.\nUn lugar seguro puede dejar de serlo en un instante.
+Los jugadores intercambian posiciones periódicamente
+Intervalo de intercambio
+Selección para intercambio
+Todos: rotación aleatoria
+Todos: mezclados
+Todos: ordenados
+Tiempo de advertencia
+INTERCAMBIO
+POSICIONES INTERCAMBIADAS
+
+@SECTION MODIFIER_ARENA_JOLT
+Sacudida de arena
+La arena sacude ocasionalmente a jugadores, bombas y objetos.\nTus planes pueden cambiar una casilla sin previo aviso.
+La arena sacude a jugadores y objetos
+Intervalo de sacudida
+Frecuencia
+Intensidad de la sacudida
+Tiempo de advertencia
+Objetos afectados
+SACUDIDA
+SACUDIDA DE ARENA
+
+@SECTION MODIFIER_FAKE_BLOCKS
+Bloques falsos
+Algunos bloques blandos son ilusiones y desaparecen.\nNo te fíes de todas las paredes que ves.
+Algunos bloques blandos son ilusiones
+Densidad de bloques falsos
+¡BLOQUE FALSO!
+
+@SECTION MODIFIER_HIDDEN_ITEMS
+Objetos ocultos
+Los objetos del suelo permanecen ocultos hasta que alguien se acerca.\nExplora con cuidado para descubrirlos.
+Los objetos permanecen ocultos hasta descubrirlos
+Radio de revelación
+Activador de revelación
+Proximidad
+Al explotar
+Periódicamente
+Duración de revelación
+Al acercarse
+Permanente
+Visible para
+Jugador local
+Estilo de pista
+Silueta
+Resplandor
+
+@SECTION MODIFIER_ITEM_SHUFFLE
+Cambio de objetos
+Los objetos del suelo se transforman en otros válidos periódicamente.\nSi tardas demasiado, el premio que querías puede cambiar.
+Los objetos del suelo se convierten en otros
+Intervalo de cambio
+Intervalo de cambio
+Conjunto de objetos
+Objetos habilitados
+Modo de intercambio
+Sustitución aleatoria
+Objeto diferente
+Rotar objetos
+Probabilidad de intercambio
+Conservar rareza
+CAMBIO DE OBJETO
+
+@SECTION MODIFIER_BOMB_MAGNETISM
+Magnetismo de bombas
+Las bombas cercanas se atraen entre sí mediante pequeños saltos.\nLas formaciones pueden cambiar después de colocarlas.
+Las bombas se atraen o repelen entre sí
+Radio de atracción
+Intervalo de atracción
+Fuerza de atracción
+Polaridad
+Atraer
+Repelente
+A través de obstáculos
+Tipos de bombas
+Bombas de goma
+Todas las bombas móviles
+IMÁN DE BOMBAS
+
+@SECTION MODIFIER_CONVEYOR_BOMBS
+Bombas transportadoras
+Las bombas móviles reciben empujones periódicos en una dirección.\nLa dirección cambia durante la partida.
+Las cintas transportadoras desplazan las bombas
+Intervalo de transporte
+Velocidad de transporte
+Dirección
+Derecha
+Sentido horario
+Patrón de movimiento
+Pulsos
+Cobertura
+Todas las filas
+Filas alternas
+Columnas alternas
+Carriles aleatorios
+Comportamiento al chocar
+Empujón
+IMPULSO DE CINTA
+
+@SECTION MODIFIER_MOVING_ITEMS
+Objetos móviles
+Los objetos saltan a casillas libres cercanas durante la partida.\nNo siempre estarán donde los viste antes.
+Los objetos se mueven por la arena
+Intervalo de movimiento
+Velocidad
+Patrón de movimiento
+Lejos de los jugadores
+Hacia los jugadores
+Seguir adelante
+Distancia de recorrido
+Patrón de giro
+Nueva dirección
+Misma dirección
+Obstáculos
+Rodear
+
+@SECTION MODIFIER_BOUNCY_BOMBS
+Bombas rebotadoras
+Las bombas pateadas rebotan contra los obstáculos en lugar de detenerse.\nUna sola patada puede enviarlas por varias esquinas.
+Las bombas pateadas rebotan contra los obstáculos
+Número de rebotes
+Velocidad de patada
+Modo de rebote
+Rebotar en paredes
+Rebotar en bombas
+Rebotar en ambos
+Ángulo de rebote
+Reflejar
+Girar en sentido horario
+Girar en sentido antihorario
+Efecto de rebote
+Modo de colisión
+
+@SECTION MODIFIER_REFLECTING_WALLS
+Muros reflectantes
+Si sales volando por el borde, la pared te devuelve al combate.
+Rebotas hacia dentro si sales volando del mapa.
+
+@SECTION MODIFIER_FALLING_BOMB_PATTERNS
+Bombardeo Aéreo
+¡Cuidado con el cielo! Bombas caen por toda la arena en oleadas. Ponte a salvo antes del impacto: cada vez llegan más rápido.
+¡Bombas desde el cielo! Esquiva las oleadas antes de que te alcancen.
+Caídas escalonadas
+Rotar figuras
+Densidad de figuras
+Densidad de bombas
+Tipo de caída
+Simultánea
+Escalonada
+Frecuencia de oleadas
+Tranquila
+Intensa
+Aviso sonoro
+Bombas auxiliares
+Bombas doradas
+
+@SECTION MODIFIER_TONGUE_BLOCKS
+Bloques con Lengua
+¡Ojo con esos bloques! Algunos sacan la lengua y te cortan el paso cuando menos lo esperas.
+Cantidad
+
+@SECTION MODIFIER_RING_ROPES
+Cuerdas de Ring
+Apóyate en las cuerdas de Ring y sal disparado. Solo funciona en ese escenario.
+Cuerdas que te impulsan en Ring.
+
+@SECTION MODIFIER_JUMPSCARE
+Jumpscare
+Cada cliente tiene una probabilidad independiente del 1 % al 10 % por segundo de ver a Foxy durante 1 segundo, también online.
+Una sorpresa visual y sonora de un segundo con una probabilidad configurable del 1 % al 10 % por segundo.
+Fuerte
+
+@SECTION MODIFIERS_STAGE_EXTRAS
++ [T1]
+Generación
+Piso Sorpresa
+Notas Musicales
+Máquina de Casino
+Tormenta Nevada
+Bordes Acortados
+Bordes Acortados
+Aladdin Bomber
+
+@SECTION MOD_LIBRARY
+Paq de recursos
+Modo Turbo
+Aspectos de bombas
+Aspectos de personajes
+Aspectos de objetos
+Música personalizada
+Activado
+Desactivado
+Reescanear
+Archivos PNG
+Pistas
+Reinicia para aplicar cambios de personajes
+Elige el tipo
+Turbo
+Clásico
+Récord: [T1]
+RAÍZ
+Inspeccionar
+Contenido
+Paquetes
+Prioridad
+Activar paquete
+Desactivar paquete
+Sin archivos
+Bombas
+Personajes
+Objetos
+Música
+Alternar
+Cambiar prioridad
+Reinicia para aplicar
+Reescanear mods
+Vista animada 1x
+Original
+Mod
+Bomba normal
+Bomba de soplido
+Bomba boliche
+Bomba quebradiza
+Bomba peligrosa
+Mina terrestre
+Bomba luminosa
+Bomba Pene
+Bomba apilada
+Bomba apilada grande
+Bomba potente
+Reservado
+Reservado
+Bomba radiocontrolada
+Bomba de viento
+Bomba remota apagada
+Bomba de goma
+Bomba estrella
+Bomba aspiradora
+Bomba rastreadora
+NES
+Fases de partida
+Inicio de ronda
+Termina la introducción y se activa el combate.
+Hurry Up
+Se activa la fase Hurry Up.
+Duelo final
+Quedan 2 rivales tras haber habido más de 2. Una vez por ronda.
+Último superviviente
+Un equipo pasa de 2 o más vivos a 1, con rivales presentes.
+Acciones y estados
+Potenciador
+Recoge una mejora positiva con 6 mejoras o menos.
+Potencia alta
+Recoge una mejora positiva con más de 6 mejoras.
+Penalización
+Pierde vida o recoge un objeto negativo.
+Muchas bombas
+Coloca su primera bomba disponible con muchas bombas en el campo.
+Quemadura
+Entra en el estado de quemadura persistente; no en cada daño.
+Aturdimiento
+Entra en aturdimiento; no al prolongar el mismo estado.
+Eliminaciones
+Primera eliminación
+Primer KO de la ronda, incluso si es propio o ambiental.
+Eliminación
+Se produce un KO, si no se usa una voz especial.
+Autoeliminación
+El KO se atribuye al propio jugador, no al escenario.
+Eliminaciones múltiples
+Segundo KO enemigo del mismo atacante en una racha de 2 s.
+Resultados
+Victoria de ronda
+El juego anuncia un ganador de la ronda.
+Empate / tiempo
+El juego anuncia un empate de ronda.
+Archivos de audio
+Arrastra audios aquí
+Arrastre no disponible
+A: carpeta / R: escanear
+Copiados
+Omitidos
+Renombrar mod
+Eliminar mod
+Escribe el nuevo nombre del mod (máx. 48 caracteres).
+¿Eliminar [T1] de la biblioteca? Windows intentará enviarlo a la Papelera.
+No se pudo completar la operación. Comprueba los permisos y que el mod no esté en uso.
+Paquete eliminado de la biblioteca.
+Para cambiar solo las mayúsculas, usa primero un nombre diferente.
+¿Exportar los sprites base de esta categoría y las paletas disponibles?\nLos archivos existentes se conservan. Para aplicar cambios visuales, reinicia el juego.
+Exportación terminada.
+Exportando sprites
+No se pudo iniciar la exportación. Comprueba la carpeta y la DLL.
+Exportación cancelada. Se conservaron los archivos exportados.
+Fallidos
+Nombre de la carpeta (máx. 48 caracteres). Deja vacío para cancelar.
+Nombre de carpeta inválido o reservado.
+No se pudo crear la carpeta. Comprueba la ruta, permisos y profundidad.
+Ya existe una carpeta o archivo con ese nombre.
+Nuevo nombre (máx. 48 caracteres; se conserva la extensión del audio).
+¿Eliminar [T1]? Se moverá a mods_deleted/music_files.
+Carpeta de destino relativa a music/ (usa . para la raíz). Vacío cancela.
+La carpeta de destino no existe o no es válida.
+No se pudo completar la operación. Comprueba nombre, permisos y archivos en uso.
+Skins locales
+Nuevo nombre de skin (máx. 48 caracteres).
+Arrastra aquí
+Movimiento
+Animaciones
+Revancha / Montura
+Caminar
+Cargar
+Levantar
+Salto
+Montura
+HUD
+Pánico
+Perder
+Aturdido
+Derrota
+Reposo
+Victoria
+Revancha
+Montura: victoria
+Montura: derrota
+Poses de personaje (sin montura)
+Arrastra una imagen sobre un mod
+¿Cambiar el icono de [T1]? Se reemplazará pack.png.
+No se pudo cambiar el icono. Usa PNG, JPG o BMP (máx. 1024 x 1024 y 16 MB).
+Arrastra una sola imagen PNG, JPG o BMP sobre una tarjeta de mod.
+Formato de exportación
+Fotogramas individuales
+Spritesheet por bomba
+Atlas de todas las bombas
+Tamaño del frame:
+No se sobrescriben archivos existentes.
+Arr/Ab: Formato   I/D: Tamaño   A: Exportar   B: Volver
+Fuego
+Atlas individual
+Atlas de todos
+Arr/Ab: Formato   A: Exportar   B: Volver
+Fuego clásico
+Fuego cereza
+Fuego perforante
+NES
+Exporta y edita los PNG en fire/
+Imágenes
+Skins
+Categorías
+Bomber
+[Bv]/[B^]: Elegir   [BA]: Abrir   [BB]: Volver
+
+@SECTION OPTIONS_MENU
+Opciones
+Configura los ajustes generales del juego.
+Cambia este ajuste del juego.
+Volver
+Borrar Datos
+Borrar los datos guardados y el progreso permanente.
+Restantes
+Resultados
+Buscar ajustes
+Buscar
+Escribe para buscar...
+No hay ajustes coincidentes
+Escribe el nombre de un ajuste o categoría
+Resultados
+Abrir el ajuste seleccionado
+Buscar con teclado
+Búsquedas recientes
+Escribiendo
+Resultados
+Teclado virtual
+Selecciona un resultado para editarlo
+Valor actual
+Ajuste rápido
+
+@SECTION OPTIONS_VIDEO
+Video
+Escala de pantalla, pantalla completa y sincronización vertical.
+Modo de ventana
+Cambia el modo de ventana.
+Ventana
+Pantalla completa
+Pantalla Completa
+Activa o desactiva la pantalla completa.
+Título dinámico
+Muestra el menú, la partida y la sala actuales en el título.
+Jugando Local
+Jugando Online
+Permitir redimensionar
+Permite cambiar el tamaño de la ventana.
+Escala de ventana
+Cambia el tamaño de la ventana del juego.
+Filtro Visual
+Elige cómo se suavizan o escalan los píxeles.
+Sin Filtro
+Suavizado Máximo
+Suavizado Ligero
+Suavizado Medio
+
+@SECTION OPTIONS_VIDEO_HURRY_UP
+Hurry Up
+Configura los avisos y efectos de la fase de prisa.
+Configura el aviso, la música y los efectos de Hurry Up.
+Tiempo de aviso
+Sin aviso anticipado. Hurry Up comienza normalmente.
+Avisa 5s antes; muestra Get Ready.
+Avisa 10s antes; muestra ambos títulos.
+Avisa 15s antes; títulos desde los 10s.
+Avisa 20s antes; títulos desde los 10s.
+Estilo de aviso
+Progresivo
+Vista anticipada
+Intenso
+Clásico: títulos y alarma opcional.
+Progresivo: pulso suave y cuenta en Get Ready.
+Vista previa: cuenta atrás en ambos títulos.
+Intenso: pulsos rápidos y alarma repetida.
+Alarma
+Reproduce la alarma de aviso anticipado.
+Pulso de pantalla
+Hace pulsar el borde durante el aviso.
+Acelerar música
+En Hurry Up
+En el aviso
+Acelera la música al comenzar Hurry Up.
+Acelera la música al comenzar el aviso.
+Acelera la música gradualmente durante el aviso.
+Reiniciar música en Hurry Up
+Reinicia la música de batalla al comenzar Hurry Up.
+Activación
+Ninguno
+Aviso
+Ambos
+Desactiva los efectos de Hurry Up.
+Aplica efectos solo durante Hurry Up.
+Aplica efectos solo durante el aviso.
+Aplica efectos durante el aviso y Hurry Up.
+Intensidad de la prisa
+Ajusta la fuerza del efecto de prisa.
+Ajusta la intensidad general de la viñeta y el pulso de peligro.
+Viñeta
+Oscurece y tiñe de rojo los bordes con un degradado radial suave.
+Pulso de peligro
+Ajusta el pulso rojo continuo durante la fase seleccionada, sin depender de la alarma.
+Indicador Hurry Up
+Elige el color del aviso de prisa.
+Negro
+Rojo
+Blanco
+Amarillo
+Azul
+Verde
+Oculta el indicador de caída de bloques.
+Indicador negro de caída de bloques.
+Indicador rojo de caída de bloques.
+Indicador blanco de caída de bloques.
+Indicador amarillo de caída de bloques.
+Indicador azul de caída de bloques.
+Indicador verde de caída de bloques.
+Tamaño del indicador
+Define el tamaño inicial del indicador de prisa.
+Ajusta el tamaño inicial del indicador de bloques.
+Opacidad del indicador
+Ajusta la transparencia del indicador de prisa.
+Ajusta la opacidad del indicador de bloques.
+¡ATENCIÓN!
+¡PREPÁRATE!
+
+@SECTION OPTIONS_PERFORMANCE
+Rendimiento
+Límite de FPS, reducción de partículas, cantidad de partículas, efectos y rendimiento en segundo plano.
+Límite de FPS
+Limita los fotogramas por segundo que procesa el juego.
+FPS
+Sincronización Vertical
+Sincroniza los fotogramas con el monitor para evitar cortes.
+Sincroniza con el monitor y evita cortes; puede añadir latencia.
+Puede reducir la latencia, pero causar cortes de imagen.
+Modo de temporizador
+Por FPS
+Avanza un ciclo por frame; si bajan los FPS, el juego puede ralentizarse.
+Tiempo real
+Compensa las caídas de FPS para mantener estables los temporizadores.
+Automático
+Activa la compensación si bajan los FPS y vuelve al modo clásico al estabilizarse.
+Mostrar contador de FPS
+Muestra u oculta el contador de FPS durante el juego.
+Posición del contador
+Elige la esquina donde aparece el contador de FPS.
+Arriba izquierda
+Arriba derecha
+Abajo izquierda
+Abajo derecha
+Reducción de partículas
+Reduce las partículas para mejorar el rendimiento.
+Límite de partículas
+Ajusta el máximo de partículas simultáneas.
+Ilimitado
+Cantidad de efectos
+Controla la cantidad de efectos visuales.
+Bajo
+Medio
+Alto
+FPS en 2P
+Limita los FPS cuando el juego está en segundo plano.
+Efectos en 2P
+Reduce efectos al cambiar a otra ventana.
+Sombreadores en 2P
+Activa los sombreadores mientras el juego está inactivo.
+Prioridad de red 2P
+Prioriza la conexión al jugar en segundo plano.
+Salto de Cuadros
+Permite omitir cuadros de dibujo para mantener la velocidad del juego.
+Efectos de Alta Calidad
+Utiliza efectos gráficos de mayor calidad.
+Monitor de rendimiento
+CPU simulación
+Mapa de peligro
+Actualización fase 0
+Actualización fase 1
+Actualización fase 2
+CPU dibujo
+Pico de simulación
+Jugadores
+Bombas
+Recopilando datos...
+Solo CPU - no mide GPU
+Tiempo por frame
+F8: grabar CSV (10 s)
+Grabando: 
+CSV guardado:
+Error al guardar CSV
+CPU IA
+Llamas
+
+@SECTION OPTIONS_AUDIO
+Audio
+Música, voces, efectos de sonido y mezcla de audio.
+Música
+Ajusta el volumen de la música de fondo.
+Efectos
+Controla el volumen de los efectos de sonido.
+Voces
+Controla el volumen de las voces.
+Volumen General
+General
+Controla el volumen de todo el juego.
+Vol. de Música
+Vol. de Efectos
+Vol. de Voces
+Audio dinámico
+Ajusta la mezcla de audio según la situación del juego.
+Referencia espacial
+Elige el oyente para calcular la distancia y la posición estéreo.
+Jugador
+Cámara
+Centro del mapa
+Intensidad estéreo
+Ajusta la separación estéreo. 0% mantiene el sonido centrado.
+Dist. de volumen completo
+Los sonidos dentro de esta distancia conservan su volumen completo.
+Distancia máxima
+Distancia a la que se alcanza el volumen mínimo.
+Volumen mínimo
+Volumen más bajo para sonidos lejanos.
+Curva de atenuación
+Elige cómo disminuye el volumen con la distancia.
+Lineal
+Suave
+Intensa
+Silenciar en 2º plano
+Silencia el juego al cambiar a otra ventana.
+Silenciar Música
+Silencia la música cuando otra ventana está activa.
+Silenciar Efectos
+Silencia los efectos cuando otra ventana está activa.
+Silenciar Voces
+Silencia las voces cuando otra ventana está activa.
+
+@SECTION OPTIONS_AUDIO_MUSIC
+Música de menú
+Ajusta el volumen musical de los menús.
+Música de batalla
+Ajusta el volumen musical durante las batallas.
+Música de resultados
+Ajusta el volumen musical de victorias, empates y resultados.
+Música de Hurry Up
+Ajusta el volumen de la música durante Hurry Up.
+
+@SECTION OPTIONS_AUDIO_EFFECTS
+Interfaz
+Ajusta el volumen de los sonidos de interfaz.
+Explosiones
+Ajusta el volumen de los efectos de explosión.
+Objetos
+Ajusta el volumen de los sonidos de objetos.
+Ambiente
+Ajusta el volumen de los sonidos del escenario y del ambiente.
+Hurry Up
+Ajusta el volumen de la alarma y las caídas de bloques durante Hurry Up.
+Jumpscares
+Ajusta el volumen de los sustos Jumpscare sin desactivar su imagen.
+
+@SECTION OPTIONS_AUDIO_VOICES
+Tipo de Voz
+Elige el conjunto de voces que se utiliza.
+Clásica
+Atomic
+Alocado
+Comentaristas
+Gestionar Atomic
+Voces Atomic
+Las voces Atomic usan un formato distinto dentro de los mods. Crea un mod o añade audios a la raíz de mods para seleccionar esta opción.
+Crear mod
+Añadir a raíz
+Cancelar
+Copia los audios en las carpetas de eventos, vuelve al juego y confirma. La ruta se copió al portapapeles.
+Comprobar audios
+No se encontraron audios Atomic válidos en la raíz o en mods activos. Añade audios a las carpetas de eventos y vuelve a comprobar.
+No se pudo crear o abrir la carpeta. La ruta se copió. Código: [creación / apertura].
+Escribe el nombre del mod (hasta 48 caracteres). Déjalo vacío para cancelar.
+Nombre de mod inválido o reservado. Usa hasta 48 caracteres y evita caracteres no permitidos en carpetas.
+Ya existe un archivo o mod con ese nombre. Elige otro nombre.
+
+@SECTION OPTIONS_CONTROLS
+Controles
+Controles de jugadores, zona muerta del mando e iconos de botones.
+Elige un mando o teclado para configurar sus botones.
+Iconos de botones
+Predeterminado
+Xbox
+PlayStation
+Nintendo Switch
+Zona muerta del mando
+Configura al Jugador [T1]
+Presiona un botón en cualquier dispositivo\nque quieras para este jugador.
+Asigna una tecla/botón para:
+ABAJO
+DERECHA
+ARRIBA
+IZQUIERDA
+START
+A
+B
+C
+D
+SELECT
+Joy-Con izquierdo
+Joy-Con derecho
+Controles de jugadores
+Añadir
+Editar
+Eliminar
+Sin control
+Teclado
+Mando
+Elige un jugador
+Pulsa un botón del dispositivo
+Elige un botón para reasignar
+Pulsa Eliminar de nuevo para confirmar
+Cambiar
+Guardar
+Termina la configuración de Options primero
+Cancelar
+Probar controles
+Presiona los botones para probarlos
+Desconectado
+-
+B[T1]
+E[T1]+
+E[T1]-
+E[T1]
+Dpad[T1]-→
+Dpad[T1]-↓
+Dpad[T1]-←
+Dpad[T1]-↑
+Jugador [T1]
+Activos: [T1]/12
+Terminar prueba
+Arrastra un archivo .pbctrl para importar
+Archivo de controles inválido
+Controles exportados
+Pulsa un botón del mando de destino
+Control importado: revisa y guarda
+Arrastre no disponible
+Exportar controles
+
+@SECTION OPTIONS_GAMEPLAY
+Jugabilidad
+Comportamiento del juego y controles de acciones especiales.
+Interfaz de juego
+Configura los indicadores y elementos de la interfaz.
+Posición de interfaz, indicador de objetos, opacidad sobre jugadores, barras de salud, tecla de interfaz, iconos de Louie y jugadores eliminados.
+Omitir intro/resultados
+Salta automáticamente las introducciones y resultados.
+Objeto especial
+Configura el botón para usar un objeto especial.
+Especial de Louie
+Configura el botón de habilidad especial de Louie.
+Burlas
+Configura el control de las burlas del personaje.
+Detener bomba
+Configura la acción que permite detener bombas.
+Soltar bomba
+Configura el botón para soltar una bomba que llevas con el guante.
+Botón de bomba auxiliar
+Configura el botón para colocar bombas auxiliares.
+Elige el botón para usar bombas auxiliares.
+Botón compartido: la acción auxiliar tiene prioridad si está lista.
+Asigna botones diferentes para evitar acciones simultáneas.
+Activar bomba remota
+Elige el botón para detonar las bombas de control remoto.
+Estilo de iluminación
+Alterna entre iluminación con degradado e iluminación de píxeles definidos.
+Luces de colores
+Degradado
+Pixel perfect
+Opacidad Revenge ajenos
+Ajusta la visibilidad de los Revenge Bombers de otros jugadores y CPU.
+
+@SECTION OPTIONS_GAMEPLAY_HUD
+Posición de la interfaz
+Elige dónde colocar los elementos del HUD.
+Tipo de barra de salud
+Cambia el estilo de la barra de salud.
+Clásica
+Continua
+Segmentada
+Oculta
+Posición barra de salud
+Elige dónde aparece la barra de salud del jugador.
+Posición de barra de salud
+Arriba
+Abajo
+Iconos de Louie
+Muestra u oculta los iconos de Louie en la interfaz.
+Animación de iconos de Louie
+Anima los iconos de Louie en la interfaz.
+Ocultar jugadores eliminados
+Oculta del HUD a los jugadores que han sido eliminados.
+Mostrar/ocultar interfaz
+Elige la tecla para mostrar u ocultar el HUD.
+Pulsa la tecla que quieras usar para mostrar u ocultar la interfaz.\nEsc: Cancelar
+
+@SECTION OPTIONS_GAMEPLAY_ITEM_INDICATOR
+Indicador de objetos
+Elige una variante; cada una conserva sus propios ajustes.
+Automático
+Ventana flotante
+Sobre el jugador
+Visualización preferida
+Elige cómo coloca los objetos el modo automático.
+Evitar superposición
+Mantén la ventana de objetos alejada de los jugadores.
+Ocultar automáticamente
+No lo oculta; elige de 3 a 10 segundos para ocultarlo por inactividad.
+Retardo para ocultar
+Segundos antes de ocultar automáticamente los objetos.
+Posición de ventana
+Ubicación de la ventana flotante.
+Escala de ventana
+Escala de la ventana flotante de objetos.
+Opacidad de ventana
+Transparencia de la ventana flotante.
+Mostrar fondo
+Muestra un fondo detrás de los objetos.
+Escala del indicador
+Tamaño de los iconos que aparecen sobre los jugadores.
+Desplazamiento vertical
+Desplaza verticalmente los iconos superiores, en píxeles.
+Visibilidad
+Siempre, al cambiar o al mantener una tecla pulsada.
+Mostrar para
+Elige los jugadores cuyos iconos de objetos aparecerán.
+Animación suave
+Hace que los indicadores aparezcan y desaparezcan suavemente.
+Vista previa del indicador
+Muestra una vista previa con iconos de objetos reales.
+Restablecer indicador de objetos
+Restablece solo los ajustes del indicador de objetos.
+Opacidad sobre el jugador
+Transparencia de los iconos de objetos sobre jugadores.
+Tamaño de iconos en modo automático.
+Transparencia de iconos en modo automático.
+Adaptable
+Ventana flotante
+Sobre el jugador
+Izquierda
+Derecha
+Encima
+Debajo
+HUD predeterminado
+Siempre
+Al cambiar
+Al mantener pulsado
+Todos
+Jugadores locales
+Vista previa en pantalla
+Restablecer solo el indicador de objetos
+
+@SECTION OPTIONS_GAMEPLAY_DYNAMIC_CAMERA
+Cámara dinámica
+Permite que la cámara siga la acción automáticamente.
+Velocidad de cámara
+Controla qué tan rápido se desplaza la cámara.
+Lenta
+Normal
+Rápido
+Zoom de fase grande
+Cambia el zoom al jugar en escenarios grandes.
+Normal
+Cerca
+Fase completa
+
+@SECTION OPTIONS_ONLINE
+Modo en línea
+Apodos, chat y preferencias en línea.
+Apodo
+Configura cómo se muestran los apodos en línea.
+Chat
+Abre los ajustes del chat en línea.
+Listo automático
+Marca automáticamente que estás listo en la sala.
+Reconexión automática
+Intenta reconectarte si se pierde la conexión.
+Sonidos al entrar y salir
+Reproduce sonidos cuando los jugadores entran o salen.
+Música de batalla
+Elige la música que suena durante las batallas.
+Selección de sala
+Personalizado
+Lista de música
+Mensajes
+Mostrar ping de jugadores
+Muestra la latencia de red de los jugadores.
+
+@SECTION OPTIONS_ONLINE_NICKNAME
+Apodos en línea
+Muestra u oculta los apodos de los jugadores en línea.
+Posición del Apodo
+Cambia dónde aparece el apodo de cada jugador.
+Encima
+Misma Altura
+Debajo
+Opacidad del apodo
+Ajusta la transparencia general de los apodos.
+Opacidad de tu apodo
+Ajusta la visibilidad de tu propio apodo.
+Opacidad de apodos aliados
+Ajusta la visibilidad de los apodos aliados.
+Opacidad de apodos enemigos
+Ajusta la visibilidad de los apodos rivales.
+Tú
+Equipo
+Enemigo
+Tamaño del apodo
+Ajusta el tamaño de los apodos.
+Color de apodos aliados
+Elige el color de los apodos de tus aliados.
+Color de apodos enemigos
+Elige el color de los apodos de tus enemigos.
+Automático
+Blanco
+
+@SECTION OPTIONS_ONLINE_CHAT
+Chat activado
+Activa o desactiva el chat durante el juego.
+Tecla para activar el Chat
+Asigna la tecla que abre la entrada de chat.
+Tecla de autocompletado
+Asigna la tecla que completa los nombres en el chat.
+Tamaño del Chat
+Modifica el tamaño del texto del chat.
+Opacidad del Chat
+Ajusta la transparencia de la ventana del chat.
+Sonidos del chat en línea
+Activa sonidos cuando llegan mensajes al chat.
+Paleta del chat
+Cambia los colores usados por el chat.
+Estándar
+Contraste alto
+Iconos de jugador
+Muestra los iconos de jugadores junto a los mensajes.
+Mostrar y compartir quién escribe
+Muestra quién está escribiendo y comparte tu estado de escritura.
+Historial del chat
+Define cuántos mensajes recientes conserva el chat.
+Así se verá el chat con esta configuración
+Fulanito
+
+@SECTION OPTIONS_ONLINE_BATTLE_MUSIC
+Selecciona música aleatoria de todas las categorías.
+Abre las pistas disponibles de este juego.
+Explora las pistas y listas de música personalizadas.
+Reproduce música personalizada en orden aleatorio.
+Abre las canciones de esta lista de reproducción.
+Elige esta canción como música de batalla.
+Actualizar música y playlists
+Busca de nuevo canciones y listas de reproducción.
+Copiar ruta de la carpeta de música
+Copia la ruta de la carpeta de música.
+SELECCIONADO
+
+@SECTION OPTIONS_LANGUAGE
+Idioma
+Cambia el idioma en el que se muestra el juego.
+Idioma
+El idioma solo se puede cambiar desde el menú principal.
+
+@SECTION OPTIONS_CREDITS
+Créditos
+Consulta los créditos del mod y sus colaboradores.
+Créditos
+Créditos del mod Overpowered
+Propietario del mod
+Modder principal y propietario del proyecto
+Colaboradores del equipo RTBDS
+Creador de skins
+Artista de sprites de interfaz
+Sprites y habilidades de objetos
+Sprites de Louies y objetos
+Desarrollo y colaboradores de Power Bomberman
+Programación y desarrollo principal de Power Bomberman
+Colaborador de sprites, artista de Louies, pruebas y comentarios
+Colaborador de Power Bomberman
+Modder
+
+@SECTION OPTIONS_DISCORD
+Discord
+Configura la integración con Discord.
+Activar Rich Presence
+Muestra tu actividad del juego en Discord.
+Invitaciones online (Beta)
+Permite invitaciones a partidas online desde Discord.
+Mostrar mapa
+Muestra la fase actual en tu actividad.
+Mostrar jugadores / equipos
+Muestra los jugadores o equipos de la partida.
+Mostrar nombre de sala
+Incluye el nombre de la sala en tu actividad.
+Mostrar nombre del servidor
+Incluye el nombre del servidor en tu actividad.
+
+@SECTION MUSIC_PLAYER
+Reproductor reactivo
+Desactivado
+Reproduciendo
+Pausa
+Batalla
+Mods
+Carpeta externa
+Sin canciones
+Escribe la ruta de la carpeta externa.
+Normal
+Hurry Up
+KO / Glitch
+Detener
+Reproducir
+Reactivo: Sí
+Reactivo: No
+Sin audio válido.
+Carpeta no disponible.
+Elige carpeta fuera de la partida.
+Playlists
+Mini: Sí
+Mini: No
+Aleatorio: Sí
+Aleatorio: No
+Reproducir sel.
+Nombre de la nueva playlist (máx. 48 caracteres).
+Nueva lista
+Añadir
+Sin playlists
+Playlist destino
+Pausado
+Selecciona una carpeta de música
+Todas las carpetas
++ Carpeta
+Quitar
+Selector de carpetas no disponible.
+Máximo 32 carpetas guardadas.
+Buscar título o artista
+Sin canciones coincidentes
+Leyendo metadatos...
+Volver
+Reproducir todo
+Eliminar
+Eliminar playlist
+Juegos
+Ctrl+F5: Diagnóstico de audio
+Comprobando música de batalla...
+Válidos / Faltantes / Inválidos:
+Diagnóstico cancelado o no disponible
+
+@SECTION BOMB_PALETTES_UI
+Paleta
+Dorada (bloqueada)
+Falta spr_pbomb_normal
+Bombas
+Paleta no disponible
+Apariencias
+
+@SECTION ONLINE_MENU
+Batalla en Línea
+Conectarse
+Cambiar Jugador(es)
+Cambiar Apodo
+Elige un Servidor
+Apodo
+Cambiar Apodo
+Elegir Jugadores
+Añadir un Servidor
+¿Borrar?
+Nombre
+Dirección
+Puerto
+
+@SECTION ONLINE_CONNECTION
+Conectando...
+Espere un momento...
+Conectándose al servidor...
+Verificando...
+¿Desconectarse?
+Sincronizando jugadores
+Ya existe un jugador\ncon ese apodo en el servidor.
+Se ha producido un error...
+No se pudo conectar con el servidor.
+Ha ocurrido un error desconocido.
+Desconectado del servidor.
+Esta versión del juego\nya no es compatible.\nPor favor, actualice\na la versión mas reciente.
+Desconectándose del servidor...
+Desconectando...
+Falló la verificación de sincronización. Se canceló la ronda antes de comenzar.
+Se detectó un error de sincronización de red. La ronda actual terminó de forma segura en empate.
+
+@SECTION ONLINE_ROOM
+Salas Disponibles
+Cambiar Jugador(es)
+Buscando partidas online
+La sala está bloqueada. No pueden unirse nuevos jugadores.
+La sala está desbloqueada. Ya pueden unirse nuevos jugadores.
+Esta sala está bloqueada. Espere a que se abra...
+Posición en la fila: [T1] / [T2]
+Esta sala ya está jugando. Espere un momento...
+Esta sala está llena. Espere a que haya lugar...
+La sala ya está llena.
+Ya hay una sala con ese ID.
+Esta sala ya no existe.
+La clave es incorrecta.
+La sala ya está llena.
+La sala está bloqueada.
+Has sido expulsado de la sala.
+Ya no quedan jugadores en la sala.
+Creador
+Jugadores
+Clave
+Abandonar Sala
+Abandonando sala "[T1]"...
+Uniéndose...
+Uniéndose a "[T1]"...
+Nueva Sala
+Creando sala...
+Esperando jugadores
+Cargando lista de salas...
+Crear una Nueva Sala
+Introduce la Clave
+Clave
+Sala privada
+Nombre de la sala
+Clave de la sala
+Sin Clave
+Crear Sala
+Máximo de Jugadores
+¿Abandonar sala?
+Expulsar
+Cambiar Equipos
+Bloquear Sala
+Desbloquear Sala
+Configurar Sala
+Regresar al Vestíbulo
+¿Cancelar la batalla?
+Cambiar Fase
+El líder de la sala añadió al bot [T1].
+El líder de la sala eliminó al bot [T1].
+El líder eliminó bots de la sala. ([T1])
+El líder de la sala cambió la configuración de batalla.
+El líder de la sala cambió la configuración de fase.
+El líder de la sala añadió un modificador de fase.
+El líder de la sala quitó un modificador de fase.
+El líder de la sala cambió un modificador de fase.
+El líder de la sala cambió el hándicap.
+Solo se pueden añadir bots desde la sala de espera.
+La sala ya está llena.
+Vuelve a la sala de espera principal antes de añadir un bot.
+Solo se pueden eliminar bots desde la sala de espera.
+El líder de la sala cambió los equipos.
+LISTA DE SALAS
+CREAR SALA
+Configuración de fase
+Cargando...
+No se encontraron salas.
+ANFITRIÓN
+Fase
+Items
+Louies
+Perfil de aparición
+Modificadores
+Ninguno
+EN PARTIDA
+SALA DE ESPERA
+ENTRE RONDAS
+Bloqueado
+Predeterminado
+Sala no disponible.
+activados
+No hay jugadores conectados.
+LLENA
+Personalizado
+tipos
+total
+Personalizar
+[T1] está esperando en la cola (n.º [T2]). Escribe /queuejoin [T2] para admitirlo en la siguiente ronda.
+
+@SECTION ONLINE_MATCH
+¡Comienza la ronda!
+Una Fase Estándar no puede abarcar más de 8 jugadores. Por favor use una Fase Grande.
+¡Hay un mínimo de dos jugadores de equipos opuestos en el mismo cliente!
+¡Hay un mínimo de dos jugadores en el mismo cliente!
+La ronda empieza en [T1]...
+¡Aviso! Tu computadora no parece correr el juego a la velocidad ideal.
+Presione F5 y/o F6 para activar el Salto de cuadros y/o desactivar los efectos visuales y tratar de mejorar el rendimiento
+También tienes la opción de desactivar Pantalla Completa (Alt+Enter).
+¡Aviso! Uno de los participantes no parece correr el juego a la velocidad ideal.
+¡Comienza la ronda No. [T1]!
+Esperando a: [T1]
+[T1]/[T2] listos
+Cargando
+Listo
+Tiempo de ausencia agotado
+Desconectado
+Ausente
+Tiempo restante: [T1] s
+
+@SECTION ONLINE_CHAT
+Mejoras: tecla de autocompletar configurable, historial con arriba/abajo, ratón, Inicio/Fin y Ctrl+flechas.
+Mejoras: Ctrl+A/C/V/X, desplazamiento con rueda o RePág/AvPág; clic derecho para copiar una línea del chat.
+Emojis: :bomb: :heart: :fire: :skull: :laugh: :smile: :thumbsup: :warning: :star: :100: y más.
+Ahora estás en el chat global.
+Ahora estás en el chat de equipo.
+Marcas de tiempo activadas.
+Marcas de tiempo desactivadas.
+[Equipo] [T1]: [T2]
+[Privado] [T1]: [T2]
+[Para [T1]]: [T2]
+[T1] mensaje(s) nuevo(s)
+Límite de envío: [T1] s
+Espera [T1] s antes de enviar otro mensaje.
+Quedan [T1] caracteres
+Mensaje copiado.
+El chat de equipo no está disponible porque no compartes equipo con nadie en la sala.
+No puedes enviarte un mensaje privado a ti mismo.
+El destinatario del mensaje privado ya no está en la sala.
+ ×[T1]
+Global
+Equipo
+Haz clic en un mensaje para mencionar al jugador; Mayús+clic para preparar un mensaje privado.
+El autocompletado muestra la sintaxis y descripción de los comandos; admite comandos, jugadores, menciones y códigos de emojis.
+Selector de emojis
+Haz clic derecho en un mensaje para abrir el menú de acciones del jugador.
+Mencionar
+Mensaje privado
+Silenciar localmente
+Dejar de silenciar
+Copiar nombre
+Nombrar líder
+Expulsar
+Vetar
+Nombre del jugador copiado.
+Ese jugador ya no está en la sala.
+Mencionar
+Inserta una mención. También se admiten @all, @team y @leader.
+Código de emoji
+Copiar mensaje
+Pulsa la tecla que quieres usar para autocompletar en el chat.
+[T1] está escribiendo...
+[T1] están escribiendo...
+
+@SECTION ONLINE_CHAT_EMOJIS
+Recientes
+Caritas y personas
+Animales y naturaleza
+Comida y bebida
+Actividades
+Viajes y lugares
+Objetos
+Símbolos
+Banderas
+Aún no hay emojis recientes.
+Buscar emojis
+No se encontraron emojis.
+Todas
+Caras
+Gestos y cuerpo
+Personas
+Profesiones
+Familias
+Fantasía
+Tonos de piel
+Favoritos
+Añadir a favoritos
+Quitar de favoritos
+Aún no hay emojis favoritos.
+★
+☆
+
+@SECTION ONLINE_EVENTS
+[T1] se ha unido a la sala.
+[T1] ha salido de la sala.
+[T1] se ha desconectado.
+[T1] ahora es líder de la sala.
+Un jugador desconocido se ha unido a la sala.
+Has entrado a [T1].
+Has salido de la sala.
+Se expulsó a [T1] de la sala.
+[T1] ha ganado la ronda.
+[T1] se lleva la ronda.
+¡Es un Empate!
+¡La ronda termina en empate!
+¡[T1] ha conseguido la victoria!
+¡[T1] gana la partida!
+¡[T1] han conseguido la victoria!
+¡[T1] se llevan la victoria!
+[T1] han ganado la ronda
+[T1] se llevan la ronda.
+[T1] se unió a la sala.
+¡[T1] ha llegado!
+¡Te damos la bienvenida, [T1]!
+[T1] entró en la sala.
+[T1] salió de la sala.
+[T1] se ha marchado.
+[T1] se despidió.
+[T1] abandonó la sala.
+¡Eliminaste a [T1]!
+¡Noqueaste a [T1]!
+¡Derrotaste a [T1]!
+[T1] te eliminó.
+[T1] te dejó fuera de combate.
+[T1] te derrotó.
+[T1] eliminó a [T2].
+[T1] noqueó a [T2].
+[T2] fue eliminado por [T1].
+[T1] derrotó a [T2].
+[T1] se autodestruyó.
+[T1] se eliminó a sí mismo.
+[T1] cayó por su propio ataque.
+[T1] quedó fuera de combate.
+[T1] no sobrevivió.
+[T1] fue eliminado.
+[T1] se desconectó.
+Se perdió la conexión con [T1].
+[T1] se desconectó de la red.
+[T1] fue expulsado de la sala.
+[T1] fue retirado de la sala.
+Expulsaron a [T1].
+¡Te vengaste de [T1]!
+¡Vengaste tu derrota contra [T1]!
+¡Saldaste cuentas con [T1]!
+[T1] se vengó de [T2].
+[T1] vengó su derrota ante [T2].
+[T1] saldó cuentas con [T2].
+¡[T1] se vengó de ti!
+¡[T1] saldó cuentas contigo!
+¡[T1] te eliminó para vengarse!
+[T1] fue eliminado por el escenario.
+[T1] tuvo un final desafortunado.
+[T1] no pudo escapar del peligro.
+[T1] cayó al vacío.
+[T1] desapareció en el abismo.
+[T1] se cayó del escenario.
+Un bloque que caía aplastó a [T1].
+Un bloque pesado aplastó a [T1].
+[T1] no pudo escapar del bloque que lo aplastó.
+Un bloque móvil golpeó a [T1].
+Un bloque móvil atrapó a [T1].
+Un obstáculo móvil aplastó a [T1].
+Un enemigo atrapó a [T1].
+Un enemigo errante derrotó a [T1].
+[T1] no pudo escapar de un enemigo.
+[T1] cayó en una trampa del escenario.
+El escenario pudo con [T1].
+Un peligro del escenario eliminó a [T1].
+[T1] chocó contra un obstáculo.
+Un obstáculo detuvo definitivamente a [T1].
+[T1] aterrizó en el lugar equivocado.
+[T1] cayó en una casilla peligrosa.
+El terreno resultó mortal para [T1].
+[T1] no sobrevivió al suelo peligroso.
+[T1] falló el salto.
+[T1] no logró aterrizar.
+[T1] no sobrevivió al salto.
+Un enemigo se llevó a [T1].
+[T1] no pudo escapar de su captura.
+Un enemigo dejó fuera de la partida a [T1].
+¡Quemaste a [T1]!
+¡Las llamas de tu ataque eliminaron a [T1]!
+¡[T1] no sobrevivió a tu fuego!
+[T1] te eliminó con fuego.
+No sobreviviste a las llamas de [T1].
+Ardiste por el ataque de [T1].
+[T1] quemó a [T2].
+[T2] sucumbió a las llamas de [T1].
+El fuego de [T1] eliminó a [T2].
+No sobreviviste a las llamas del escenario.
+El fuego del entorno te eliminó.
+Las llamas del escenario acabaron contigo.
+[T1] no sobrevivió al fuego del escenario.
+Las llamas del entorno eliminaron a [T1].
+[T1] sucumbió al fuego del escenario.
+[T1] ardió por su propio fuego.
+[T1] se quemó con su propio ataque.
+Las propias llamas de [T1] lo eliminaron.
+
+@SECTION ONLINE_COMMANDS
+Comando desconocido. Usa /help o /help <command>.
+Comando ambiguo. Por favor use el comando [T1].
+Número de jugador incorrecto.
+El jugador de nombre "[T1]" no está en la sala.
+Números disponibles: [T1]
+Comando redundante.
+Comando del servidor desconocido. Usa /help para ver la lista de comandos.
+Ayuda: usa /help <command> para ver su sintaxis y detalles.
+El silencio del chat se aplica solo en tu equipo; los comandos de gestión afectan a toda la sala.
+Tema de ayuda desconocido: [T1]
+Parámetro de jugador
+Selecciona el nombre de un jugador para este comando.
+No estás en esta sala.
+El jugador seleccionado ya no está en la sala.
+/help [command]
+Abre la ayuda de comandos por páginas. Usa /help <command> para ver los detalles de un comando.
+/roll
+Lanza un número aleatorio del 1 al 100 en el chat local. Alias: /random.
+[T1] lanzó los dados: [T2]
+/coin
+Lanza una moneda en el chat local. Alias: /flip.
+[T1] lanzó una moneda: [T2]
+Cara
+Cruz
+[T1] lanzó una moneda: cara
+[T1] lanzó una moneda: cruz
+/clear
+Limpia los mensajes de tu chat local. Alias: /clean y /clr.
+/mute <player>
+Oculta localmente los mensajes de un jugador. No afecta a los demás.
+No puedes silenciarte a tí mismo.
+[T1] ha sido silenciado.
+/unmute <player>
+Quita a un jugador de tu lista local de silenciados.
+No puedes desilenciarte a tí mismo.
+[T1] ha sido desilenciado.
+/mutelist
+Muestra los jugadores silenciados en este equipo.
+No has silenciado a ningún jugador localmente.
+Silenciados localmente: [T1]
+/muteall
+Oculta localmente los mensajes de los demás jugadores. Alias: /silence.
+Todos los jugadores han sido silenciados.
+/unmuteall
+Restaura los mensajes entrantes y limpia tu lista local de silenciados. Alias: /noise.
+Todos los jugadores han sido desilenciados.
+/msg <player> <message>
+Envía un mensaje privado a un jugador. Alias: /w y /whisper.
+Uso: /msg <player> <message>
+No se encontró a '[T1]'.
+/r <message>
+Responde al destinatario de tu último mensaje privado. Alias: /reply.
+No hay destinatario de mensajes privados reciente.
+Uso: /r <message>
+/team [message]
+Cambia al chat de equipo o envía un mensaje al equipo sin cambiar de canal.
+/global [message]
+Cambia al chat global o envía un mensaje global sin cambiar de canal.
+/timestamps
+Activa o desactiva las marcas de tiempo de los mensajes en este equipo.
+/start
+Líder: inicia la partida. Alias: /forcestart.
+Solo el líder de la sala puede forzar el inicio de la partida.
+/lobby
+Líder: devuelve la sala a la sala de espera.
+Sólo el líder de la sala puede parar el juego y hacer que los miembros de la sala vuelvan al vestíbulo
+/close
+Líder: cierra la sala.
+Sólo el líder de la sala puede cerrar la sala.
+/addbot [BotName]
+Líder: abre la selección y añade un bot desde la sala de espera. El nombre es opcional.
+El nombre del bot no puede superar [T1] caracteres ni contener caracteres de control.
+No se pudo añadir el bot. Comprueba que haya espacio y que el nombre no esté en uso.
+En /addbot <BotName> el nombre es opcional; si lo omites, se usará Bot <número>.
+El nombre del bot puede tener un máximo de [T1] caracteres.
+/clearbots
+Líder: elimina todos los bots de la sala de espera.
+/leader <player>
+Líder: transfiere el liderazgo de la sala a otro jugador.
+Solo el líder de la sala puede transferir el liderazgo.
+No se puede transferir el liderazgo a ese jugador.
+El liderazgo se transfirió a [T1].
+Ya eres el líder de la sala.
+El liderazgo se transfirió a [T1].
+/kick <player>
+Líder: expulsa a un jugador de la sala.
+Sólo el líder de la sala puede expulsar a otros jugadores.
+No puedes expulsarte a tí mismo.
+/ban <player>
+Líder: veta a un jugador de la sala.
+Jugador expulsado permanentemente de la sala.
+Se vetó a [T1].
+/unban <player>
+Líder: elimina un veto de la sala. Alias: /pardon.
+Se levantó la sanción a [T1].
+/password <password>
+Líder: cambia la contraseña de la sala. Alias: /pass.
+Solo el líder de la sala puede cambiar la contraseña.
+La contraseña no puede superar [T1] caracteres ni contener caracteres de control.
+Ahora la sala es pública.
+Se actualizó la contraseña de la sala.
+Contraseña cambiada.
+/mutenumber <slot>
+Silencia localmente a un jugador por su número de casilla en la sala de espera.
+/unmutenumber <slot>
+Deja de silenciar localmente a un jugador por su número de casilla.
+/leadernumber <slot>
+Líder: transfiere el liderazgo por número de casilla.
+/kicknumber <slot>
+Líder: expulsa a un jugador por número de casilla.
+/bannumber <slot>
+Líder: veta a un jugador por número de casilla.
+/debug
+Muestra datos de depuración de red cuando la depuración en línea está activada.
+Los datos de depuración se han copiado al portapapeles.
+/votekick <n.º|nombre de jugador>
+Inicia una votación para expulsar a un jugador. Vota con /yes o /no.
+Uso: /votekick <número o nombre del jugador>.
+No puedes iniciar una votación contra ti mismo.
+Se necesitan al menos dos votantes válidos para votar una expulsión.
+[T1] inició una votación para expulsar a [T2]. Usa /yes o /no. Sí: 1/[T3] ([T4] s).
+Votación aprobada: se expulsará a [T1].
+No se puede solicitar la expulsión del anfitrión con /votekick.
+/voteleader <n.º|nombre de jugador>
+Inicia una votación para transferir el liderazgo de la sala.
+Uso: /voteleader <número o nombre del jugador>.
+Ese jugador ya es el líder de la sala.
+[T1] inició una votación para entregar el liderazgo a [T2]. Usa /yes o /no. Sí: 1/[T3] ([T4] s).
+Votación aprobada: [T1] es el nuevo líder de la sala.
+/forcedraw
+Solo el líder: termina la ronda activa en empate.
+Solo el líder de la sala puede forzar el resultado de la ronda.
+Solo se puede forzar un empate durante una ronda activa.
+[T1] forzó el resultado de la ronda: empate.
+/forcewin <n.º|nombre de jugador>
+Solo el líder: termina la ronda activa y declara ganador a ese jugador.
+Uso: /forcewin <número o nombre del jugador>.
+Solo se puede elegir un ganador por la fuerza durante una ronda activa.
+[T1] eligió por la fuerza al ganador de la ronda: [T2].
+/queuejoin <boleto|nombre|all>
+Solo el líder: admite a un jugador en espera para la próxima ronda.
+Solo el líder puede admitir jugadores en cola de espera.
+Uso: /queuejoin <boleto|nombre exacto|all>.
+No hay ningún jugador en cola con ese boleto.
+Ese jugador ya no está en la cola de espera.
+No hay espacio suficiente para ese jugador.
+Se admitió a [T1] desde la cola de espera.
+[T1] se unirá al terminar la ronda actual.
+/queuelist
+Solo el líder: muestra los jugadores en espera y sus números de boleto.
+Solo el líder de la sala puede ver la cola de espera.
+La cola de espera está vacía.
+Cola de espera: [T1] jugador(es) en espera.
+Cola n.º [T1]: [T2]
+/addbot <BotName>
+Abre la selección de personajes. El nombre es opcional; de forma predeterminada se usa Bot <número>.
+/whoafk
+Muestra los jugadores ausentes o con una ausencia programada.
+Uso: /vote yes o /vote no.
+La votación ha caducado.
+Ya hay una votación activa. Usa /yes o /no.
+No hay ninguna votación activa.
+Se canceló la votación porque el jugador seleccionado abandonó la sala.
+No puedes participar en esta votación.
+Tu voto ya se ha registrado.
+[T1] votó Sí. Sí: [T2]/[T3].
+[T1] votó No. Sí: [T2]/[T3].
+La votación no alcanzó la mayoría necesaria.
+Espera [T1] s antes de iniciar otra votación.
+Sólo el líder del la sala puede bloquear la sala.
+Invisible está desactivado.
+Configuración actualizada.
+Comandos del servidor: /whoafk, /votekick <player>, /voteleader <player>, /yes, /no, /roll, /flip
+Votaciones: /votekick <n.º|nombre>, /voteleader <n.º|nombre>, /yes, /no
+Líder: /forcedraw, /forcewin <n.º de jugador>, /queuejoin <boleto|nombre|all>, /queuelist
+Comandos del líder: /start, /lobby, /close, /addbot, /clearbots, /leader, /kick, /ban, /unban, /password, /forcedraw, /forcewin, /queuejoin, /queuelist
+Ayuda de comandos
+General
+Chat y mensajes
+Votaciones y herramientas de jugador
+Gestión de salas
+Moderación
+Rondas y cola de espera
+Página [T1]/[T2]
+Ausencia automática
+Si no usas controles de juego durante una ronda, un bot tomará el control al terminar. Pulsa un control de juego para volver; el chat no cuenta.
+
+@SECTION ONLINE_AFK
+Los jugadores que no terminen de cargar en 10 segundos pasarán al modo ausente.
+Has pasado al modo ausente porque no terminaste de cargar la partida en 10 segundos.
+Desconectado:\nEstuviste inactivo por mucho tiempo.
+El líder [T1] lleva 60 segundos inactivo. Puedes usar /voteleader <n.º|nombre de jugador> para elegir otro líder.
+[T1] está ausente. Un bot controla su personaje temporalmente.
+[T1] regresó y recuperó el control de su personaje.
+[T1] está ausente. [T2] es el líder temporal para iniciar partidas.
+Espera [T1] segundo(s) para volver a activar la ausencia.
+Ausencia programada. Un bot tomará el control al terminar la ronda actual.
+[T1] ha vuelto. El liderazgo temporal terminó.
+Ausencia programada cancelada. Espera: [T1] segundos.
+No tienes ninguna solicitud de ausencia pendiente que cancelar.
+No hay jugadores ausentes ni con una ausencia programada.
+Ausentes: [T1]
+Pendientes: [T1]
+Ausentes: [T1] | Pendientes: [T2]
+Se cerrará tu conexión en [T1] segundos por inactividad general. Una entrada cancelará este aviso.
+Regresar del modo ausente
+Pulsa un control de juego asignado fuera del chat para volver.
+PRÓXIMA AUSENCIA
+AUSENTE [T1]:[T2]
+El líder actual está ausente. [T1] es el líder temporal para iniciar partidas.
+Verificando el estado de la ronda antes de regresar del AFK. El bot sigue controlando.
+Esperando el estado de la ronda. Tu regreso está reservado; se reintentará cuando sea posible.
+Regreso reservado para la próxima ronda. El bot sigue controlando.
+Tu partida está sincronizada. Recuperaste el control del bot.
+No se pudo verificar el regreso. Tu retorno queda reservado para la siguiente ronda.
+[SALIÓ] [T1]:[T2]
+¡[T1] ha regresado! Su bot seguirá jugando hasta la siguiente ronda.
+[T1] volvió a la sala. Retomará su lugar en la próxima ronda.
+¡Qué bueno verte de nuevo, [T1]! Tu plaza está reservada para la siguiente ronda.
+Ese jugador ya está aprobado para entrar en la próxima ronda.
+No se pudo restaurar la plaza reservada. La solicitud seguirá en espera.
+El estado de la partida no coincide todavía. Tu regreso queda reservado para la siguiente ronda.
+
+@SECTION CHARACTERS
+Bomber Man
+3-D Bomberman
+Lode Runner
+Bomberman
+Bomberman Special
+Robo Warrior
+Atomic Punk
+Bomberman
+Atomic Punk
+Bomberman II
+Blaster Master Boy
+Bomberman World
+Bomberman '93
+Battle Lode Runner
+Super Bomberman
+Hi-Ten Bomberman
+Bomberman '94
+Super Bomberman 2
+Hi-Ten Chara Bomb
+Wario Blast
+Panic Bomber
+Panic Bomber
+Super Bomberman: Panic Bomber W
+Panic Bomber
+Super Bomberman 3
+Panic Bomber
+Bomberman GB
+Virtual Bomberman
+Super Bomberman 4
+Saturn Bomberman
+Bomberman Collection
+Bomberman GB 3
+Bomberman B-Daman
+Super Bomberman 5
+Neo Bomberman
+Atomic Bomberman
+Bomberman 64
+Saturn Bomberman Fight!!
+Pocket Bomberman
+Bomberman World
+Bomberman Wars
+Bomberman Hero
+Bomberman Fantasy Race
+Bomberman Party Edition
+Bomberman Quest
+BB-Daman Bakugaiden - Victory Road
+Bomberman 64: The Second Attack!
+Bomberman Max
+BB-Daman Bakugaiden V - Final Mega Tune
+Bomberman Land
+Bomberman 2001
+Bomberman Tournament
+Bomberman Online
+Bomberman Kart
+Bomberman 64
+Bomberman Max 2
+Bomberman Generation
+Bomberman Jetters: Legend of Bomberman
+Bomberman Collection Vol. 1
+Bomberman Jetters
+Bomberman Land 2: El Gran Parque Temático
+Bomberman Jetters Game Collection
+Net de Bomberman
+Bomberman Collection Vol. 2
+Bomberman Kart DX
+Bomberman
+Bomberman Hardball
+Bomberman
+Panic Bomber
+Bomberman Land 3
+Hudson Best Collection Volume 1: Bomberman Collection
+Bomberman: Bakufuu Sentai Bombermen
+Bomberman
+Bomberman Land Touch
+Bomberman Act:Zero
+Bomberman Land
+Bomberman Land
+Bomberman Story DS
+Bomberman Live
+Bomberman Land Touch! 2
+Bomberman
+Bomberman Online Japan
+Bomberman Blast
+Bomberman 2
+Bomberman Blitz
+Bomberman Live: Battlefest
+Bomberman
+Super Bomberman R
+Bomber Girl
+Bomberman Online
+Bomberman: La Batalla de los 100 
+Bomberman Chains
+Bomberman
+Bomberman Victory
+Milon's Secret Castle
+Isla Aventura
+Bonk's Adventure
+Far East of Eden: Ziria
+Far East of Eden 2: Manjimaru
+Galaxy Fräulein Yuna
+Castlevania
+Silent Hill 2
+Challenger
+Super Mario Land 2: The 6 Golden Coins
+Pawapuro '94
+Star Soldier
+Star Parodier
+TwinBee
+Binary Land
+Princess Tomato in the Salad Kingdom
+Nuts & Milk
+Parodius Da!
+Momotaro Densetsu
+Rumble Roses
+Tokimeki Memorial
+Bomberman Touch: La Leyenda de la Bomba Mística
+SUPER Momotaro Dentetsu II
+Bomberman Kart 3D
+Super Mario
+Super Mario World
+Donkey Kong
+Undertale
+Among Us
+Bomb It
+Crash Bandicoot
+Peppa Pig
+Touhou Project
+Doki Doki Literature Club!
+WarioWare
+Friday Night Funkin'
+The Binding of Isaac
+Umamusume: Pretty Derby
+Goddess of Victory: NIKKE
+Sanrio / My Melody
+Comunidad
+Año desconocido
+
+@SECTION STAGES
+FASE  [T1]
+Fase Aleatoria
+Campo de Gloria
+Pánico en la Disco
+Locura en el Río
+Parque Saltarín
+El Gran Circo
+Mina Maniaca
+Copito de Nieve
+Rey de la Tumba
+Circuito B-1
+¡Máximo Poder!
+Castillo de Ladrillo
+Ninja en la Casa
+Destino Giratorio
+Tempestad en el Templo
+Derrame Petrolífero
+Pradera de Polen
+Risco de Flores
+Splish-Splash
+Alcatraz
+Pandemia Monstruosa
+Fuera de Alcance
+Sin Tiempo
+¡Apaga las Luces!
+Construye y Destruye
+El Duelo
+Locura en la Plaza
+Callejón sin Salida
+Cámara de Ilusiones
+La Tierra de Hevol
+Oshikura Manju
+Recreo explosivo
+Retro
+Tonada Tormentosa
+Palacio de Cristal
+Escándalo Estrepitoso
+Cancha Futbolera
+Jardín Rocoso
+Campo de Gloria
+Armada Joe
+Torre del Viento
+Blue Resort
+Ciudad Perdida
+Estrella Fugaz
+En movimiento
+Valle nocturno
+Catedral de las sombras
+Ciudadela de plasma
+Castillo magnético
+Escondite
+Canales Paradisíacos
+Todos
+Mapas
+Refinería del Gólem
+Ciudad de Bolsillo
+Fábrica Explosiva
+Laboratorio Eléctrico
+Coliseo de Bombers
+Duelo bajo Cero
+Flechazo bajo cero
+Caramelandia
+Reino Zumbón
+Esquiva Explosiva
+Jaque Explosivo
+Canasta Explosiva
+Furia Volcánica
+Carambola Explosiva
+Adok
+
+@SECTION STAGE_SELECTION
+Fase [T1]-Aleatorio
+Fase [T1]-S[T2]
+Fase [T1]-C[T2]
+Aleatorio
+Fase [T1]-[T2]
+¡¡Vamos!!
+Variante [T1]
+Saturn [T1]
+Clásico [T1]
+Aleatorio
+Aleatorio Saturn
+Aleatorio Clásico
+Fase Aleatoria
+Generado Aleatoriamente
+
+@SECTION GLOSSARY_DETAILS
+GLOSARIO
+Ítems
+Louies
+Bombas especiales
+Maldiciones
+Aún no disponible
+Aún no disponible
+Preparación
+Recoger el ítem
+Bomba colocada
+Explosión y efecto
+Reaparición
+Habilidad en acción
+Segunda prueba
+Salud recuperada
+
+@SECTION ITEM_GLOSARY
+INTRODUCCIÓN A LOS OBJETOS
+ID 0 - Sin definir
+Pendiente de implementar.
+Bomba
+Aumenta en uno tu capacidad de bombas.
+Doble Bomba
+Aumenta en dos tu capacidad de bombas de una vez.
+Triple Bomba
+Aumenta en tres tu capacidad de bombas de una vez.
+Bomba Dorada
+La primera bomba que pongas con todas tus bombas disponibles se vuelve dorada y gana una mejora. ¡También funciona con bombas especiales!
+Fuego
+Aumenta en una casilla el alcance de explosión de tus bombas.
+Doble Fuego
+Aumenta en dos casillas el alcance de explosión de tus bombas.
+Triple Fuego
+Aumenta en tres casillas el alcance de explosión de tus bombas.
+Fuego máximo
+Lleva el alcance de tus explosiones al máximo. ¡Las llamas duran un poquito más!
+Velocidad
+Aumenta un nivel tu velocidad de movimiento.
+Doble Velocidad
+Aumenta dos niveles tu velocidad de movimiento.
+Triple Velocidad
+Aumenta tres niveles tu velocidad de movimiento.
+Velocidad Dorada
+Te da velocidad máxima y te acelera todavía más si sigues corriendo. ¡Dejas un rastro arcoíris!
+Corazón
+Recupera un corazón en el modo Clásico o 10 PV en el modo Barra de salud.
+Corazón doble
+Recupera dos corazones en el modo Clásico o 20 PV en el modo Barra de salud.
+Corazón triple
+Recupera tres corazones en el modo Clásico o 30 PV en el modo Barra de salud.
+Rastreafuegos
+Te muestra hasta dónde llegará cada explosión y cuánto falta para que estalle. Se pone rojo al final.
+Rompebombas
+Reduce en una bomba tu capacidad máxima.
+Rompebombas doble
+Reduce en dos bombas tu capacidad máxima.
+Rompebombas triple
+Reduce en tres bombas tu capacidad máxima.
+Rompebombas máximo
+Reduce a 1 la capacidad máxima de bombas y elimina la Bomba Dorada.
+Cortafuegos
+Reduce en una casilla el alcance de tus explosiones.
+Cortafuegos doble
+Reduce en dos casillas el alcance de tus explosiones.
+Cortafuegos triple
+Reduce en tres casillas el alcance de tus explosiones.
+Cortafuegos máximo
+Reduce el alcance del fuego a 1 y elimina Fuego Máximo.
+Geta
+Reduce un nivel tu velocidad de movimiento.
+Geta doble
+Reduce dos niveles tu velocidad de movimiento.
+Geta triple
+Reduce tres niveles tu velocidad de movimiento.
+Geta máxima
+Reduce la velocidad a 1 y elimina Velocidad Dorada.
+ID 29 - Sin definir
+Pendiente de implementar.
+ID 30 - Sin definir
+Pendiente de implementar.
+ID 31 - Sin definir
+Pendiente de implementar.
+Invisibilidad
+Te hace invisible durante 10 segundos.
+Pateabombas
+Te permite patear las bombas al caminar contra ellas.
+Pateabombas dorado
+Patea juntas las bombas alineadas. Empiezan despacio, aceleran y pueden destruir hasta dos capas de bloques blandos tras recorrer al menos tres casillas. Con Golpeabombas, mantén brevemente la dirección hacia una bomba para patearla.
+Golpeabombas
+Te permite golpear las bombas para lanzarlas por el aire.
+Golpeabombas dorado
+Manda la bomba cuatro casillas hacia adelante. Rebota en bloques y explota al aterrizar en suelo libre.
+Guante de poder
+Te permite recoger y lanzar bombas.
+Superguante de poder
+Te deja agarrar y lanzar bombas. Si sostienes una un rato, se vuelve Devastadora.
+Alineabombas
+Te permite colocar las bombas que te quedan formando una línea delante de ti.
+Alineabombas dorado
+Coloca una fila de bombas; la más lejana explota tras un segundo y las demás en orden inverso cada 0,15 segundos.
+Guante malabarista
+Te permite lanzar bombas rápidamente hacia delante.
+Guante malabarista dorado
+Lanza bombas a cuatro casillas. Tras seis lanzamientos, espera 3 segundos para recargar. ¡También devuelve las que te caen encima!
+ID 43 - Sin definir
+Pendiente de implementar.
+ID 44 - Sin definir
+Pendiente de implementar.
+ID 45 - Sin definir
+Pendiente de implementar.
+ID 46 - Sin definir
+Pendiente de implementar.
+ID 47 - Sin definir
+Pendiente de implementar.
+Repelente
+Crea un campo personal de repulsión que mantiene alejados a otros jugadores.
+Empujón
+Te permite empujar hacia delante a jugadores cercanos.
+Empujón dorado
+Requiere un jugador a un máximo de dos casillas delante. Lanza una onda dorada que empuja jugadores y bombas. Aturde al chocar contra un muro. Recarga: 1,5 segundos.
+Detonador
+Te permite interactuar con la bomba que tienes justo delante y montarte sobre ella.
+Taladro
+Te permite perforar bloques blandos y empujar bombas una casilla hacia delante.
+Bala explosiva
+Mantén pulsado el botón de bomba para cargarla y dispararla como proyectil.
+Gasolina
+Tus bombas explotan antes y el fuego dura más. Con Poderosa o Cereza, ¡todavía más!
+Bombilla
+En Oscuridad, recoge hasta tres Bombillos para aumentar tu luz a ×1.5, ×2 y ×2.5. Sustituye la Linterna.
+Linterna
+Ilumina un cono frente a ti en escenarios oscuros.
+Gasolina
+Tus bombas explotan antes y el fuego dura más. Con Poderosa o Cereza, ¡todavía más!
+ID 58 - Sin definir
+Pendiente de implementar.
+ID 59 - Sin definir
+Pendiente de implementar.
+ID 60 - Sin definir
+Pendiente de implementar.
+ID 61 - Sin definir
+Pendiente de implementar.
+ID 62 - Sin definir
+Pendiente de implementar.
+ID 63 - Sin definir
+Pendiente de implementar.
+Disfraz
+Te transforma en otro personaje y permite resistir un golpe.
+Chaleco
+Te vuelve invencible por poco tiempo.
+Calavera
+Te aplica una maldición temporal aleatoria que puede contagiarse por contacto.
+Traspasabombas
+Te permite atravesar bombas.
+Traspasamuros
+Te permite atravesar bloques blandos.
+ID 69 - Sin definir
+Pendiente de implementar.
+ID 70 - Sin definir
+Pendiente de implementar.
+ID 71 - Sin definir
+Pendiente de implementar.
+ID 72 - Sin definir
+Pendiente de implementar.
+ID 73 - Sin definir
+Pendiente de implementar.
+ID 74 - Sin definir
+Pendiente de implementar.
+ID 75 - Sin definir
+Pendiente de implementar.
+ID 76 - Sin definir
+Pendiente de implementar.
+ID 77 - Sin definir
+Pendiente de implementar.
+ID 78 - Sin definir
+Pendiente de implementar.
+ID 79 - Sin definir
+Pendiente de implementar.
+Fusión
+Te permite fusionarte temporalmente con otros jugadores y compartir sus habilidades.
+Escudo
+Mantén D para bloquear las explosiones que lleguen desde el frente.
+Cohete
+Mantén D para elevarte y evitar los peligros que tengas debajo.
+Disfraz de bomba
+Mantén D para disfrazarte de bomba.
+Bomba fantasma
+Pulsa D para colocar una bomba falsa inofensiva y engañar a los demás.
+Deslizar
+Pulsa D para avanzar rápidamente con un impulso.
+Latigo
+Botón Especial: golpea las 3 casillas siguientes. Aturde 1/2,5/4 s y hace saltar bombas e ítems 1/2/3 casillas. Recarga 2 s. En la tercera casilla también hace soltar ítems.
+Pistola
+Botón Especial: dispara una bala hasta 8 casillas; daño directo, detona bombas, rompe bloques blandos y atraviesa ítems al destruirlos. Recarga 10 s.
+Pistola de agua
+Botón Especial: dispara agua hasta 10 casillas atravesando bloques blandos; aturde 3 s, apaga mechas y llamas, empuja ítems. Recarga 7 s.
+Conjuro de bombas
+Boton Especial: invoca una bomba a dos casillas, incluso tras un muro; si no es posible, usa la casilla adyacente. Consume una bomba, mecha de hasta 1.5 s, recarga 0.375 s.
+Resorte
+Salta sobre obstáculos y muévete una casilla en el aire. Puedes rebotar en bombas, ¡pero cuidado con el fuego y los huecos!
+Arpón
+Botón especial: atrae la primera bomba compatible o jugador vulnerable desde 2–7 casillas hasta la casilla adyacente al origen. Rompe el hielo del objetivo; aturde al jugador 1 s y suelta ítems según las reglas. Las paredes detienen el gancho. Recarga 4 s.
+Lanzallamas
+Botón especial: carga inmóvil 0,5 s llenando hasta 4 casillas; luego fuego móvil durante 5 s con velocidad -60%. Cada bloque blando destruido resta alcance. Quema ítems; las paredes lo detienen. No permite otras habilidades activas. Tus llamas directas no te dañan. Recarga 20 s al terminar.
+ID 93 - Sin definir
+Pendiente de implementar.
+ID 94 - Sin definir
+Pendiente de implementar.
+ID 95 - Sin definir
+Pendiente de implementar.
+Vida extra (1-UP)
+Si te derrotan, vuelves a aparecer y se generan hasta tres bloques con objetos para ayudarte.
+Escudo dorado
+Mantén pulsado el botón especial para protegerte del fuego. Te mueves más lento y no puedes poner bombas mientras te cubres.
+ID 98 - Sin definir
+Pendiente de implementar.
+ID 99 - Sin definir
+Pendiente de implementar.
+ID 100 - Sin definir
+Pendiente de implementar.
+ID 101 - Sin definir
+Pendiente de implementar.
+ID 102 - Sin definir
+Pendiente de implementar.
+ID 103 - Sin definir
+Pendiente de implementar.
+ID 104 - Sin definir
+Pendiente de implementar.
+ID 105 - Sin definir
+Pendiente de implementar.
+ID 106 - Sin definir
+Pendiente de implementar.
+ID 107 - Sin definir
+Pendiente de implementar.
+ID 108 - Sin definir
+Pendiente de implementar.
+ID 109 - Sin definir
+Pendiente de implementar.
+ID 110 - Sin definir
+Pendiente de implementar.
+ID 111 - Sin definir
+Pendiente de implementar.
+Llama interior
+Cuando te derrotan, explotas con tu alcance de fuego actual y las llamas duran el doble.
+ID 113 - Sin definir
+Pendiente de implementar.
+ID 114 - Sin definir
+Pendiente de implementar.
+ID 115 - Sin definir
+Pendiente de implementar.
+ID 116 - Sin definir
+Pendiente de implementar.
+ID 117 - Sin definir
+Pendiente de implementar.
+ID 118 - Sin definir
+Pendiente de implementar.
+ID 119 - Sin definir
+Pendiente de implementar.
+ID 120 - Sin definir
+Pendiente de implementar.
+ID 121 - Sin definir
+Pendiente de implementar.
+ID 122 - Sin definir
+Pendiente de implementar.
+ID 123 - Sin definir
+Pendiente de implementar.
+ID 124 - Sin definir
+Pendiente de implementar.
+ID 125 - Sin definir
+Pendiente de implementar.
+ID 126 - Sin definir
+Pendiente de implementar.
+ID 127 - Sin definir
+Pendiente de implementar.
+Intercambio
+Al recogerlo, intercambias posiciones automáticamente con otro jugador.
+Escudo dorado
+Mantén pulsado el botón especial para protegerte del fuego. Te mueves más lento y no puedes poner bombas mientras te cubres.
+Cohete dorado
+Variante dorada del ítem base; efecto específico aún por definir.
+Disfraz de bomba dorado
+Variante dorada del ítem base; efecto específico aún por definir.
+Bomba fantasma dorada
+Variante dorada del ítem base; efecto específico aún por definir.
+Deslizar dorado
+Variante dorada del ítem base; efecto específico aún por definir.
+Látigo dorado
+Variante dorada del ítem base; efecto específico aún por definir.
+Pistola dorada
+Variante dorada del ítem base; efecto específico aún por definir.
+Pistola de agua dorada
+Variante dorada del ítem base; efecto específico aún por definir.
+Conjuro de bombas dorado
+Variante dorada del ítem base; efecto específico aún por definir.
+Resorte dorado
+Variante dorada del ítem base; efecto específico aún por definir.
+Arpón dorado
+Botón especial: mismo efecto y recarga de 4 s que el arpón normal. Reemplaza cualquier otro especial D.
+Lanzallamas dorado
+Botón especial: mismo efecto y recarga de 20 s al terminar que el lanzallamas normal. Reemplaza cualquier otro especial D.
+Bomba relámpago
+Tus bombas explotan en chispas eléctricas mortales en lugar de fuego normal.
+Bomba divisible
+Al interactuar con esta bomba, se divide en varias bombas más pequeñas.
+Bomba radiocontrolada
+Mantén A al colocarla, dirígela con las flechas y suelta A para detonarla.
+ID 144 - Sin definir
+Pendiente de implementar.
+ID 145 - Sin definir
+Pendiente de implementar.
+Bomba de boliche
+Al patearla o lanzarla, sigue rodando y empuja a quien encuentre a su paso.
+Bomba de sal
+Lanza ráfagas de sal que no activan otras bombas. En Barra de salud, un golpe te deja sin PV.
+Bomba Misil
+Despega tras un segundo y explota al chocar. Si la pateas, lanzas o golpeas, ¡sale en esa dirección!
+Bomba Luminosa
+Explota diagonalmente con un patrón en forma de X.
+Bomba estrella
+Cuando la golpeas o lanzas, vuela en arco hacia el jugador más cercano.
+Bomba de succión
+Atrae hacia sí otras bombas alineadas en la misma fila o columna.
+Reservado
+No disponible.
+ID 153 - Sin definir
+Pendiente de implementar.
+ID 154 - Sin definir
+Pendiente de implementar.
+ID 155 - Sin definir
+Pendiente de implementar.
+ID 156 - Sin definir
+Pendiente de implementar.
+ID 157 - Sin definir
+Pendiente de implementar.
+ID 158 - Sin definir
+Pendiente de implementar.
+ID 159 - Sin definir
+Pendiente de implementar.
+ID 160 - Sin definir
+Pendiente de implementar.
+Bomba remota dorada
+Pulsa B para detonar al instante la bomba remota dorada que elijas.
+Bomba Devastadora Dorada
+Su explosión cubre un cuadrado de 7×7 casillas en vez de 5×5.
+ID 163 - Sin definir
+Pendiente de implementar.
+ID 164 - Sin definir
+Pendiente de implementar.
+ID 165 - Sin definir
+Pendiente de implementar.
+ID 166 - Sin definir
+Pendiente de implementar.
+ID 167 - Sin definir
+Pendiente de implementar.
+ID 168 - Sin definir
+Pendiente de implementar.
+ID 169 - Sin definir
+Pendiente de implementar.
+ID 170 - Sin definir
+Pendiente de implementar.
+ID 171 - Sin definir
+Pendiente de implementar.
+ID 172 - Sin definir
+Pendiente de implementar.
+ID 173 - Sin definir
+Pendiente de implementar.
+ID 174 - Sin definir
+Pendiente de implementar.
+ID 175 - Sin definir
+Pendiente de implementar.
+ID 176 - Sin definir
+Pendiente de implementar.
+Bomba remota
+Te permite detonar tus bombas manualmente.
+Bomba perforante
+Tus explosiones atraviesan objetos y bloques blandos.
+Bomba de goma
+Tus bombas rebotan al ser lanzadas o al chocar contra obstáculos.
+Bomba poderosa
+Tu primera bomba tiene una potencia de fuego muy superior.
+Bomba mina
+Tu primera bomba se convierte en una mina terrestre que explota si alguien la pisa.
+Bomba buscadora
+Tu primera bomba persigue a jugadores cercanos.
+Bomba devastadora
+Tu primera bomba crea una gran explosión cuadrada.
+Bomba cereza
+Las llamas de tus bombas permanecen activas mucho más tiempo de lo normal.
+Bomba burbuja
+Tus bombas avanzan más rápido al patearlas y llegan más lejos al lanzarlas.
+Bomba apilable
+Se fusiona con otras bombas. Pile Big toma el mayor fuego y luego suma 3 por bomba extra. La dorada atraviesa más bloques y puede heredar el fuego perforante.
+Bomba pesada
+Tu primera bomba no se puede mover con patadas ni golpes normales.
+Bomba imán
+Tu primera bomba avanza hacia el enemigo que detecte en la misma fila o columna.
+Bomba relámpago
+Tus bombas explotan en chispas eléctricas mortales en lugar de fuego normal.
+Bomba divisible
+Al interactuar con esta bomba, se divide en varias bombas más pequeñas.
+Bomba radiocontrolada
+Mantén A al colocarla, dirígela con las flechas y suelta A para detonarla.
+Reloj
+Mientras lo lleves, los rivales, sus bombas y los objetos del escenario avanzan al 25 % de su velocidad. Tú y tus bombas siguen al 100 %.
+Bomba agrietada
+Una bomba frágil que explota al lanzarla o al chocar contra una pared.
+Bomba de boliche
+Al patearla o lanzarla, sigue rodando y empuja a quien encuentre a su paso.
+Bomba de sal
+Lanza ráfagas de sal que no activan otras bombas. En Barra de salud, un golpe te deja sin PV.
+Bomba misil
+Despega tras un segundo y explota al chocar. Si la pateas, lanzas o golpeas, ¡sale en esa dirección!
+Bomba luminosa
+Explota diagonalmente con un patrón en forma de X.
+Bomba estrella
+Cuando la golpeas o lanzas, vuela en arco hacia el jugador más cercano.
+Bomba de succión
+Atrae hacia sí otras bombas alineadas en la misma fila o columna.
+Bomba lateral
+Sus llamas se desvían a los lados al chocar con paredes o bloques blandos. Pueden volver a rebotar mientras tengan alcance.
+ID 201 - Sin definir
+Pendiente de implementar.
+ID 202 - Sin definir
+Pendiente de implementar.
+ID 203 - Sin definir
+Pendiente de implementar.
+ID 204 - Sin definir
+Pendiente de implementar.
+ID 205 - Sin definir
+Pendiente de implementar.
+ID 206 - Sin definir
+Pendiente de implementar.
+ID 207 - Sin definir
+Pendiente de implementar.
+ID 208 - Sin definir
+Pendiente de implementar.
+ID 209 - Sin definir
+Pendiente de implementar.
+ID 210 - Sin definir
+Pendiente de implementar.
+ID 211 - Sin definir
+Pendiente de implementar.
+ID 212 - Sin definir
+Pendiente de implementar.
+ID 213 - Sin definir
+Pendiente de implementar.
+ID 214 - Sin definir
+Pendiente de implementar.
+ID 215 - Sin definir
+Pendiente de implementar.
+ID 216 - Sin definir
+Pendiente de implementar.
+ID 217 - Sin definir
+Pendiente de implementar.
+ID 218 - Sin definir
+Pendiente de implementar.
+ID 219 - Sin definir
+Pendiente de implementar.
+ID 220 - Sin definir
+Pendiente de implementar.
+ID 221 - Sin definir
+Pendiente de implementar.
+ID 222 - Sin definir
+Pendiente de implementar.
+ID 223 - Sin definir
+Pendiente de implementar.
+ID 224 - Sin definir
+Pendiente de implementar.
+Bomba remota dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba perforante dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba de goma dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba poderosa dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba mina dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba buscadora dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba devastadora dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba cereza dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba burbuja dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba apilable dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba pesada dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba imán dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba relámpago dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba divisible dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba radiocontrolada dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+ID 240 - Sin definir
+Pendiente de implementar.
+Bomba agrietada dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba de boliche dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba de sal dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba misil dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba luminosa dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba estrella dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba de succión dorada
+Variante dorada de la bomba; efecto específico aún por definir.
+Bomba lateral dorada
+Sus llamas doradas rebotan lateralmente en paredes y bloques blandos sin límite de rebotes, mientras les quede alcance.
+ID 249 - Sin definir
+Pendiente de implementar.
+ID 250 - Sin definir
+Pendiente de implementar.
+ID 251 - Sin definir
+Pendiente de implementar.
+ID 252 - Sin definir
+Pendiente de implementar.
+ID 253 - Sin definir
+Pendiente de implementar.
+ID 254 - Sin definir
+Pendiente de implementar.
+ID 255 - Sin definir
+Pendiente de implementar.
+ID 256 - Sin definir
+Pendiente de implementar.
+ID 257 - Sin definir
+Pendiente de implementar.
+ID 258 - Sin definir
+Pendiente de implementar.
+ID 259 - Sin definir
+Pendiente de implementar.
+ID 260 - Sin definir
+Pendiente de implementar.
+ID 261 - Sin definir
+Pendiente de implementar.
+ID 262 - Sin definir
+Pendiente de implementar.
+ID 263 - Sin definir
+Pendiente de implementar.
+ID 264 - Sin definir
+Pendiente de implementar.
+ID 265 - Sin definir
+Pendiente de implementar.
+ID 266 - Sin definir
+Pendiente de implementar.
+ID 267 - Sin definir
+Pendiente de implementar.
+ID 268 - Sin definir
+Pendiente de implementar.
+ID 269 - Sin definir
+Pendiente de implementar.
+ID 270 - Sin definir
+Pendiente de implementar.
+ID 271 - Sin definir
+Pendiente de implementar.
+ID 272 - Sin definir
+Pendiente de implementar.
+Bomba de hielo
+Congela la zona durante unos segundos y deja el suelo resbaladizo.
+Bomba huracán
+Crea un torbellino que expulsa y aturde a los jugadores cercanos.
+ID 275 - Sin definir
+Pendiente de implementar.
+ID 276 - Sin definir
+Pendiente de implementar.
+ID 277 - Sin definir
+Pendiente de implementar.
+ID 278 - Sin definir
+Pendiente de implementar.
+ID 279 - Sin definir
+Pendiente de implementar.
+ID 280 - Sin definir
+Pendiente de implementar.
+ID 281 - Sin definir
+Pendiente de implementar.
+ID 282 - Sin definir
+Pendiente de implementar.
+ID 283 - Sin definir
+Pendiente de implementar.
+ID 284 - Sin definir
+Pendiente de implementar.
+ID 285 - Sin definir
+Pendiente de implementar.
+ID 286 - Sin definir
+Pendiente de implementar.
+ID 287 - Sin definir
+Pendiente de implementar.
+ID 288 - Sin definir
+Pendiente de implementar.
+ID 289 - Sin definir
+Pendiente de implementar.
+ID 290 - Sin definir
+Pendiente de implementar.
+ID 291 - Sin definir
+Pendiente de implementar.
+ID 292 - Sin definir
+Pendiente de implementar.
+ID 293 - Sin definir
+Pendiente de implementar.
+ID 294 - Sin definir
+Pendiente de implementar.
+ID 295 - Sin definir
+Pendiente de implementar.
+ID 296 - Sin definir
+Pendiente de implementar.
+ID 297 - Sin definir
+Pendiente de implementar.
+ID 298 - Sin definir
+Pendiente de implementar.
+ID 299 - Sin definir
+Pendiente de implementar.
+ID 300 - Sin definir
+Pendiente de implementar.
+ID 301 - Sin definir
+Pendiente de implementar.
+ID 302 - Sin definir
+Pendiente de implementar.
+ID 303 - Sin definir
+Pendiente de implementar.
+ID 304 - Sin definir
+Pendiente de implementar.
+ID 305 - Sin definir
+Pendiente de implementar.
+ID 306 - Sin definir
+Pendiente de implementar.
+ID 307 - Sin definir
+Pendiente de implementar.
+ID 308 - Sin definir
+Pendiente de implementar.
+ID 309 - Sin definir
+Pendiente de implementar.
+ID 310 - Sin definir
+Pendiente de implementar.
+ID 311 - Sin definir
+Pendiente de implementar.
+ID 312 - Sin definir
+Pendiente de implementar.
+ID 313 - Sin definir
+Pendiente de implementar.
+ID 314 - Sin definir
+Pendiente de implementar.
+ID 315 - Sin definir
+Pendiente de implementar.
+ID 316 - Sin definir
+Pendiente de implementar.
+ID 317 - Sin definir
+Pendiente de implementar.
+ID 318 - Sin definir
+Pendiente de implementar.
+ID 319 - Sin definir
+Pendiente de implementar.
+ID 320 - Sin definir
+Pendiente de implementar.
+Manzana
+Al recogerlo, añade puntos. Valor pendiente de definir.
+Helado
+Al recogerlo, añade puntos. Valor pendiente de definir.
+Pastel
+Al recogerlo, añade puntos. Valor pendiente de definir.
+Paleta
+Al recogerlo, añade puntos. Valor pendiente de definir.
+Papas fritas
+Al recogerlo, añade puntos. Valor pendiente de definir.
+ID 326 - Sin definir
+Pendiente de implementar.
+ID 327 - Sin definir
+Pendiente de implementar.
+ID 328 - Sin definir
+Pendiente de implementar.
+ID 329 - Sin definir
+Pendiente de implementar.
+ID 330 - Sin definir
+Pendiente de implementar.
+ID 331 - Sin definir
+Pendiente de implementar.
+ID 332 - Sin definir
+Pendiente de implementar.
+ID 333 - Sin definir
+Pendiente de implementar.
+ID 334 - Sin definir
+Pendiente de implementar.
+ID 335 - Sin definir
+Pendiente de implementar.
+ID 336 - Sin definir
+Pendiente de implementar.
+ID 337 - Sin definir
+Pendiente de implementar.
+ID 338 - Sin definir
+Pendiente de implementar.
+ID 339 - Sin definir
+Pendiente de implementar.
+ID 340 - Sin definir
+Pendiente de implementar.
+ID 341 - Sin definir
+Pendiente de implementar.
+ID 342 - Sin definir
+Pendiente de implementar.
+ID 343 - Sin definir
+Pendiente de implementar.
+ID 344 - Sin definir
+Pendiente de implementar.
+ID 345 - Sin definir
+Pendiente de implementar.
+ID 346 - Sin definir
+Pendiente de implementar.
+ID 347 - Sin definir
+Pendiente de implementar.
+ID 348 - Sin definir
+Pendiente de implementar.
+ID 349 - Sin definir
+Pendiente de implementar.
+ID 350 - Sin definir
+Pendiente de implementar.
+ID 351 - Sin definir
+Pendiente de implementar.
+ID 352 - Sin definir
+Pendiente de implementar.
+ID 353 - Sin definir
+Pendiente de implementar.
+ID 354 - Sin definir
+Pendiente de implementar.
+ID 355 - Sin definir
+Pendiente de implementar.
+ID 356 - Sin definir
+Pendiente de implementar.
+ID 357 - Sin definir
+Pendiente de implementar.
+ID 358 - Sin definir
+Pendiente de implementar.
+ID 359 - Sin definir
+Pendiente de implementar.
+ID 360 - Sin definir
+Pendiente de implementar.
+ID 361 - Sin definir
+Pendiente de implementar.
+ID 362 - Sin definir
+Pendiente de implementar.
+ID 363 - Sin definir
+Pendiente de implementar.
+ID 364 - Sin definir
+Pendiente de implementar.
+ID 365 - Sin definir
+Pendiente de implementar.
+ID 366 - Sin definir
+Pendiente de implementar.
+ID 367 - Sin definir
+Pendiente de implementar.
+
+@SECTION LOUIE_GLOSARY
+LOUIES
+Habilidad especial: A
+Louie
+Kerooi
+Lanza las bombas que tienes delante, como el ítem Golpeabombas.
+Hanerooi
+Da un salto para superar una casilla normal o esquivar explosiones breves.
+Marooi
+Rueda a gran velocidad hasta que un obstáculo lo detiene. Ideal para esquivar y recoger ítems.
+Galooi
+Patea bloques blandos hacia delante. Al golpear otros bloques, les transmiten el impulso y provocan reacciones en cadena. Muy útil al inicio de la partida.
+Magicalooi
+Coloca todas tus bombas disponibles delante de ti, como el ítem Alineabombas.
+Nagurooi
+Golpea a otros jugadores y los aturde brevemente, creando una oportunidad para atraparlos entre dos bombas.
+Mamorooi
+Usa su casco para bloquear explosiones en la dirección en que miras. También evita que las bombas que caen desde arriba te aturdan si no mantienes presionado el botón C.
+Tamerooi
+Dispara fuego casi al instante, pero te ralentiza brevemente mientras recarga su poder.
+Metalooi
+Resiste dos golpes. Puedes lanzarlo como un cohete, pero lo perderás. Tras recibir un golpe, te mueves más despacio hasta que el Louie se destruye.
+Louie robótico 2
+Variante robótica con ataque especial.
+Warooi
+Empuja a otros jugadores hacia delante con un golpe de hombro.
+Digitalooi
+Se teletransporta hasta un rival situado en línea recta.
+Torooi
+Convierte cualquier bomba frente a ti en un ítem. Aprovecha el instante adecuado del cronómetro de batalla para conseguir ítems útiles.
+Bottlooi
+Lanza botellas rápidamente para empujar bombas, destruir ítems y ralentizar ligeramente a otros jugadores.
+Bundorooi
+Guarda una bomba en su bolso para que puedas colocarla en cualquier otro lugar.
+Gozarooi
+Al pulsar el botón C, se desliza en la dirección elegida. En las demás direcciones aparecen siluetas falsas para confundir a tus rivales.
+Tatarooi
+Crea una maldición que puede aplicarse al jugador o eliminar la que ya tenga. Úsalo cerca de tus rivales para contagiarlos por sorpresa.
+Buckarooi
+Lanza un bumerán que recoge ítems sobre bloques duros y blandos. También detona las bombas que toca.
+
+@SECTION SKULLS_GLOSARY
+MALDICIONES
+Efecto aplicado con la mecánica real de la Calavera.
+Calavera
+Velocidad extrema
+Corre mucho más rápido de lo normal.
+Velocidad inestable
+Su velocidad oscila mientras se desplaza.
+Lentitud
+Se mueve mucho más despacio.
+Fuego mínimo
+Sus bombas tienen el alcance mínimo de fuego.
+Mecha corta
+Sus bombas explotan antes de lo normal.
+Mecha larga
+Sus bombas tardan más en explotar.
+Sin bombas
+No puede colocar bombas mientras dura el efecto.
+Bombas automáticas
+Coloca bombas automáticamente sin pulsar el botón.
+Desorientación
+Invierte las direcciones de movimiento durante el tiempo configurado.
+Invisibilidad total
+El bomber se desvanece al entrar y salir; permanece invisible para todos durante el tiempo configurado.
+Condena calavera
+Genera una bomba devastadora al recibir la maldición y otra cada 3 segundos, con la mitad de mecha.
+Oscuridad absoluta
+Deja un círculo de visión alrededor del jugador; el resto del escenario queda oscuro.
+Marionetas
+Los demás imitan al bomber afectado, pero los clones no atraviesan paredes ni bloques blandos.
+Manos agujereadas
+Suelta un objeto de tu inventario cada 0.5 segundos, con una breve sacudida.
+Pies resbaladizos
+Cada casilla que pisas se cubre temporalmente de hielo y provoca deslizamientos.
+Bombas fantasma
+Ves bombas falsas que desaparecen sin explotar.
+
+@SECTION SHOP
+Tienda
+GACHA BOM
+Agotado
+¡Nuevo Personaje!
+[T1]
+Gratis
+€[T1]
+¡Pulsa A para insertar [T1] monedas!
+¡Parece que necesitarás más monedas!
+¡Felicidades! ¡Ya los tienes a todos!
+¡Echa un vistazo al GACHA BOM para más personajes!
+Tiros: [T1]
+¡Echa un vistazo a la tienda para más personajes!
+¡¡Exclusivo!!
+No Disponible
+Color SNES
+Morado SNES
+
+@SECTION CUSTOMIZATION_SKINS
+Apariencia de Bomberman
+Apariencia de Louie
+Apariencia de bomba
+APARIENCIAS DE LOUIE
+Próximamente...
+Personalización
+
+@SECTION MATCH_HUD_TITLES
+Power Bomberman [T1]\nUn homenaje no oficial a Bomberman\n[T2] Un grupo de aficionados\nBomberman (c) 1983-2019 Hudson Soft./Konami\n\nEste juego está en desarrollo.\nTodo está sujeto a cambios.
+RONDA [T1]
+RONDA INFINITA
+VICTORIA A [T1] SET
+COMIENZA LA PARTIDA
+BLOQUES
+ATAQUE AÉREO
+BATALLA DE PUNTUACIÓN
+¿BATALLA?
+Espectador
+Mapa completo
+Cámara grupal
+Jugadores
+Cámara libre
+Jugador
+Bot
+Revenge
+HUD
+Modo
+Zoom
+o
+Clic central
+
+@SECTION RESULTS_PAUSE
+¡¡¡PRECAUCIÓN!!!
+Esta Fase no tiene bordes. ¡Te puedes caer!
+Resultados
+Marcadores
+Empieza la Ronda No. [T1]
+¿Cancelar la Partida?
+STG
+Batalla Definitiva
+Regresar
+Forzar Empate
+Menú Principal
+¿Regresar al menú principal?
+¿Forzar empate?
+Batalla local en pausa
+Espectando online
+Modo Turbo
+Local
+Restantes [T1] - Ronda [T2]
+Ronda [T1]
+Mapa desconocido
+Variante desconocida
+Amplio [T1]
+Restantes [T1]
+Jugando
+Hurry Up
+Pausa
+Restantes [T1]/[T2]
+Muerte súbita
+Online
+Eliminado - Espectando
+Restantes [T1]/[T2] equipos
+Sala: [T1]
+Ronda [T1] - Partida finalizada
+Revancha
+Red [T1]
+Extendido [T1]
+Preparándose
+Servidor: [T1]
+
+@SECTION MODIFIER_MINECRAFT
+Minecraft
+Cinco corazones, empuje y taladro iniciales. El taladro rompe bloques blandos en tres golpes y el fuego causa daño continuo.
+Combate con cinco corazones.
+
+@SECTION MODIFIER_PUSHABLE_BLOCKS
+Bloques movibles
+Empuja bloques blandos al caminar contra ellos. Se deslizan hasta chocar y transmiten el movimiento a otros bloques y bombas.
+Empuja los bloques blandos para deslizarlos.
+
+@SECTION TOUCH_UI
+Cancelar
+Guardar
+Nombre del preset
+Buscar
+Salir
+Aceptar
+Volver
+Elegir
+Aleatorio
+Favorito
+Paleta -
+Paleta +
+Variante
+Presets
+Avanzado
+Confirmar
+Continuar
+Cuadrado
+Redondeado
+Circular
+Cruceta
+Inicio
+Acciones
+Gatillos
+Interfaz
+Individual
+Grupo
+Todos
+Separa los botones
+Arrastra los botones
+Aplicar a
+Selección
+Restablecer
+Escala [T1]
+Opacidad [T1]
+Forma [T1]
+Restaurar todo
+Ver partida
+Volver a fila
+Expulsar a [T1]
+Sí
+No
+Votar para expulsar
+Sin candidatos
+Ajustes de batalla
+Seleccionar fase
+Añadir bots
+Actualizar sala
+Jugador [T1]
+Sin jugadores
+Configurar
+Votar expulsión
+Actualizar
+Cerrar
+Nueva versión disponible
+Overpowered se ha actualizado a la [T1]
+Tu versión: [T1]
+Guardar cambios
+Buscar o crear partida
+Buscar partida
+Iniciando LAN...
+Buscando partida...
+START
+SEL
+CHAT
+HUD
+CAM
+TAB

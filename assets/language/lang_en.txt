@@ -1,0 +1,3663 @@
+@POWER_BOMBERMAN_LANG_CURRENT
+
+@SECTION MAIN_MENU
+PRESS START
+Main Menu
+Game Start
+Shop
+Item Help
+Custom
+Options
+Exit
+Mode Select
+Normal Mode
+Battle Mode
+Score Mode
+Endurance Mode
+Watching the demo
+Setting up a battle
+
+@SECTION COMMON_VALUES
+Red
+Blue
+Yellow
+Green
+Pink
+Cyan
+No Team
+Yes
+No
+Random
+∞
+Normal
+Fast
+Long
+Permanent
+First
+All
+Low
+Default
+High
+Extreme
+
+@SECTION CONFIRMATION_MESSAGES
+Are you sure you want to save the stage settings?
+Are you sure you want to restore the default settings?\nCustom Item, Louie and Music configuration will be lost.
+Are you sure you want to set all item numbers to 0?
+Are you sure you want to reset all Handicap settings?
+Are you sure you want to copy the Handicap settings\nof this player to all other players?
+There are many unconfirmed changes.\nAre you sure you want to discard them?
+Are you sure you want to save the stage settings?\nThis will affect the Local Battle as well.
+Are you sure you want to load the stage settings?
+
+@SECTION STARTUP
+COMMUNITY-INSPIRED MOD\nBuilt from ideas and feedback shared by the community.\n\nThis mod is based on POWER BOMBERMAN.\nAll credit for the original fangame belongs to its creator JEI\nand the Power Bomberman development team.\n\nPower Bomberman [T1]
+MADE IN RETROBADAS
+
+@SECTION BATTLE_MENU
+Battle Mode Select
+Quick Battle
+Local Battle
+Online Battle
+Battle Trial
+Tournament
+[T1] human / [T2] CPU
+Battle against CPU
+[T1]/[T2] players
+
+@SECTION COM_DIFFICULTY
+Choose the COM Level
+Easy
+Normal
+Hard
+Master
+
+@SECTION BATTLE_SETUP
+Select Stage Size
+Select Combatant Types
+Select Characters
+Select Rules
+Select Game Type
+Configure Gameplay
+Select Stage
+Specific Settings
+Standard
+Wide
+Survival Battle
+Reversi Battle
+Dodge Battle
+Score Battle
+Single Match
+Free-for-all
+Tag Match
+Team Battle
+Ready!!
+Locked
+Select Teams
+Select Stage Variant
+Start
+Confirm
+
+@SECTION BATTLE_RULES
+COM Level
+Sets the difficulty of COM players.
+Easy
+Hard
+Intense
+Master
+Match Number
+Sets the wins required to win the match.
+Game Type
+Choose free-for-all or team battle.
+Time Limit
+Sets the time limit for each round.
+Speed Scaling
+Adjusts game speed scaling.
+Fixed
+Player Carry
+Sets when other players can be carried.
+Pre-Hurry
+Always
+Item Interaction
+Sets which items resist fire.
+All Burnable
+Evil Fireproof
+All Fireproof
+Spread Items
+Enables or disables item spreading.
+No Screen Wrap Until
+Limits screen wrapping for a period of time.
+Glove Range
+Adjusts the glove throw range.
+Drop Items on Stun
+Sets how many items are dropped when stunned.
+Bonus Game
+
+@SECTION BATTLE_RULES_LIFE
+Life Type
+Choose classic hearts or a health bar.
+Classic
+Health Bar
+Max Hearts
+Limits the number of hearts.
+Hit Invincibility
+Sets invincibility time after taking damage.
+Louie Protection
+Allows Louie to protect the player from damage.
+Cosplay Protection
+Allows a costume to protect the player from damage.
+Max Health
+Sets the maximum health.
+Start Health
+Sets health at the start of the round.
+Damage
+Adjusts damage level in health mode.
+Regeneration
+Sets health regeneration speed.
+Regen Delay
+Sets the delay before health regenerates.
+Max Healing
+Limits maximum healing.
+
+@SECTION BATTLE_RULES_HURRY_UP
+Sudden Death
+Sets the sudden death mode.
+Chaotic
+Hurry Time
+Sets when Hurry Up starts.
+Hurry End
+Sets when Hurry Up block drops end.
+Pressure Blocks
+Choose damage or instant death from pressure blocks.
+Damage
+Instant Death
+Final Area Size
+Sets the size of the final area free of blocks.
+Final Area Shape
+Choose the shape of the final area.
+Rectangle
+Circle
+Diamond
+Cross
+SPIRAL
+LINES
+TOP/BOT
+RINGS
+SNAKE
+V-SNAKE
+CORNERS
+DIAGONAL
+PINCH
+BOX
+CORNER-WAVE
+DUAL-DIAG
+CHAOTIC
+RANDOM
+CROSS
+QUADRANTS
+ZIPPER
+HOURGLASS
+ZIGZAG WAVE
+DIAMOND
+
+@SECTION BATTLE_RULES_REVENGE
+Revenge Bomber
+Sets the revenge mode for eliminated players.
+Super
+Hyper
+Revenge Type
+Choose the revenge bomb type.
+Quick
+Highlighted
+Slippery
+Powerful
+Revenge Lockout
+Sets the revenge lockout time.
+Cooldown
+Sets the revenge bomb cooldown.
+Fire Range
+Sets revenge blast range.
+
+@SECTION BATTLE_RULES_BOMBS
+Bomb Rules
+Configures fuses and explosion behavior.
+Bomb Fuse
+Sets the fuse time before explosion.
+Explosion Type
+Choose how bomb flames spread.
+Dynamic
+Flames advance in stages with dynamic propagation.
+Expansive
+Flames expand in stages; timing depends on the moveset.
+Instant
+Flames spread without delay between tiles.
+Fire Duration
+Sets how long flames remain active.
+Disappearance Time
+Sets the flame disappearance time.
+
+@SECTION BATTLE_RULES_BOMB_INTERACTIONS
+Bomb Interactions
+Configures interactions between bombs and players.
+Special Bombs
+Sets how many bombs may use the special type.
+While Grabbed
+Sets what happens to the fuse while being carried.
+Reset Fuse
+Hold Fuse
+Drop on Explode
+While Invincible
+Sets bomb behavior during invincibility.
+No Flame Trick
+Bomb Domino
+Enables or disables bomb domino interactions.
+Bomb Knockout
+Sets bomb knockout behavior.
+Power Bombs Only
+Lethal
+
+@SECTION BATTLE_RULES_SKULL
+Skull Type
+Choose how curses spread between players.
+Tag
+Spread
+Skull Duration
+Sets how long a curse lasts.
+Stacking
+Sets whether new curses replace or stack.
+Replace
+A new curse replaces previous curses.
+Stack
+Multiple curses may coexist with independent timers.
+Effects
+Select available skull effects.
+Unstable Speed
+Low Fire
+Short Fuse
+Long Fuse
+No Bombs
+Auto Bombs
+
+@SECTION BATTLE_RULES_BASIC_STATS
+Max Basics
+Configures basic upgrade limits.
+Max Bombs
+Limits the number of bombs that can be placed.
+Max Fire Range
+Limits maximum blast range.
+Max Speed
+Limits maximum movement speed.
+
+@SECTION BATTLE_RULES_MOVESET
+Moveset
+Configures player movement style.
+Sub-pixel Precision
+Sets subpixel position precision.
+Native Float
+Cornering / Autoslide
+Sets cornering assistance.
+Strict
+Light
+Standard
+Strong
+Aggressive
+Collision Width
+Sets the collision area width.
+Turn Buffer
+Sets the turning buffer.
+Speed Curve
+Choose the movement speed curve.
+Power Bomberman
+Super Bomberman 1
+Super Bomberman 2
+Super Bomberman 3
+Super Bomberman 4
+Super Bomberman 5
+Custom
+
+@SECTION BATTLE_HANDICAP
+Handicap
+Select Handicap
+Copy Handicap
+Life Handicap on Revive
+No Extra Heart
+Recycle Hearts
+
+@SECTION BATTLE_ITEMS
+Items
+Select Items
+Item Info
+No Item Help description available.
+Amount: [T1]
+Total: [T1]/[T2]
+Debug ON
+Unlimited
+(Restricted)
+Debug OFF
+
+@SECTION BATTLE_LOUIES
+Louies
+Select Louies
+Louie Minimum
+Minimum number of Louie eggs that may be placed on the stage.
+The smallest number of random Louie eggs\nthat might appear in soft blocks.
+Louie Maximum
+Maximum number of Louie eggs that may be placed on the stage.
+The biggest number of random Louie eggs\nthat might appear in soft blocks.
+
+@SECTION BATTLE_MUSIC
+Music
+Select Music
+Random Music Track
+
+@SECTION BATTLE_PRESETS
+Battle Presets
+Full Configuration
+Single Option
+Option
+Save new preset
+No free slots
+Saved
+Loaded
+Deleted
+Canceled
+Preset name
+Overwrite this preset?
+Delete this preset?
+No saved presets
+CPU Level
+Team Battle
+Match Wins
+Round Timer
+Sudden Death
+Revenge Bomber
+Bomb Fuse & Effects
+Bomb Interactions
+Movement
+Life & Health
+Skull
+Item Protection
+Player Carry
+Speed Scaling
+Upgrade Limits
+Item Spread
+Glove & Pressure
+Battle Bonus
+Spawns & Rotation
+Stage Items
+Louies
+Battle Music
+Save new Custom
+
+@SECTION BATTLE_SPAWNS
+Standard Arena
+Wide Arena
+Shuffle
+Rotation
+Player Swap
+All Positions
+Center
+Corners
+Edges
+Cross
+Ring
+Quadrants
+Compact
+Layout Preview
+Default: [T1]
+[T1] tiles
+
+@SECTION TURBO_MODE
+Inventory
+TURBO - INVENTORY
+STAGE: [T1]    LIVES: [T2]
+TIME: [T1]s    SCORE: [T2]
+BOMBS: [T1]/[T2]  FIRE: [T3]/[T4]  SKATES: [T5]/[T6]
+PLAYER UNAVAILABLE
+Items
+Effects
+None currently
+[T1] total
+Item #[T1]
+BONUS
+ x
+MAX [T1] +1
+BOMBS
+FIRE
+SKATES
+MAX REACHED
+Stats
+BOMBS: [T1]/[T2]
+FIRE: [T1]/[T2]
+SKATES: [T1]/[T2]
+
+@SECTION FOOTERS
+[B^][Bv] Choose [BA] Confirm
+[B^][Bv] Choose [BA] Confirm [BB] Back
+[BA] Confirm   [B<][B^][Bv][B>] Move   [BT] Change
+[B^][Bv][B<][B>] Choose [BA] Confirm [BB] Back
+[B<][B>] Choose [BA] Confirm [BB] Back
+[B<][B>] Choose [BA] Confirm [BB] Back [BC] Random Choice
+[B^][Bv][B<][B>] Choose [BA]/[BS] Confirm [BB] Back\n[BA] Variants [BC] Random [BD] Favorite [BL]/[BR] Palette
+[BA] Confirm [BB] Back
+[B^][Bv] Choose   [BA] Confirm   [BB] Back\n[BC] Save settings   [BD] Restore defaults
+[BC] -1  [BA] +1  [BB] Start  [BT] Item Info\n[BL] Set selected to 0  [BR] Fill remaining  [BD] Clear all items
+[B^][Bv][B<][B>] Choose [BS] Confirm [BA] Toggle [BB] Cancel
+[B^][Bv] Player  [B<][B>] Field  [BC] -1  [BA] +1/Choose\n[BL] Copy  [BD] Clear all  [BS] Save  [BB] Back
+[B^][Bv] Player  [BA] Paste  [BB]/[BL] Cancel\n[BD] Copy to all  [BS] Finish copying
+[B^][Bv][B<][B>] Item  [BC] -1  [BA] +1\n[BB] Back
+[B^][Bv][B<][B>] Louie  [BC] Previous  [BA] Select\n[BB] Back
+Chosen tracks: [T1]/[T2]\n[B^][Bv] Choose [BS] Confirm [BA] Toggle [BB] Back [BC] Play/Stop
+[BA] Next Match [BB] Cancel Battle [BC] Frag Board
+[BA] End Battle [BC] Frag Board
+[BA] OK
+[B^][Bv] Scroll [BA] OK
+[B^][Bv] Choose [B<][B>] Change [BB] Back
+[B^][Bv][B<][B>] Choose [BA] Change Controls\n[BC]+[BD] Remove Player [BB] Back
+[BA] Join/Confirm [BB] Back
+Press Enter to confirm or Escape to cancel
+[B^][Bv] Choose [BA] Confirm [BB] Back [BC] Remove
+[B^][Bv] Choose [BA] Change [BB] Back
+Press Enter to confirm or Escape to cancel\nLeave as blank for no password lock
+[B^][Bv] Choose [BA] Confirm [BC] Refresh [BB] Back
+[BS] Start [BA] Ready [BB] Leave Room [BC] Command List
+[BA] Ready [BB] Leave Room [BC] Command List
+[B^][Bv][B<][B>] Choose [BA] Kick Player [BB] Cancel
+[B^][Bv][B<][B>] Choose [BA] Change Team [BB] Cancel
+[BA] Next Match [BC] Frag Board
+[BS] Start [BA] Ready [BC] Command List
+[BA] Ready
+[B^][Bv] Choose [B<][B>] Change [BB] Back
+[B^][Bv][B<][B>] Choose [BA] Purchase [BB] Back
+[B^][Bv] Choose [B<][B>] Change [BB] OK
+[B^][Bv] Choose [BA] Change [BB] OK
+Press the key you want to use to toggle the Chat.
+[BA] Insert Coins [BB] Back
+[BS] Start [BA] Ready [BC] Change Stage [BB] Back
+[BA] Ready [BB] Back
+[BA] Cancel
+[B^][Bv] Choose   [BA] Confirm   [BB] Back\n[BC] Save settings   [BD] Load settings
+[B<][B>] Choose  [BC] Previous [BA] Next  [Bv] Rules\n[BS] Confirm [BB] Back
+[B^][Bv] Choose  [B<]/[BC] Previous  [B>]/[BA] Next\n[BS] Confirm [BB] Back
+[B^][Bv][B<][B>] Choose   [BL]/[BR] Palette   [BT] Next Variant   [BB] Back
+Palette
+Variant
+[B<][B>] Variant [B^][Bv]/[BL][BR] Palette [BD] Favorite\n[BA] OK [BB] Back
+[B^][Bv][B<][B>] Choose   [BL]/[BR] Palette   [BB] Back
+[B^][Bv] Choose [B<][B>] Set [BA] Toggle\n[BS] Apply [BB] Cancel
+[BS] Start [BA] Ready [BC] Menu [BD] View Settings [BB] Back\n[BL] Options
+[BA] Ready [BC] Menu [BD] View Settings [BB] Back\n[BL] Options
+[B^][Bv][B<][B>] Browse [BB] Back\nCurrent game settings - read only
+[B^][Bv][B<][B>] Move  [BL]/[BR]: Category  [BA] Toggle\n[BB] Save/Back  [BC] Advanced  [BD] Favorite
+[B^][Bv] Option  [B<][B>] Change  [BA] Save  [BB] Cancel\n[BC] Reset  [BD] Set Default  [BL]/[BR]: Reset All
+[BD]: Advanced
+[B^][Bv][B<][B>] Choose [BA]/[BD] Toggle [BB] Back
+[B^][Bv] Choose  [B<]/[BC] Previous  [B>]/[BA] Next\n[BD] Advanced  [BS] Confirm [BB] Back
+Configure Discord activity and privacy.
+[B^][Bv] Select  [BA] Toggle  [BB] Back
+[BA] Confirm [BB] Back [BC] Random [BD] Favorite\n[BL]/[BR] Palette [BT] Variant [BT]+[BL]/[BR] Appearance
+P[T1] appearance selector\n[BA] Open [BB] Back
+P[T1] appearance selector\n[BL]/[BR] Palette [BA] Save [BB] Back
+[T1]\n[BA] Variant [BL]/[BR] Palette  [BC] Reset [BB] Back
+[BA] Confirm [BB] Back [BT]+[BL]/[BR] Appearances
+[T1]\n[BL]/[BR] Palette [BB] Back
+[T1]\n[BA] Confirm [BB] Cancel
+[T1]\n[BC]/[BA] Palette [BL]/[BR] Player [BB] Back
+[T1]\n[BA] Variant [BC] Reset [BB] Back
+[T1]\n[BL]/[BR] Palette  [BC] Reset [BB] Back
+[T1]\n[BC] Reset [BB] Back
+[T1]\n[BB] Back
+[T1]\n[BL]/[BR] Player [BB] Back
+[T1]\n[B^][Bv][B<][B>] Choose   [BT] Next Variant   [BB] Back
+[T1]\n[B^][Bv][B<][B>] Choose   [BB] Back
+[B<][B>] Variant [BD] Favorite\n[BA] OK [BB] Back
+[B^][Bv]/[BL][BR] Palette [BD] Favorite\n[BA] OK [BB] Back
+[T1]\n[B^][Bv][B<][B>] Choose   [BL]/[BR] Palette   [BT] Next Variant   [BB] Back
+[T1]\n[B^][Bv][B<][B>] Choose   [BL]/[BR] Palette   [BB] Back
+P
+[B<][B>] Stage  [B^][Bv] Skip 5  [BL][BR] Category\n[BA] Select  [BC] Random  [BD] Favorite  [BB] Back
+[B^][Bv] Variant  [BA] Confirm  [BB] Back
+Add
+Clear
+Remove
+Fill
+Use the left/right arrows to change tabs.
+A Load / C Edit / D Delete / Start Save / B Back
+Select: Presets / A: Choose / B: Back
+Select: Advanced presets
+A Load / C Rename / D Delete / Start Save / B Back
+[B^][Bv] Choose  [BA] Load  [BS] Save  [BB] Back\n[BC] Rename  [BD] Delete
+[B^][Bv] Choose  [BC][BA] Adjust  [BB] Back\n[BT] Presets
+Select: Save presets for this rule
+[B^][Bv] Choose  [B<][B>]/[BC][BA] Adjust  [BD] Advanced\n[BT] Presets  [BS] Confirm  [BB] Back
+[B^][Bv] Choose  [B<][B>]/[BC][BA] Adjust\n[BT] Presets  [BS] Confirm  [BB] Back
+[B<][B>] Panel  [BC][BA] Adjust  [Bv] Rules\n[BT] Presets  [BS] Confirm  [BB] Back
+[B^][Bv] Option  [B<][B>]/[BC][BA] Adjust\n[BT] Presets  [BB] Back
+[B^][Bv] Pattern  [BA]/[BD] Toggle\n[BT] Presets  [BB] Back
+[B^][Bv] Option  [B<][B>] Type  [BA] Apply\n[BD] Variant  [BT] Presets  [BB] Back
+[B^][Bv] Effect  [B<][B>]/[BC][BA]/[BD] Toggle\n[BT] Presets  [BB] Back
+[B^][Bv] Option  Timer unavailable\n[BT] Presets  [BB] Back
+[B^][Bv] Choose  [BA]/[BS] Save new\n[BT]/[BB] Back
+[B^][Bv] Choose  [BA] Load  [BS] Overwrite\n[BC] Rename  [BD] Delete  [BT]/[BB] Back
+[B^][Bv] Choose  No free slots\n[BT]/[BB] Back
+[B<][B>] Panel  [Bv] Rules\n[BT] Presets  [BS] Confirm  [BB] Back
+[B^][Bv] Choose  Option locked\n[BT] Presets  [BS] Confirm  [BB] Back
+[B^][Bv] Choose  [BA]/[BS] Save new\n[BB] Back
+[B^][Bv] Choose  [BA] Load  [BS] Overwrite\n[BC] Rename  [BD] Delete  [BB] Back
+[B^][Bv] Choose  No free slots\n[BB] Back
+[B^][Bv] Choose  [B<]/[BC] Previous  [B>]/[BA] Next\n[BB] Back
+[B<][B>] Category  [BA] ON/OFF all  [BD] Presets\n[Bv] Cards  [BB] Back
+[BA] ON/OFF  [BC] Edit  [BD] Favorite  [BS] Finish text\n[B^][Bv][B<][B>] Move  [BB] Back
+L/R: categories
+B: back
+LEFT/RIGHT: choose  A: load  C: save custom  B: close
+[B<][B>] Category  [BA] ON/OFF all  [BD] Presets\n[Bv] Cards  [BB] Back
+[B<][B>] Value  [BC] Reset  [BD] Default\n[BA]/[BS] Save  [BB] Cancel
+C: Reset
+B: Back
+[B^][Bv] Select  [BA] Toggle/Rescan\n[B<][B>] Copy folder  [BB] Back
+[B<][B>] Choose  [BA] Confirm  [BB] Main menu
+[B^][Bv] Move  [BA] Open  [BB] Back  [BD] Explorer\n[BC] Delete  [BL] Rename  [BR] New mod\n[BT] Enable/disable  [B<][B>] Priority  F5: Rescan
+[B^][Bv] Option  [B<][B>] Priority\n[BA] Select  [BB] Back  [BD] Open Explorer
+[B^][Bv] Event  [BB] Back\n[BD] Open Explorer  R: Rescan
+[B^][Bv][B<][B>] Select\n[BB] Back  [BD] Open Explorer
+[B^][Bv] Scroll [BB] Back
+[B^][Bv] Scroll [BA] Open Link [BB] Back
+[B^][Bv] Choose [B<][B>] Toggle [BD] Advanced [BB] Back
+[B<][B>] Change [BB] Back
+[BS]/Enter: browse results  [BC] keyboard  [BB] back
+[B^][Bv][B<][B>] Move  [BA] Open  [BD] Search  [BB] Back
+[BS]/Enter Results  [BC] Keyboard  [BB] Back
+[B^][Bv] Move  [B<][B>] Adjust  [BA] Open  [BS] Type  [BB] Back
+[B^][Bv][B<][B>] Move  [BA] Type  [BS] Results  [BB] Back
+[BA] Close  [BB] Back
+Ctrl+Shift+F7: close
+UP/DOWN: player   LEFT/RIGHT: palette
+L/R: player
+[B^][Bv] Choose [BA] Join [BL] Players [BR] Stage Config\n[BD] Customize [BC] Refresh [BB] Back
+[B^][Bv] Scroll [BL] Players [BR] Stage Config [BB] Back
+[LEFT] Previous     [RIGHT] Next     [Esc] Close
+Select: A    Back: B
+Back: B
+[BL]/[BR] TAB  [B^]/[Bv] LIST  [BB] MENU
+A: INVENTORY   UP/DOWN: MENU   B: RESUME
+[B^][Bv][B<][B>] Select\n[BC] Export sprites/palettes  [BD] Open Explorer  [BB] Back
+[BB] Cancel
+[BA] Enter  [BB] Back\n[BC] New folder  [BD] Open Explorer  R: Rescan
+F2 Rename  Del Remove  M Move
+F1: Close | Wheel: Scroll
+[BB] Back  [BA] Inspect  [BD] Explorer\n[BT] Palette  [BC] Export  R: Rescan  F2: Rename
+[B^][Bv] Scroll  [BT] Palette  [BB] Back\n[BA] Pause
+F1: Close | Wheel: Scroll
+F1: Close | + Folder: Add | Remove: Forget folder
+
+@SECTION MODIFIERS_SHARED_MENU
+Modifiers
+Modifiers Settings
+General
+Favorites
+No favorite modifiers yet.
+Favorite
+Advanced Settings
+No advanced settings for this modifier yet.
+Set Default
+Reset All
+Save & Back
+Customize Modifier
+Intensity
+Reset
+Players
+Stage
+Other
+Items
+Bombs
+Advanced Settings
+Presets
+Classic
+Chaos
+Custom
+Load
+Save custom
+Custom preset missing
+Preset loaded
+Preset saved
+Active
+Edited
+Enable all
+Disable all
+No modifiers in this category
+ALL
+NONE
+Custom preset unavailable
+LIVE
+ITEM PICKED
+HIT!
+BOMB PLANTED
+BOOM
+
+@SECTION MODIFIERS_COMMON_VALUES
+Slow
+Rare
+Frequent
+Short
+Weak
+Strong
+Light
+Dark
+Blackout
+Few
+Many
+Minimum
+Instant
+Gradual
+Delayed
+Direct
+Ordered
+Light
+Medium
+Players
+Bombs
+Everything
+Heavy
+Speed Up
+Slow Down
+Alternating
+Instant
+Smooth
+Push
+Heavy
+Stop
+All items
+Basic items
+Power-ups
+Special items
+Everyone
+Bounce
+Unlimited
+High
+Maximum
+Keep speed
+Soft
+Hard
+Reverse
+Randomize
+Left/right
+Continuous
+Small
+Large
+Low
+High
+[T1] Tile
+ tiles
+
+@SECTION MODIFIER_FULL_POWER
+Full Power
+Everyone starts powered up with the items you choose.\nBlock Density decides how crowded the arena begins.
+Start with the chosen power-ups
+Block Density
+Drop Amount
+Item distribution
+Same items
+Varied items
+Special items
+FIRST DROPS
+
+@SECTION MODIFIER_MAX_SPEED
+Max Speed
+Everyone starts at top speed.\nKeep moving and you can build even more momentum.
+All Bombermen move at top speed
+Speed Curve
+Speed multiplier
+Acceleration
+Turning
+
+@SECTION MODIFIER_RAIN
+Rain
+Storms darken the arena and soak the battlefield.\nRain can shorten bomb fire, while thunder can flash or stun everyone.
+Rain affects visibility and bombs
+Duration
+Frequency
+Intensity
+Fire Debuff
+Half Range
+Thunder
+Visual
+Stun
+STORM
+THUNDER
+THUNDER + STUN
+
+@SECTION MODIFIER_TIME_FLUCTUATION
+Time Fluctuation
+The whole match speeds up and slows down over time.\nPlayers, bombs and bomb fuses all follow the changing pace.
+Game speed changes during battle
+Mode
+Chaotic
+Minimum Speed
+Maximum Speed
+Change Interval
+Transition
+Transition curve
+Eased
+TIME x[T1]
+
+@SECTION MODIFIER_SOLID_PLAYERS
+Player Collision
+Bombermen can bump into and push each other.\nCrowded paths become much harder to escape.
+Players can collide and push
+Push Strength
+Collision
+Chain Push
+
+@SECTION MODIFIER_BOMBERVOROUS_PLANTS
+Bombervorous Plants
+Hungry plants appear on open tiles and get in the way.\nWatch your path around players, bombs and items.
+Hungry plants appear in the arena
+Spawn Rate
+PLANT APPEARS
+
+@SECTION MODIFIER_METEORS
+Meteors
+Warning marks appear before meteors crash down.\nKeep moving or get caught in the impact.
+Meteors fall on the battlefield
+Frequency
+Warning time
+Target selection
+Near players
+Away from players
+Fall pattern
+Single
+Triple
+Barrage
+METEOR WARNING
+METEOR IMPACT
+
+@SECTION MODIFIER_BOMB_PUSHERS
+Bomb Pushers
+Trucks cross the arena and push movable bombs.\nA safe bomb can suddenly become your problem.
+Trucks push bombs across the arena
+Spawn Rate
+BOMB PUSHER
+
+@SECTION MODIFIER_SPAWNING_SOFT_BLOCKS
+Spawning Soft Blocks
+Destroyed soft blocks slowly grow back.\nRoutes can close again as the match goes on.
+Soft blocks return after destruction
+Respawn Rate
+Frequency
+Respawn style
+Respawn delay
+Block selection
+Near players
+Near bombs
+Return chance
+SOFT BLOCK RETURNS
+
+@SECTION MODIFIER_DARKNESS
+Darkness
+Most of the arena is hidden in darkness.\nStay close to light and watch what appears around you.
+Darkness limits the view of the arena
+Darkness Level:
+Pulse:
+Darkness Time:
+Hide Players:
+Light Circles
+Circle Size
+
+@SECTION MODIFIER_SIDE_MAGNETS
+Side Magnets
+Magnets at the sides pull movable bombs across the arena.\nBombs may slide away from where you left them.
+Side magnets pull movable objects
+Magnet Strength
+Cycle Speed
+
+@SECTION MODIFIER_NO_SCREEN_WRAP
+No Screen Wrap
+Leaving one side no longer sends you to the other.\nThe edges of the arena become real walls.
+Crossing the edge no longer wraps
+
+@SECTION MODIFIER_MOVING_BLOCKS
+Moving Blocks
+Some destructible blocks move during the match.\nPaths can open or close while you are playing.
+Soft blocks move around the arena
+Blocks Moved
+Move Interval
+Move pattern
+Horizontal
+Vertical
+Mixed
+Travel distance
+Warning time
+Collision behavior
+Avoid obstacles
+BLOCK MOVES
+
+@SECTION MODIFIER_ITEM_BURST
+Item Burst
+Some item blocks release extra copies when broken.\nOne pickup can turn into a scramble for loot.
+Destroyed blocks release extra items
+Extra Items
+Burst Chance
+Burst chance
+Extra items
+Burst pattern
+Random directions
+Cross pattern
+Mixed directions
+Adjacent tiles
+Burst radius
+Item selection
+Same item
+Weighted random
+Include special items
+
+@SECTION MODIFIER_ITEM_DECAY
+Item Decay
+Items left on the floor disappear after a while.\nGrab what you need before it is gone.
+Items disappear after some time
+Lifetime
+ITEM DECAYED
+
+@SECTION MODIFIER_ITEM_MAGNETISM
+Item Magnetism
+Nearby items hop toward the closest player.\nUseful pickups may come to you—or to a rival first.
+Nearby items move toward players
+Attraction Radius
+Attraction speed
+Target preference
+Nearest player
+Lowest power
+Random player
+Through obstacles
+Affected items
+Retain target
+
+@SECTION MODIFIER_SLIPPERY_FLOOR
+Slippery Floor
+Bombermen keep sliding after you release a direction.\nStopping and turning takes more planning.
+Movement continues on slippery tiles
+Slide Time
+Slide duration
+Friction
+Very slippery
+
+@SECTION MODIFIER_SWAP_POSITIONS
+Swap Positions
+Two living Bombermen periodically trade places.\nA safe position can change in an instant.
+Players periodically swap positions
+Swap Interval
+Swap selection
+All: random rotation
+All: shuffled
+All: ordered
+Warning time
+SWAP
+POSITIONS SWAPPED
+
+@SECTION MODIFIER_ARENA_JOLT
+Arena Jolt
+The arena occasionally jolts players, bombs and items.\nPlans can shift by a tile without warning.
+The arena jolts players and objects
+Jolt Interval
+Frequency
+Jolt intensity
+Warning time
+Affected objects
+JOLT
+ARENA JOLT
+
+@SECTION MODIFIER_FAKE_BLOCKS
+Fake Blocks
+Some soft blocks are only illusions and disappear.\nYou cannot trust every wall you see.
+Some soft blocks are illusions
+Fake Density
+FAKE BLOCK!
+
+@SECTION MODIFIER_HIDDEN_ITEMS
+Hidden Items
+Floor items stay hidden until someone gets close.\nExplore carefully to uncover pickups.
+Items remain hidden until revealed
+Reveal Radius
+Reveal trigger
+Proximity
+On explosion
+Periodically
+Reveal duration
+While nearby
+Permanent
+Visible to
+Local player
+Hint style
+Silhouette
+Glow
+
+@SECTION MODIFIER_ITEM_SHUFFLE
+Item Shuffle
+Floor items periodically change into other valid items.\nWaiting too long may change the pickup you wanted.
+Floor items change into other items
+Shuffle Interval
+Shuffle interval
+Item pool
+Enabled items
+Shuffle mode
+Random replacement
+Different item
+Rotate items
+Shuffle chance
+Preserve rarity
+ITEM SHUFFLE
+
+@SECTION MODIFIER_BOMB_MAGNETISM
+Bomb Magnetism
+Nearby bombs pull toward one another in short hops.\nBomb formations can shift after you place them.
+Bombs attract or repel one another
+Attraction Radius
+Pull Interval
+Pull strength
+Polarity
+Attract
+Repel
+Through obstacles
+Bomb types
+Rubber bombs
+All movable bombs
+BOMB MAGNET
+
+@SECTION MODIFIER_CONVEYOR_BOMBS
+Conveyor Bombs
+Movable bombs are periodically kicked in one direction.\nThe conveyor direction changes as the match continues.
+Conveyor effects move bombs
+Conveyor Interval
+Conveyor Speed
+Direction
+Right
+Clockwise
+Move pattern
+Pulses
+Coverage
+Every row
+Alternating rows
+Alternating columns
+Random lanes
+Collision behavior
+Push
+CONVEYOR KICK
+
+@SECTION MODIFIER_MOVING_ITEMS
+Moving Items
+Items hop to nearby open tiles during the match.\nPickups will not always stay where you saw them.
+Items move around the arena
+Move Interval
+Speed
+Move pattern
+Away from players
+Toward players
+Continue forward
+Travel range
+Turn pattern
+New direction
+Same direction
+Obstacles
+Go around
+
+@SECTION MODIFIER_BOUNCY_BOMBS
+Bouncy Bombs
+Kicked bombs bounce off obstacles instead of stopping.\nOne kick can send a bomb around several corners.
+Kicked bombs bounce off obstacles
+Bounce Count
+Kick speed
+Bounce mode
+Bounce on walls
+Bounce on bombs
+Bounce on both
+Bounce angle
+Reflect
+Turn clockwise
+Turn counterclockwise
+Bounce effect
+Collision mode
+
+@SECTION MODIFIER_REFLECTING_WALLS
+Reflecting Walls
+Fly past the edge? The wall bounces you right back into the fight.
+Bounce back in when you fly off the edge.
+
+@SECTION MODIFIER_FALLING_BOMB_PATTERNS
+Air Raid
+Heads up! Bombs rain down across the arena in waves. Find a safe spot before they land: the attacks get faster as the battle goes on.
+Bombs incoming! Dodge each wave before it hits.
+Staggered impacts
+Rotate patterns
+Pattern density
+Bomb density
+Drop timing
+Simultaneous
+Staggered
+Wave frequency
+Relaxed
+Intense
+Audio warning
+Auxiliary bombs
+Golden bombs
+
+@SECTION MODIFIER_TONGUE_BLOCKS
+Tongue Blocks
+Watch those blocks! Some stick out their tongues and block your path when you least expect it.
+Amount
+
+@SECTION MODIFIER_RING_ROPES
+Ring Ropes
+Push against the ropes and spring into action! Only works in Ring.
+Bouncy ropes that launch you in Ring.
+
+@SECTION MODIFIER_JUMPSCARE
+Jumpscare
+Each client independently has a configurable 1%-10% chance per second to see Foxy for 1 second, including online.
+A one-second visual and audio scare with a configurable 1%-10% chance each second.
+Strong
+
+@SECTION MODIFIERS_STAGE_EXTRAS
++ [T1]
+Spawns
+Surprise Floor
+Note Items
+Slot Machine
+Blizzard
+Short Screen Wrap
+Short Screen Wrap
+Aladdin Bomber
+
+@SECTION MOD_LIBRARY
+Resource Pack
+Turbo Mode
+Bomb skins
+Character skins
+Item skins
+Custom music
+On
+Off
+Rescan
+PNG files
+Tracks
+Restart to apply character changes
+Select type
+Turbo
+Classic
+High score: [T1]
+Root
+Inspect
+Contents
+Packages
+Priority
+Enable package
+Disable package
+No files
+Bombs
+Characters
+Items
+Music
+Toggle
+Change priority
+Restart to apply
+Rescan mods
+Animated previews 1x
+Original
+Mod
+Normal bomb
+Blow bomb
+Bowling bomb
+Crumble bomb
+Danger bomb
+Land mine
+Light bomb
+Pene bomb
+Pile bomb
+Big pile bomb
+Power bomb
+Reserved
+Reserved
+RC bomb
+Wind bomb
+Remote off bomb
+Rubber bomb
+Star bomb
+Vacuum bomb
+Trace bomb
+NES
+Match phases
+Round start
+The intro ends and combat becomes active.
+Hurry Up
+The Hurry Up phase begins.
+Final duel
+2 opponents remain after more than 2 were alive. Once per round.
+Last survivor
+A team drops from 2 or more alive to 1, with opponents left.
+Actions and states
+Power-up
+Collects a positive upgrade with 6 upgrades or fewer.
+High power
+Collects a positive upgrade with more than 6 upgrades.
+Penalty
+Loses health or collects a negative item.
+Bomb traffic
+Places their first available bomb with many bombs on the field.
+Burn
+Enters the persistent burn state, not each damage tick.
+Stun
+Enters the stunned state, not when the same stun is extended.
+Eliminations
+First blood
+First KO of the round, including self or environmental KOs.
+Elimination
+A KO occurs, unless a special voice is selected.
+Self-KO
+The KO is attributed to the victim, not the arena.
+Multiple KOs
+Second enemy KO by the same attacker in a 2 s streak.
+Results
+Round victory
+The game announces a round winner.
+Draw / time
+The game announces a round draw.
+Audio files
+Drop audio here
+Drag unavailable
+A: folder / R: scan
+Copied
+Skipped
+Rename mod
+Delete mod
+Enter the new mod name (max. 48 characters).
+Remove [T1] from the library? Windows will try to send it to the Recycle Bin.
+The operation failed. Check permissions and whether the mod is in use.
+Package removed from the library.
+To change capitalization only, use a different name first.
+Export the base sprites and available palettes for this category?\nExisting files are preserved. Restart the game to apply visual changes.
+Export finished.
+Exporting sprites
+Could not start export. Check the folder and DLL.
+Export cancelled. Exported files were kept.
+Failed
+Folder name (max. 48 characters). Leave blank to cancel.
+Invalid or reserved folder name.
+Could not create folder. Check path, permissions and depth.
+A folder or file with that name already exists.
+New name (max. 48 characters; audio extension is kept).
+Remove [T1]? It will be moved to mods_deleted/music_files.
+Destination folder relative to music/ (use . for the root). Empty cancels.
+Destination folder does not exist or is invalid.
+Could not complete the operation. Check the name, permissions and files in use.
+Local skins
+New skin name (max. 48 characters).
+Drop here
+Movement
+Animations
+Revenge / Ride
+Walk
+Carry
+Lift
+Jump
+Ride
+HUD
+Panic
+Lose
+Stun
+Defeat
+Idle
+Win
+Revenge
+Ride: win
+Ride: lose
+Character poses (without mount)
+Drop an image onto a mod
+Change the icon of [T1]? pack.png will be replaced.
+Could not change the icon. Use PNG, JPG or BMP (max. 1024 x 1024 and 16 MB).
+Drop one PNG, JPG or BMP image onto a mod card.
+Export format
+Individual frames
+Spritesheet per bomb
+Atlas of all bombs
+Frame size:
+Existing files are not overwritten.
+Up/Down: Format   L/R: Size   A: Export   B: Back
+Fire
+Individual atlas
+All fire atlas
+Up/Down: Format   A: Export   B: Back
+Classic Fire
+Cherry Fire
+Piercing Fire
+NES
+Export and edit PNGs in fire/
+Images
+Skins
+Categories
+Bomber
+[Bv]/[B^]: Select   [BA]: Open   [BB]: Back
+
+@SECTION OPTIONS_MENU
+Options
+Configure the general game settings.
+Change this game setting.
+Back
+Clear Data
+Clear saved data and persistent progress.
+Remaining
+Results
+Search Settings
+Search
+Type to search...
+No matching settings
+Type a setting or category name
+Results
+Open the selected setting
+Keyboard search
+Recent searches
+Typing
+Results
+Virtual keyboard
+Select a result to edit
+Current value
+Quick adjust
+
+@SECTION OPTIONS_VIDEO
+Video
+Display scaling, fullscreen, and V-Sync.
+Window mode
+Choose the native window mode.
+Windowed
+Fullscreen
+Fullscreen
+Toggle fullscreen display mode.
+Dynamic title
+Show the current menu, match and room in the window title.
+Playing Local
+Playing Online
+Allow resizing
+Allow resizing while windowed.
+Window Scale
+Change the size of the game window.
+Scaling
+Choose how game pixels are scaled or filtered.
+Nearest Neighbor
+Linear Interpolation
+Max NN + LI
+2x NN + LI
+
+@SECTION OPTIONS_VIDEO_HURRY_UP
+Hurry Up
+Configure Hurry Up warnings and effects.
+Configure the warning, music and visual effects for Hurry Up.
+Warning Time
+No advance warning. Hurry Up starts normally.
+Warn 5s early; show Get Ready.
+Warn 10s early; show both titles.
+Warn 15s early; titles start at 10s.
+Warn 20s early; titles start at 10s.
+Warning Style
+Progressive
+Early Preview
+Intense
+Classic: titles and optional alarm.
+Progressive: gentle pulse and Get Ready countdown.
+Early Preview: countdown with both titles.
+Intense: faster pulses and repeated alarm.
+Alarm Sound
+Play the advance warning alarm.
+Arena Pulse
+Pulse the arena border during Warning.
+Music Speed Up
+At Hurry Up
+At Warning
+Speed up music when Hurry Up begins.
+Speed up music at the start of Warning.
+Gradually speed up music during Warning.
+Reset Music on Hurry Up
+Restart the battle music at Hurry Up.
+Activation
+None
+Warning
+Both
+Disables the Hurry Up effects.
+Apply effects during Hurry Up only.
+Apply effects during Warning only.
+Apply effects during Warning and Hurry Up.
+Hurry Up Intensity
+Adjust the strength of the Hurry Up effect.
+Adjusts the overall intensity of the vignette and danger pulse.
+Vignette
+Darken and tint the edges red with a smooth radial gradient.
+Danger Pulse
+Set the continuous red pulse during the selected phase, independently of the alarm.
+Hurry Up Indicator
+Choose the color of the Hurry Up indicator.
+Black
+Red
+White
+Yellow
+Blue
+Green
+Hide the falling-block indicator.
+Show a black falling-block indicator.
+Show a red falling-block indicator.
+Show a white falling-block indicator.
+Show a yellow falling-block indicator.
+Show a blue falling-block indicator.
+Show a green falling-block indicator.
+Indicator Size
+Set the initial size of the Hurry Up indicator.
+Set the initial size of the block indicator.
+Indicator Opacity
+Adjust transparency of the Hurry Up indicator.
+Set the opacity of the block indicator.
+WARNING!
+GET READY!
+
+@SECTION OPTIONS_PERFORMANCE
+Performance
+FPS cap, particle reduction, particle budget, effects, and background performance for smoother play.
+FPS Cap
+Limit how many frames per second the game renders.
+FPS
+V-Sync
+Sync frames with the monitor to reduce tearing.
+Syncs with the monitor to prevent tearing; may add input lag.
+May reduce input lag, but can cause screen tearing.
+Timer mode
+Frame-based
+Advances one tick per frame; FPS drops may slow down the game.
+Real time
+Compensates FPS drops to keep game timers more consistent.
+Automatic
+Enables compensation during FPS drops; returns to classic timing when stable.
+Show FPS counter
+Show or hide the FPS counter during gameplay.
+FPS counter position
+Choose which screen corner displays the FPS counter.
+Top left
+Top right
+Bottom left
+Bottom right
+Particle Reduction
+Reduce visual particles to improve performance.
+Particle Budget
+Set the maximum number of particles on screen.
+Unlimited
+Effect Amount
+Control the amount of visual effects.
+Low
+Medium
+High
+BG FPS
+Cap frame rate when the game is in the background.
+BG Effects
+Reduce effects while another window has focus.
+BG Shaders
+Enable shaders while the game is in the background.
+BG Net Priority
+Prioritize network activity while unfocused.
+Frameskip
+Allow drawing frames to be skipped to maintain game speed.
+HQ FX
+Use higher-quality graphical effects.
+Performance monitor
+Simulation CPU
+Threat grid
+Update phase 0
+Update phase 1
+Update phase 2
+Draw CPU
+Peak simulation tick
+Players
+Bombs
+Collecting samples...
+CPU timings only - no GPU data
+Frame time
+F8: record CSV (10 s)
+Recording: 
+CSV saved:
+CSV save failed
+AI CPU
+Flames
+
+@SECTION OPTIONS_AUDIO
+Audio
+Music, voices, sound effects, and audio mix.
+Music
+Adjust the background music volume.
+Effects
+Control sound effects volume.
+Voices
+Control the voice volume.
+Master Volume
+General
+Adjust the overall game volume.
+Music Vol.
+Effects Vol.
+Voice Vol.
+Dynamic Audio
+Adapt the audio mix to the current game situation.
+Spatial reference
+Choose the listener used to calculate distance and stereo position.
+Player
+Camera
+Stage center
+Stereo intensity
+Set the stereo separation. 0% keeps sounds centered.
+Full volume distance
+Sounds within this distance keep their full volume.
+Maximum distance
+Distance at which the minimum volume is reached.
+Minimum volume
+Lowest volume for distant sounds.
+Attenuation curve
+Choose how quickly sounds become quieter with distance.
+Linear
+Gentle
+Strong
+Mute When Unfocused
+Mute game audio while another window is focused.
+Mute Music
+Mute music while another window is focused.
+Mute Effects
+Mute sound effects while another window is focused.
+Mute Voices
+Mute voices while another window is focused.
+
+@SECTION OPTIONS_AUDIO_MUSIC
+Menu music
+Adjusts the volume of menu music.
+Battle music
+Adjust music volume during battles.
+Results music
+Adjusts music volume for victories, draws and results.
+Hurry Up music
+Adjusts music volume during Hurry Up.
+
+@SECTION OPTIONS_AUDIO_EFFECTS
+Interface
+Adjusts interface sound volume.
+Explosions
+Adjusts explosion sound volume.
+Items
+Adjusts item sound volume.
+Ambience
+Adjusts stage and ambient sound volume.
+Hurry Up
+Adjusts the alarm and falling block sounds during Hurry Up.
+Jumpscares
+Adjust Jumpscare sound volume without disabling its visual effect.
+
+@SECTION OPTIONS_AUDIO_VOICES
+Voice Type
+Choose which voice set the game uses.
+Classic
+Atomic
+Wicked
+Commentary
+Manage Atomic
+Atomic voices
+Atomic voices use a separate mod layout. Create a mod or add audio to the mods root to select this voice type.
+Create mod
+Add to root
+Cancel
+Copy audio into the event folders, then return and confirm. The destination was copied to the clipboard.
+Check audio
+No readable Atomic audio found in the root or enabled mods. Add audio to the event folders and try again.
+Could not create or open the folder. Path copied. Code: [creation / opening].
+Enter the mod name (up to 48 characters). Leave blank to cancel.
+Invalid or reserved mod name. Use up to 48 characters and no forbidden path characters.
+A file or mod with this name already exists. Choose another name.
+
+@SECTION OPTIONS_CONTROLS
+Controls
+Player inputs, controller deadzone, and controller button icons.
+Select a controller or keyboard to configure buttons.
+Button Icons
+Default
+Xbox
+PlayStation
+Nintendo Switch
+Controller Deadzone
+Setting up Player [T1]
+Press a button on the device\nyou'd like to use for this player.
+Assign an input for:
+DOWN
+RIGHT
+UP
+LEFT
+START
+A
+B
+C
+D
+Select
+Switch Joycon L
+Switch Joycon R
+Player controls
+Add
+Edit
+Remove
+No control
+Keyboard
+Controller
+Select a player
+Press a button on the device
+Select a button to rebind
+Press Remove again to confirm
+Change
+Save
+Finish the Options setup first
+Cancel
+Test controls
+Press buttons to test them
+Disconnected
+-
+B[T1]
+E[T1]+
+E[T1]-
+E[T1]
+Dpad[T1]-→
+Dpad[T1]-↓
+Dpad[T1]-←
+Dpad[T1]-↑
+Player [T1]
+Held: [T1]/12
+End test
+Drop a .pbctrl file to import
+Invalid controls file
+Controls exported
+Press a button on the destination controller
+Imported controls: review and save
+File drop unavailable
+Export controls
+
+@SECTION OPTIONS_GAMEPLAY
+Gameplay
+Gameplay behavior and special-action inputs.
+HUD
+Configure on-screen HUD indicators and elements.
+HUD position, item indicator, above-player opacity, health bars, toggle key, Louie icons, and defeated-player display.
+Skip Intros/Results
+Automatically skip intros and result screens.
+Item Special
+Configure the button used for special items.
+Louie Special
+Configure the button for Louie's special ability.
+Taunts
+Configure the button for character taunts.
+Bomb Stop
+Configure the control used to stop bombs.
+Drop bomb
+Choose the button used to drop a bomb you are carrying with the glove.
+Auxiliary Bomb Button
+Choose the button used to place auxiliary bombs.
+Choose the button used for auxiliary bombs.
+Shared button: auxiliary has priority when ready.
+Assign different buttons to avoid simultaneous actions.
+Detonate remote bomb
+Choose the button used to detonate remote-controlled bombs.
+Lighting style
+Switch between gradient lighting and pixel-perfect lighting.
+Colored lights
+Gradient
+Pixel perfect
+Other Revenge opacity
+Adjust visibility of other players' and CPU Revenge Bombers.
+
+@SECTION OPTIONS_GAMEPLAY_HUD
+HUD Position
+Choose where HUD elements appear.
+Health Bar Type
+Choose the style of the health bar.
+Classic
+Continuous
+Segmented
+Hidden
+Health Bar Position
+Choose where the player's health bar appears.
+Health Bar Position
+Above
+Below
+Louie Icons
+Show or hide Louie icons on the HUD.
+Louie Icon Animations
+Animate Louie icons on the HUD.
+Hide Defeated Players
+Hide defeated players from the HUD.
+Toggle HUD
+Assign the key used to show or hide the HUD.
+Press the key you want to use to toggle the HUD.\nEsc: Cancel
+
+@SECTION OPTIONS_GAMEPLAY_ITEM_INDICATOR
+Item Indicator
+Choose variant; each one keeps its settings.
+Automatic
+Floating Window
+Above Player
+Preferred Display
+Choose how Automatic places the items.
+Avoid Overlap
+Keep the item window away from players.
+Auto Hide
+No disables auto-hide; choose 3 to 10 seconds to hide it when idle.
+Hide Delay
+Seconds to wait before auto-hiding items.
+Window Position
+Where the floating window appears.
+Window Scale
+Scale of the floating item window.
+Window Opacity
+Transparency of the floating window.
+Show Background
+Show a background behind the items.
+Indicator Scale
+Size of the icons above players.
+Vertical Offset
+Move overhead icons vertically in pixels.
+Visibility
+Always, on change, or while holding a key.
+Show For
+Choose whose overhead item icons appear.
+Smooth Animation
+Fade item indicators in and out smoothly.
+Preview Indicator
+Preview this variant using real item icons.
+Reset Item Indicator
+Restore only the Item Indicator settings.
+Above Player Opacity
+Transparency of overhead item icons.
+Item icon size in Automatic mode.
+Item icon transparency in Automatic mode.
+Adaptive
+Floating Window
+Above Player
+Left
+Right
+Top
+Bottom
+HUD Default
+Always
+On Change
+While Holding
+Everyone
+Local Players
+Preview on screen
+Restore only Item Indicator
+
+@SECTION OPTIONS_GAMEPLAY_DYNAMIC_CAMERA
+Dynamic Camera
+Let the camera follow the action automatically.
+Camera Speed
+Control how quickly the camera moves.
+Slow
+Normal
+Fast
+Wide Stage Zoom
+Change the zoom when playing on large stages.
+Normal
+Close
+Full Stage
+
+@SECTION OPTIONS_ONLINE
+Online
+Nicknames, chat, and online preferences.
+Nickname
+Configure how online player nicknames appear.
+Chat
+Open online chat settings.
+Auto Ready
+Automatically mark yourself ready in the lobby.
+Auto Reconnect
+Try to reconnect after a network disconnect.
+Join/Leave Sounds
+Play sounds when players join or leave.
+Battle Music
+Choose which music plays during battles.
+Room selection
+Custom
+Music list
+Messages
+Show player ping
+Show players’ network latency.
+
+@SECTION OPTIONS_ONLINE_NICKNAME
+Nicknames Online
+Show or hide online player nicknames.
+Nickname Position
+Change where player nicknames are displayed.
+Top
+Top Constant
+Bottom
+Nickname Opacity
+Adjust overall nickname transparency.
+Your Nick Opacity
+Adjust how visible your own nickname is.
+Team Nick Opacity
+Adjust how visible team nicknames are.
+Enemy Nick Opacity
+Adjust how visible enemy nicknames are.
+You
+Team
+Enemy
+Nickname Size
+Adjust the size of player nicknames.
+Ally nickname color
+Choose the color of ally nicknames.
+Enemy nickname color
+Choose the color of enemy nicknames.
+Automatic
+White
+
+@SECTION OPTIONS_ONLINE_CHAT
+Chat Enabled
+Enable or disable chat during gameplay.
+Chat Key
+Assign the key used to open chat input.
+Autocomplete Key
+Choose the key for chat name autocomplete.
+Chat Size
+Change the size of chat text.
+Chat Opacity
+Adjust transparency of the chat window.
+Online Chat Sounds
+Play sounds when online chat messages arrive.
+Chat Palette
+Choose the color palette used by chat.
+Standard
+High Contrast
+Player Icons
+Show player icons beside chat messages.
+Show and share typing status
+Show who is typing and share your typing status.
+Chat History
+Set how many recent chat messages are kept.
+This is a preview of how the chat will look like in current setup.
+Preview
+
+@SECTION OPTIONS_ONLINE_BATTLE_MUSIC
+Play random music from all categories.
+Browse the tracks available for this game.
+Browse custom music tracks and playlists.
+Play custom tracks in a random order.
+Open the tracks in this playlist.
+Select this track as battle music.
+Rescan music / playlists
+Rescan music tracks and playlists.
+Copy music folder path
+Copy the music folder path.
+SELECTED
+
+@SECTION OPTIONS_LANGUAGE
+Language
+Change the game's display language.
+Language
+Language can only be changed from the main menu.
+
+@SECTION OPTIONS_CREDITS
+Credits
+View credits for this mod and its contributors.
+Credits
+Overpowered Mod Credits
+Mod Owner
+Main modder and project owner
+RTBDS Team contributors
+Skin Maker
+UI Sprite Artist
+Items Sprites and Abilities
+Louies and Items Sprites
+Power Bomberman development and contributors
+Power Bomberman programming / core development
+Sprite contributor, Louie artist, playtesting and feedback
+Power Bomberman contributor
+Modder
+
+@SECTION OPTIONS_DISCORD
+Discord
+Configure Discord integration.
+Enable Rich Presence
+Show your game activity on Discord.
+Online invites (Beta)
+Allow online game invitations from Discord.
+Show stage
+Show the current stage in your activity.
+Show players / teams
+Show players or teams in the match.
+Show room name
+Include the room name in your activity.
+Show server name
+Include the server name in your activity.
+
+@SECTION MUSIC_PLAYER
+Reactive Music Player
+Disabled
+Playing
+Pause
+Battle
+Mods
+External folder
+No songs
+Enter the path to the external folder.
+Normal
+Hurry Up
+KO / Glitch
+Stop
+Play
+Reactive: On
+Reactive: Off
+No valid audio.
+Folder unavailable.
+Choose a folder outside a match.
+Playlists
+Mini: On
+Mini: Off
+Shuffle: On
+Shuffle: Off
+Play selected
+Name of new playlist (max 48 characters).
+New list
+Add
+No playlists
+Target playlist
+Paused
+Select music folder
+All folders
++ Folder
+Remove
+Folder picker unavailable.
+Maximum 32 saved folders.
+Search title or artist
+No matching songs
+Reading metadata...
+Back
+Play all
+Delete
+Delete playlist
+Games
+Ctrl+F5: Audio audit
+Checking battle audio...
+OK / Missing / Invalid:
+Audio audit cancelled or unavailable
+
+@SECTION BOMB_PALETTES_UI
+Palette
+Gold (locked)
+spr_pbomb_normal missing
+Bombs
+Palette unavailable
+Appearances
+
+@SECTION ONLINE_MENU
+Online Battle
+Connect to Server
+Change Players
+Change Nickname
+Select Server
+Nickname:
+Change Nickname
+Choose Players
+Add Server
+Delete?
+Name
+Address
+Port
+
+@SECTION ONLINE_CONNECTION
+Connecting
+Please wait...
+Connecting to the server.
+Verifying.
+Disconnect?
+Synchronizing players
+A player with the same nickname\nhas already connected to the server.
+Error
+Could not connect to the server.
+Unknown error has occurred.
+Disconnected from the server.
+Incompatible game version.\nPlease update.
+Disconnecting from the server...
+Disconnecting
+Synchronization verification failed. The round was cancelled before gameplay started.
+A network synchronization error was detected. The current round was ended safely as a draw.
+
+@SECTION ONLINE_ROOM
+Room List
+Change Characters
+Browsing online games
+The room has been locked. New players cannot join.
+The room has been unlocked. New players can join.
+The room is locked. Please wait.
+Queue position: [T1] / [T2]
+The room is ingame. Please wait.
+The room is full. Please wait.
+The server's room capacity is full.
+Room of this ID is already owned.
+The room doesn't exist anymore.
+The password is incorrect.
+The room is full.
+The room is locked.
+You have been kicked out of the room.
+No other players left in the room.
+Creator
+Players
+Pass
+Room Leave
+Leaving room "[T1]"...
+Room Join
+Joining room "[T1]"...
+New Room
+Creating a Room...
+Waiting for players
+Loading the room list...
+Create a new Room
+Password Entry
+Password
+Private room
+Room Name
+Room Password
+No Password
+Create Room
+Max Players
+Leave the Room?
+Kick
+Change Teams
+Lock Room
+Unlock Room
+Change Settings
+Return to Lobby
+Are you sure you want to cancel the battle?
+Change Stage
+The room leader added bot [T1].
+The room leader removed bot [T1].
+The room leader removed bots from the room. ([T1])
+The room leader modified the battle configuration.
+The room leader modified the stage configuration.
+The room leader added a stage modifier.
+The room leader removed a stage modifier.
+The room leader modified a stage modifier.
+The room leader modified the handicap.
+Bots can only be added from the lobby.
+The room is already full.
+Return to the main lobby before adding a bot.
+Bots can only be removed from the lobby.
+The room leader modified the team configuration.
+ROOM LIST
+CREATE ROOM
+Stage Config
+Loading...
+No rooms found.
+HOST
+Stage
+Items
+Louies
+Spawn Profile
+Modifiers
+None
+IN GAME
+LOBBY
+INTERMISSION
+Locked
+Default
+Room unavailable.
+enabled
+No players connected.
+FULL
+Custom
+types
+total
+Customize
+[T1] is waiting in the queue (#[T2]). Type /queuejoin [T2] to admit them for the next round.
+
+@SECTION ONLINE_MATCH
+Starting the match!
+Standard Stage can't support more than 8 players. Please switch to a Wide Stage.
+There are at least two players in opposing teams belonging to the same client!
+There are at least two players belonging to the same client!
+Starting the battle in [T1]...
+Warning! Your computer seems not to run the game at the right speed.
+Please press F5 and/or F6 to toggle frameskip and visual effects to try to achieve a better performance.
+Running the game in windowed mode (Alt+Enter) might also help.
+Warning! One of the participating players might not be running the game at the right speed.
+Match [T1] is starting
+Waiting for: [T1]
+[T1]/[T2] ready
+Loading
+Ready
+AFK timeout
+Disconnected
+AFK
+Timeout in [T1]s
+
+@SECTION ONLINE_CHAT
+QoL: configurable autocomplete key, Up/Down history, mouse cursor, Home/End and Ctrl+arrows.
+QoL: Ctrl+A/C/V/X, mouse wheel or PageUp/PageDown scroll, right-click copies a chat line.
+Emoji: :bomb: :heart: :fire: :skull: :laugh: :smile: :thumbsup: :warning: :star: :100: and more.
+Switched to global chat.
+Switched to team chat.
+Timestamps enabled.
+Timestamps disabled.
+[Team] [T1]: [T2]
+[Whisper] [T1]: [T2]
+[To [T1]]: [T2]
+[T1] new message(s)
+Rate limit: [T1]s
+Wait [T1]s before sending another message.
+[T1] characters remaining
+Message copied.
+Team chat is unavailable because you do not share a team with anyone in the room.
+You cannot whisper to yourself.
+The whisper target is no longer in the room.
+ ×[T1]
+Global
+Team
+Click a player message to mention them; Shift+click prepares a private message.
+Autocomplete shows command syntax and descriptions and supports commands, players, mentions and emoji shortcodes.
+Emoji picker
+Right-click a player's chat line to open the player actions menu.
+Mention
+Whisper
+Mute locally
+Unmute locally
+Copy name
+Make leader
+Kick
+Ban
+Player name copied.
+That player is no longer in the room.
+Mention
+Insert a mention. @all, @team and @leader are also supported.
+Emoji shortcode
+Copy message
+Press the key you want to use for Chat autocomplete.
+[T1] is typing...
+[T1] are typing...
+
+@SECTION ONLINE_CHAT_EMOJIS
+Recent
+Smileys & People
+Animals & Nature
+Food & Drink
+Activities
+Travel & Places
+Objects
+Symbols
+Flags
+No recent emojis yet.
+Search emojis
+No emojis found.
+All
+Faces
+Gestures & Body
+People
+Roles
+Families
+Fantasy
+Skin tones
+Favorites
+Add to favorites
+Remove from favorites
+No favorite emojis yet.
+★
+☆
+
+@SECTION ONLINE_EVENTS
+[T1] has joined the room.
+[T1] has left the room.
+[T1] has disconnected.
+[T1] is now the room's leader.
+Unknown player has joined the room.
+You have entered the room [T1].
+You have left the room.
+[T1] has been kicked out of the room.
+[T1] has won the match
+[T1] takes the round.
+The match is a draw
+The round ends in a draw!
+[T1] has won the battle!
+[T1] wins the battle!
+[T1] have won the battle!
+[T1] take the victory!
+[T1] have won the match
+[T1] take the round.
+[T1] joined the room.
+[T1] has arrived!
+Welcome, [T1]!
+[T1] entered the room.
+[T1] left the room.
+[T1] has departed.
+[T1] said goodbye.
+[T1] exited the room.
+You eliminated [T1]!
+You knocked out [T1]!
+You took down [T1]!
+[T1] eliminated you.
+[T1] knocked you out.
+You were taken down by [T1].
+[T1] eliminated [T2].
+[T1] knocked out [T2].
+[T2] was eliminated by [T1].
+[T1] took down [T2].
+[T1] self-destructed.
+[T1] eliminated themselves.
+[T1] was caught by their own attack.
+[T1] was knocked out.
+[T1] did not survive.
+[T1] has been eliminated.
+[T1] disconnected.
+Connection lost: [T1].
+[T1] went offline.
+[T1] was kicked from the room.
+[T1] was removed from the room.
+[T1] was kicked out.
+You got revenge on [T1]!
+You avenged your defeat against [T1]!
+You settled the score with [T1]!
+[T1] got revenge on [T2].
+[T1] avenged their defeat against [T2].
+[T1] settled the score with [T2].
+[T1] got revenge on you!
+[T1] settled the score with you!
+You were eliminated as [T1] took revenge!
+[T1] was eliminated by the environment.
+[T1] met an unfortunate end.
+[T1] could not escape the danger.
+[T1] fell into the void.
+[T1] disappeared into the abyss.
+[T1] fell off the stage.
+[T1] was crushed by a falling block.
+A heavy block crushed [T1].
+[T1] could not escape the crushing block.
+[T1] was struck by a moving block.
+A moving block caught [T1].
+[T1] was flattened by a moving obstacle.
+[T1] was caught by an enemy.
+A roaming enemy defeated [T1].
+[T1] could not escape an enemy.
+[T1] was caught in a stage hazard.
+The stage got the better of [T1].
+[T1] was eliminated by a hazard.
+[T1] crashed into an obstacle.
+An obstacle stopped [T1] for good.
+[T1] landed in the wrong place.
+[T1] was caught in a dangerous tile.
+The terrain proved deadly for [T1].
+[T1] could not survive the hazardous ground.
+[T1] failed to make the jump.
+[T1] missed the landing.
+[T1] did not survive the jump.
+[T1] was carried away by an enemy.
+[T1] could not escape being captured.
+An enemy took [T1] out of the match.
+You burned [T1]!
+Your flames eliminated [T1]!
+[T1] did not survive your fire!
+[T1] eliminated you with fire.
+You did not survive the flames of [T1].
+You burned from an attack by [T1].
+[T1] burned [T2].
+[T2] succumbed to the flames of [T1].
+The fire of [T1] eliminated [T2].
+You did not survive the arena flames.
+Environmental fire eliminated you.
+The arena flames got you.
+[T1] did not survive the arena fire.
+Environmental flames eliminated [T1].
+[T1] succumbed to the arena fire.
+[T1] burned in their own fire.
+[T1] was burned by their own attack.
+Their own flames eliminated [T1].
+
+@SECTION ONLINE_COMMANDS
+Unknown command. Use /help or /help <command>.
+Ambiguous command. Please use the [T1] command instead.
+Incorrect player number.
+Player with the nickname "[T1]" is not in the room.
+Available numbers: [T1]
+Redundant command.
+Unknown server command. Use /help to see the command list.
+Help: use /help <command> for syntax and details.
+Chat mute settings are local to this client; room-management commands affect the room.
+Unknown help topic: [T1]
+Player parameter
+Select a player name for this command.
+You are not in this room.
+The target player is no longer in the room.
+/help [command]
+Opens the paged command help panel. Use /help <command> for detailed help on one command.
+/roll
+Rolls a random number from 1 to 100 locally in chat. Alias: /random.
+[T1] rolled the dice: [T2]
+/coin
+Flips a coin locally in chat. Alias: /flip.
+[T1] flipped a coin: [T2]
+Heads
+Tails
+[T1] flipped a coin: Heads
+[T1] flipped a coin: Tails
+/clear
+Clears your local chat display. Aliases: /clean, /clr.
+/mute <player>
+Locally hides chat messages from a player. Other players are unaffected.
+You cannot mute yourself.
+Muted player [T1].
+/unmute <player>
+Removes a player from your local mute list.
+You cannot unmute yourself.
+Unmuted player [T1].
+/mutelist
+Shows the players currently muted on this client.
+No players are locally muted.
+Locally muted: [T1]
+/muteall
+Locally hides chat messages from all other players. Alias: /silence.
+Muted all players.
+/unmuteall
+Restores incoming chat and clears your local mute list. Alias: /noise.
+Unmuted all players.
+/msg <player> <message>
+Sends a private message to one player. Aliases: /w, /whisper.
+Usage: /msg <player> <message>
+Player '[T1]' was not found.
+/r <message>
+Replies to your most recent whisper target. Alias: /reply.
+There is no recent private-message recipient.
+Usage: /r <message>
+/team [message]
+Switches to team chat, or sends one team message without switching.
+/global [message]
+Switches to global chat, or sends one global message without switching.
+/timestamps
+Toggles timestamps for chat messages on this client.
+/start
+Leader: starts the match. Alias: /forcestart.
+Only the room leader can force the match to start.
+/lobby
+Leader: returns the room to the lobby.
+Only the room leader can stop the game and make the room return to the lobby.
+/close
+Leader: closes the room.
+Only the room leader can close the room.
+/addbot [BotName]
+Leader: opens bot selection and adds a bot from the lobby. The name is optional.
+The bot name cannot exceed [T1] characters or contain control characters.
+The bot could not be added. Check that there is room and that the name is not already in use.
+/addbot <BotName> is optional; without a name it uses Bot <number>.
+The bot name can have at most [T1] characters.
+/clearbots
+Leader: removes all bots from the lobby.
+/leader <player>
+Leader: transfers room leadership to another player.
+Only the room leader can transfer leadership.
+Invalid player for receiving room leadership.
+Leadership was transferred to [T1].
+You are already the room leader.
+Leadership transferred to [T1].
+/kick <player>
+Leader: removes a player from the room.
+Only the room leader can kick other players out of the room.
+You cannot kick yourself.
+/ban <player>
+Leader: bans a player from the room.
+Player banned from the room.
+Player [T1] was banned.
+/unban <player>
+Leader: removes a room ban. Alias: /pardon.
+Sanction removed from [T1].
+/password <password>
+Leader: changes the room password. Alias: /pass.
+Only the room leader can change the password.
+The password cannot exceed [T1] characters or contain control characters.
+The room is now public.
+The room password was updated.
+Password changed.
+/mutenumber <slot>
+Locally mutes a player by lobby slot number.
+/unmutenumber <slot>
+Locally unmutes a player by lobby slot number.
+/leadernumber <slot>
+Leader: transfers leadership by lobby slot number.
+/kicknumber <slot>
+Leader: kicks a player by lobby slot number.
+/bannumber <slot>
+Leader: bans a player by lobby slot number.
+/debug
+Shows network debug information when online debugging is enabled.
+Debug data has been copied to the clipboard.
+/votekick <player #|name>
+Starts a vote to kick a player. Vote with /yes or /no.
+Usage: /votekick <player number or name>.
+You cannot start a vote targeting yourself.
+At least two eligible voters are required for a votekick.
+[T1] started a vote to kick [T2]. Use /yes or /no. Yes: 1/[T3] ([T4]s).
+Vote passed: [T1] will be kicked.
+The room host cannot be targeted by /votekick.
+/voteleader <player #|name>
+Starts a vote to transfer room leadership.
+Usage: /voteleader <player number or name>.
+That player is already the room leader.
+[T1] started a vote to give room leadership to [T2]. Use /yes or /no. Yes: 1/[T3] ([T4]s).
+Vote passed: [T1] is now the room leader.
+/forcedraw
+Leader only: ends the active round as a draw.
+Only the room leader can force the round result.
+A draw can only be forced during an active round.
+[T1] forced the round result: draw.
+/forcewin <player #|name>
+Leader only: ends the active round with that player as winner.
+Usage: /forcewin <player number or name>.
+A winner can only be forced during an active round.
+[T1] forced the round winner: [T2].
+/queuejoin <ticket|nickname|all>
+Leader only: approves a queued player for the next round.
+Only the room leader can approve queued players.
+Usage: /queuejoin <ticket|exact nickname|all>.
+There is no queued player with that ticket.
+That player is no longer in the queue.
+There is not enough room for that player.
+[T1] was admitted from the queue.
+[T1] will join when the current round ends.
+/queuelist
+Leader only: lists queued players and their tickets.
+Only the room leader can view the queue list.
+The queue is empty.
+Queue: [T1] player(s) waiting.
+Queue #[T1]: [T2]
+/addbot <BotName>
+Opens character selection. The name is optional; by default it uses Bot <number>.
+/whoafk
+Show players who are AFK or queued for AFK.
+Usage: /vote yes or /vote no.
+The vote expired.
+There is already an active vote. Use /yes or /no.
+There is no active vote.
+The vote was cancelled because the target player left the room.
+You are not eligible to vote in this vote.
+Your vote has already been recorded.
+[T1] voted Yes. Yes: [T2]/[T3].
+[T1] voted No. Yes: [T2]/[T3].
+The vote did not reach the required majority.
+Wait [T1]s before starting another vote.
+Only the room leader can lock the room.
+Invisibility item will be switched off.
+Setting updated.
+Server commands: /whoafk, /votekick <player>, /voteleader <player>, /yes, /no, /roll, /flip
+Votes: /votekick <player #|name>, /voteleader <player #|name>, /yes, /no
+Leader: /forcedraw, /forcewin <player #>, /queuejoin <ticket|nickname|all>, /queuelist
+Leader commands: /start, /lobby, /close, /addbot, /clearbots, /leader, /kick, /ban, /unban, /password, /forcedraw, /forcewin, /queuejoin, /queuelist
+Command Help
+General
+Chat & Messages
+Voting & Player Tools
+Room Management
+Moderation
+Round & Queue
+Page [T1]/[T2]
+Automatic AFK
+If you use no gameplay controls for a round, a bot takes over after it ends. Press a gameplay control to return; chat does not count.
+
+@SECTION ONLINE_AFK
+Players that do not finish loading within 10 seconds will be moved to AFK.
+You were moved to AFK because you did not finish loading the match within 10 seconds.
+You have been automatically\ndisconnected for inactivity.
+Room leader [T1] has been inactive for 60 seconds. You can use /voteleader <player #|name> to vote for a new leader.
+[T1] is AFK. A bot is temporarily controlling their player.
+[T1] is back and has resumed control of their player.
+[T1] is AFK. [T2] is the temporary leader for starting matches.
+AFK cooldown: [T1] second(s).
+AFK queued. Bot control will begin after the current round.
+[T1] is back. Temporary leadership has ended.
+Queued AFK cancelled. Cooldown: [T1] seconds.
+You do not have a queued AFK request to cancel.
+No players are currently AFK or queued for AFK.
+AFK: [T1]
+Pending: [T1]
+AFK: [T1] | Pending: [T2]
+You will be disconnected in [T1] seconds due to general inactivity. Input will cancel this warning.
+Return from AFK
+Press a configured gameplay control outside the chat to return.
+AFK NEXT
+AFK [T1]:[T2]
+The current leader is AFK. [T1] is the temporary leader for starting matches.
+Checking your round state before returning from AFK. The bot stays in control.
+Waiting for the round state. Your return is reserved; the game will retry when possible.
+Return reserved for the next round. The bot stays in control.
+Your game state is synchronized. You have recovered control from the bot.
+Rejoin verification failed. Your return remains reserved for the next round.
+[LEAVE] [T1]:[T2]
+[T1] is back! Their bot will keep playing until the next round.
+[T1] returned to the room. They will reclaim their place next round.
+Welcome back, [T1]! Your slot is reserved for the next round.
+This player is already approved to join next round.
+Could not restore the reserved slot. The request remains queued.
+The match state does not match yet. Your return is reserved for the next round.
+
+@SECTION CHARACTERS
+Bomber Man
+3-D Bomberman
+Lode Runner
+Bomberman
+Bomberman Special
+Robo Warrior
+Atomic Punk
+Bomberman
+Atomic Punk
+Bomberman II
+Blaster Master Boy
+New Atomic Punk
+Bomberman '93
+Battle Lode Runner
+Super Bomberman
+Hi-Ten Bomberman
+Bomberman '94
+Super Bomberman 2
+Hi-Ten Chara Bomb
+Wario Blast
+Panic Bomber
+Panic Bomber
+Super Bomberman: Panic Bomber W
+Panic Bomber
+Super Bomberman 3
+Panic Bomber
+Bomberman GB
+Virtual Bomberman
+Super Bomberman 4
+Saturn Bomberman
+Bomberman Collection
+Bomberman GB 3
+Bomberman B-Daman
+Super Bomberman 5
+Neo Bomberman
+Atomic Bomberman
+Bomberman 64
+Saturn Bomberman Fight!!
+Pocket Bomberman
+Bomberman World
+Bomberman Wars
+Bomberman Hero
+Bomberman Fantasy Race
+Bomberman Party Edition
+Bomberman Quest
+BB-Daman Bakugaiden - Victory Road
+Bomberman 64: The Second Attack!
+Bomberman Max
+BB-Daman Bakugaiden V - Final Mega Tune
+Bomberman Land
+Bomberman 2001
+Bomberman Tournament
+Bomberman Online
+Bomberman Kart
+Bomberman 64
+Bomberman Max 2
+Bomberman Generation
+Bomberman Jetters: Legend of Bomberman
+Bomberman Collection Vol. 1
+Bomberman Jetters
+Bomberman Land 2: The Largest Theme Park
+Bomberman Jetters Game Collection
+Net de Bomberman
+Bomberman Collection Vol. 2
+Bomberman Kart DX
+Bomberman
+Bomberman Hardball
+Bomberman
+Panic Bomber
+Bomberman Land 3
+Hudson Best Collection Volume 1: Bomberman Collection
+Bomberman: Bakufuu Sentai Bombermen
+Bomberman
+Bomberman Land Touch
+Bomberman Act:Zero
+Bomberman Land
+Bomberman Land
+Bomberman Story DS
+Bomberman Live
+Bomberman Land Touch! 2
+Bomberman
+Bomberman Online Japan
+Bomberman Blast
+Bomberman 2
+Bomberman Blitz
+Bomberman Live: Battlefest
+Bomberman
+Super Bomberman R
+Bomber Girl
+Bomberman Online
+100 Man Battle Bomberman
+Bomberman Chains
+Bomberman
+Bomberman Victory
+Milon's Secret Castle
+Adventure Island
+Bonk's Adventure
+Far East of Eden: Ziria
+Far East of Eden 2: Manjimaru
+Galaxy Fräulein Yuna
+Castlevania
+Silent Hill 2
+Challenger
+Super Mario Land 2
+Pawapuro '94
+Star Soldier
+Star Parodier
+TwinBee
+Binary Land
+Princess Tomato in the Salad Kingdom
+Nuts & Milk
+Parodius Da!
+Momotaro Densetsu
+Rumble Roses
+Tokimeki Memorial
+Bomberman Touch: Legend of the Mystic Bomb
+SUPER Momotaru Dentetsu II
+Bomberman Kart 3D
+Super Mario
+Super Mario World
+Donkey Kong
+Undertale
+Among Us
+Bomb It
+Crash Bandicoot
+Peppa Pig
+Touhou Project
+Doki Doki Literature Club!
+WarioWare
+Friday Night Funkin'
+The Binding of Isaac
+Umamusume: Pretty Derby
+Goddess of Victory: NIKKE
+Sanrio / My Melody
+Community
+Unknown year
+
+@SECTION STAGES
+STAGE [T1]
+Random Stage
+Path to Glory
+Panic at the Disco
+Streaming Madness
+Bouncing Park
+Circus Caper
+Manic Mine
+Freezing Frenzy
+King of the Tomb
+B-1 Circuit
+Full Power
+Brick Castle
+Ninja in the House
+Spinning Fate
+Temple Tempest
+Oil Shock
+Pollen Poppers
+Flower Zone
+Splish-Splash
+Alcatraz
+Monster Havoc
+Out of Touch
+Out of Time
+Lights Out
+Build 'n' Ruin
+The Duel
+Midtown Madness
+Dead End
+Illusion Chamber
+Land of Hevol
+Oshikura Manju
+At School
+Retro
+? ? ?
+Crystal Palace
+Clitter Clatter
+Soccer Stadium
+Rock Garden
+Field of Glory
+Armor Joe
+Tower of Wind
+Blue Resort
+Lost City
+Whoosh Star
+On The Move
+Night Valley
+Cathedral of Shadows
+Plasma Citadel
+Magnet Castle
+Hide n Seek
+Flow 'n' Blow
+All
+Maps
+Oil Shock
+Miniature City
+Dodge Area
+The Zap Wall
+Ring Champions
+Chill Zone
+Slipping Hearts
+Märchen World
+Bees Kingdom
+Bomb Dodge
+Bomber's Gambit
+Dunk Bag
+Eruption Close
+Trickshot
+Adok
+
+@SECTION STAGE_SELECTION
+Stage [T1]-Random
+Stage [T1]-S[T2]
+Stage [T1]-C[T2]
+Random
+Stage [T1]-[T2]
+Go!!
+Variant [T1]
+Saturn [T1]
+Classic [T1]
+Random Variant
+Random Saturn V.
+Random Classic V.
+Random Stage
+Generated Random
+
+@SECTION GLOSSARY_DETAILS
+GLOSSARY
+Items
+Louies
+Special bombs
+Curses
+Not available yet
+Not available yet
+Getting ready
+Pick up the item
+Bomb placed
+Blast and effect
+Respawning
+Ability in action
+Second attempt
+Health restored
+
+@SECTION ITEM_GLOSARY
+ITEM INTRODUCTION
+ID 0 - Unassigned
+Not implemented yet.
+Bomb
+Adds one bomb to your stock.
+Double Bomb
+Adds two bombs to your stock at once.
+Triple Bomb
+Adds three bombs to your stock at once.
+Golden Bomb
+The first bomb you place with your full stock ready turns golden and gets a boost. Works with special bombs, too!
+Fire
+Increases your bombs' explosion range by one tile.
+Double Fire
+Increases your bombs' explosion range by two tiles.
+Triple Fire
+Increases your bombs' explosion range by three tiles.
+Full Fire
+Maxes out your blast range. Your flames also last a little longer!
+Speed
+Increases your movement speed by one level.
+Double Speed
+Increases your movement speed by two levels.
+Triple Speed
+Increases your movement speed by three levels.
+Golden Speed
+Gives you top speed, then speeds you up even more as you keep running. Leaves a rainbow trail!
+Heart
+Restores one heart in Classic mode or 10 HP in Health Bar mode.
+Double Heart
+Restores two hearts in Classic mode or 20 HP in Health Bar mode.
+Triple Heart
+Restores three hearts in Classic mode or 30 HP in Health Bar mode.
+Fire Tracker
+Shows how far each blast will reach and when it will go off. The trail turns red near the end.
+Bomb Breaker
+Removes one bomb from your maximum stock.
+Double Bomb Breaker
+Removes two bombs from your maximum stock.
+Triple Bomb Breaker
+Removes three bombs from your maximum stock.
+Maximum Bomb Breaker
+Sets maximum bomb capacity to 1 and removes Golden Bomb.
+Fire Cutter
+Reduces your explosion range by one tile.
+Double Fire Cutter
+Reduces your explosion range by two tiles.
+Triple Fire Cutter
+Reduces your explosion range by three tiles.
+Maximum Fire Cutter
+Sets fire range to 1 and removes Full Fire.
+Geta
+Reduces your movement speed by one level.
+Double Geta
+Reduces your movement speed by two levels.
+Triple Geta
+Reduces your movement speed by three levels.
+Maximum Geta
+Sets movement speed to 1 and removes Golden Speed.
+ID 29 - Unassigned
+Not implemented yet.
+ID 30 - Unassigned
+Not implemented yet.
+ID 31 - Unassigned
+Not implemented yet.
+Invisibility
+Makes you invisible for 10 seconds.
+Bomb Kick
+Lets you kick bombs by walking into them.
+Golden Bomb Kick
+Kicks aligned bombs together. They start slowly, accelerate and can break up to two soft-block layers after travelling at least three tiles. With Punch equipped, briefly hold movement into a bomb to kick it.
+Bomb Punch
+Lets you punch bombs through the air.
+Golden Bomb Punch
+Knocks a bomb four tiles ahead. It bounces off blocks and explodes upon landing on free ground.
+Power Glove
+Lets you pick up bombs and throw them.
+Super Power Glove
+Pick up and throw bombs. Hold one long enough and it becomes a Dangerous Bomb.
+Line Bomb
+Lets you place your remaining bombs in a line in front of you.
+Golden Line Bomb
+Lays a line of bombs. The farthest explodes after one second, then the others in reverse order every 0.15 seconds.
+Juggle Glove
+Lets you quickly lob bombs forward.
+Golden Juggle Glove
+Throws bombs four tiles ahead. After six throws, it needs 3 seconds to recharge. It also knocks away bombs that land on you!
+ID 43 - Unassigned
+Not implemented yet.
+ID 44 - Unassigned
+Not implemented yet.
+ID 45 - Unassigned
+Not implemented yet.
+ID 46 - Unassigned
+Not implemented yet.
+ID 47 - Unassigned
+Not implemented yet.
+Repel
+Creates a personal repelling field that keeps other players away from you.
+Push
+Lets you push nearby players forward.
+Golden Push
+Requires a player within two tiles ahead. Sends a golden wave pushing players and bombs. Players are stunned on wall impact. Recharge: 1.5 seconds.
+Detonator
+Lets you interact with and ride the bomb directly in front of you.
+Drill
+Lets you drill through soft blocks and knock bombs one tile forward.
+Explosive Bullet
+Hold the bomb button to charge a bomb and fire it forward like a projectile.
+Gasoline
+Your bombs blow up sooner and their flames last longer. Power and Cherry Bombs get an even bigger boost!
+Light Bulb
+In Darkness, collect up to three Bulbs to grow your light to ×1.5, ×2 and ×2.5. Replaces the Flashlight.
+Flashlight
+Lights up a cone in front of you on dark stages.
+Gasoline
+Your bombs blow up sooner and their flames last longer. Power and Cherry Bombs get an even bigger boost!
+ID 58 - Unassigned
+Not implemented yet.
+ID 59 - Unassigned
+Not implemented yet.
+ID 60 - Unassigned
+Not implemented yet.
+ID 61 - Unassigned
+Not implemented yet.
+ID 62 - Unassigned
+Not implemented yet.
+ID 63 - Unassigned
+Not implemented yet.
+Cosplay
+Changes your appearance to another character and can absorb one hit.
+Vest
+Makes you invincible for a short time.
+Skull
+Gives you a random temporary curse that can spread by contact.
+Bomb Pass
+Lets you walk through bombs.
+Wall Pass
+Lets you walk through soft blocks.
+ID 69 - Unassigned
+Not implemented yet.
+ID 70 - Unassigned
+Not implemented yet.
+ID 71 - Unassigned
+Not implemented yet.
+ID 72 - Unassigned
+Not implemented yet.
+ID 73 - Unassigned
+Not implemented yet.
+ID 74 - Unassigned
+Not implemented yet.
+ID 75 - Unassigned
+Not implemented yet.
+ID 76 - Unassigned
+Not implemented yet.
+ID 77 - Unassigned
+Not implemented yet.
+ID 78 - Unassigned
+Not implemented yet.
+ID 79 - Unassigned
+Not implemented yet.
+Merger
+Lets you temporarily merge with other players and share their abilities.
+Shield
+Hold D to block explosions coming from the direction you are facing.
+Rocket
+Hold D to launch into the air and avoid hazards underneath you.
+Bomb Change
+Hold D to disguise yourself as a bomb.
+Ruse
+Press D to place a harmless fake bomb and mislead other players.
+Dash
+Press D to quickly dash forward.
+Whip
+Special button: strikes the next 3 tiles. Stuns for 1/2.5/4 s and hops bombs/items 1/2/3 tiles. Cooldown 2 s. A hit at tile 3 also drops items.
+Pistol
+Special button: fires a bullet up to 8 tiles; direct player damage, detonates bombs, breaks soft blocks and pierces items. Cooldown 10 s.
+Water Gun
+Special button: fires water up to 10 tiles through soft blocks; stuns for 3 s, douses bomb fuses and flames, pushes items. Cooldown 7 s.
+Bomb Conjuring
+Special button: summons a bomb two tiles ahead, even across a wall; falls back to the adjacent tile. Uses one available bomb, fuse up to 1.5 s, cooldown 0.375 s.
+Spring
+Jump over obstacles and move one tile midair. Bounce off bombs, but watch out for fire and holes!
+Harpoon
+Special button: pulls the first eligible bomb or vulnerable player from 2–7 tiles toward the adjacent tile. Breaks the target’s ice; stuns players for 1 s and drops items according to battle rules. Walls stop the hook. Cooldown 4 s.
+Flamethrower
+Special button: charge in place for 0.5 s as up to 4 tiles fill, then mobile fire for 5 s at 60% reduced speed. Each soft block destroyed reduces range. Burns items; walls stop it. Other active abilities are disabled. Your own direct flames do not hurt you. Cooldown 20 s after use.
+ID 93 - Unassigned
+Not implemented yet.
+ID 94 - Unassigned
+Not implemented yet.
+ID 95 - Unassigned
+Not implemented yet.
+Extra Life (1-UP)
+When you are knocked out, you come back and up to three item-filled blocks appear to help you.
+Golden Shield
+Hold the special button to block flames. You move more slowly and cannot place bombs while guarding.
+ID 98 - Unassigned
+Not implemented yet.
+ID 99 - Unassigned
+Not implemented yet.
+ID 100 - Unassigned
+Not implemented yet.
+ID 101 - Unassigned
+Not implemented yet.
+ID 102 - Unassigned
+Not implemented yet.
+ID 103 - Unassigned
+Not implemented yet.
+ID 104 - Unassigned
+Not implemented yet.
+ID 105 - Unassigned
+Not implemented yet.
+ID 106 - Unassigned
+Not implemented yet.
+ID 107 - Unassigned
+Not implemented yet.
+ID 108 - Unassigned
+Not implemented yet.
+ID 109 - Unassigned
+Not implemented yet.
+ID 110 - Unassigned
+Not implemented yet.
+ID 111 - Unassigned
+Not implemented yet.
+Inner Flame
+When you are defeated, you explode using your current fire range and the flames last twice as long.
+ID 113 - Unassigned
+Not implemented yet.
+ID 114 - Unassigned
+Not implemented yet.
+ID 115 - Unassigned
+Not implemented yet.
+ID 116 - Unassigned
+Not implemented yet.
+ID 117 - Unassigned
+Not implemented yet.
+ID 118 - Unassigned
+Not implemented yet.
+ID 119 - Unassigned
+Not implemented yet.
+ID 120 - Unassigned
+Not implemented yet.
+ID 121 - Unassigned
+Not implemented yet.
+ID 122 - Unassigned
+Not implemented yet.
+ID 123 - Unassigned
+Not implemented yet.
+ID 124 - Unassigned
+Not implemented yet.
+ID 125 - Unassigned
+Not implemented yet.
+ID 126 - Unassigned
+Not implemented yet.
+ID 127 - Unassigned
+Not implemented yet.
+Swap Tile
+Automatically swaps positions with another player when picked up.
+Golden Shield
+Hold the special button to block flames. You move more slowly and cannot place bombs while guarding.
+Golden Rocket
+Golden version; special effect not defined.
+Golden Bomb Change
+Golden version; special effect not defined.
+Golden Ruse
+Golden version; special effect not defined.
+Golden Dash
+Golden version; special effect not defined.
+Golden Whip
+Golden version; special effect not defined.
+Golden Gun
+Golden version; special effect not defined.
+Golden Squirt Gun
+Golden version; special effect not defined.
+Golden Bomb Conjure
+Golden version; special effect not defined.
+Golden Spring
+Golden version; special effect not defined.
+Golden Harpoon
+Special button: same effect and 4 s cooldown as the normal harpoon. Replaces any other D special.
+Golden Flamethrower
+Special button: same effect and 20 s cooldown after use as the normal flamethrower. Replaces any other D special.
+Lightning Bomb
+Your bombs explode into lethal electric sparks instead of normal fire.
+Blow Bomb
+When this bomb is interacted with, it splits into several smaller bombs.
+Remote-Controlled Bomb
+Hold A when placing it, steer with the arrows, and release A to detonate.
+ID 144 - Unassigned
+Not implemented yet.
+ID 145 - Unassigned
+Not implemented yet.
+Bowling Bomb
+Once kicked or thrown, it keeps rolling and shoves anything in its path.
+Salt Bomb
+Shoots bursts of salt that do not trigger other bombs. In Health Bar mode, one hit drains all HP.
+Missile Bomb
+Takes off after a second and explodes on impact. Kick, throw or punch it to aim its flight!
+Light Bomb
+Explodes diagonally in an X-shaped pattern.
+Star Bomb
+When punched or thrown, it arcs through the air toward the nearest player.
+Vacuum Bomb
+Pulls other bombs beside it when they are aligned in the same row or column.
+Reserved
+Unavailable.
+ID 153 - Unassigned
+Not implemented yet.
+ID 154 - Unassigned
+Not implemented yet.
+ID 155 - Unassigned
+Not implemented yet.
+ID 156 - Unassigned
+Not implemented yet.
+ID 157 - Unassigned
+Not implemented yet.
+ID 158 - Unassigned
+Not implemented yet.
+ID 159 - Unassigned
+Not implemented yet.
+ID 160 - Unassigned
+Not implemented yet.
+Golden Remote Bomb
+Press B to detonate your selected Golden Remote Bomb instantly.
+Golden Devastating Bomb
+Its blast covers a 7×7 square instead of the usual 5×5.
+ID 163 - Unassigned
+Not implemented yet.
+ID 164 - Unassigned
+Not implemented yet.
+ID 165 - Unassigned
+Not implemented yet.
+ID 166 - Unassigned
+Not implemented yet.
+ID 167 - Unassigned
+Not implemented yet.
+ID 168 - Unassigned
+Not implemented yet.
+ID 169 - Unassigned
+Not implemented yet.
+ID 170 - Unassigned
+Not implemented yet.
+ID 171 - Unassigned
+Not implemented yet.
+ID 172 - Unassigned
+Not implemented yet.
+ID 173 - Unassigned
+Not implemented yet.
+ID 174 - Unassigned
+Not implemented yet.
+ID 175 - Unassigned
+Not implemented yet.
+ID 176 - Unassigned
+Not implemented yet.
+Remote Bomb
+Lets you manually detonate your bombs.
+Penetration Bomb
+Your explosions pass through items and soft blocks.
+Bouncing Bomb
+Your bombs bounce when thrown or knocked into obstacles.
+Power Bomb
+Your first bomb has greatly increased firepower.
+Mine Bomb
+Your first bomb becomes a land mine that detonates when stepped on.
+Search Bomb
+Your first bomb actively follows nearby players.
+Devastating Bomb
+Your first bomb creates a large square-shaped explosion.
+Cherry Bomb
+Your bomb flames remain active much longer than normal.
+Bubble Bomb
+Your bombs move faster when kicked and travel farther when thrown.
+Pile Bomb
+Merges with other bombs. Pile Big starts with the strongest fire, then gains 3 range per extra bomb. Golden Pile pierces more blocks and inherits piercing fire.
+Heavy Bomb
+Your first bomb cannot be moved by normal kicking or punching.
+Magnet Bomb
+Your first bomb moves toward an enemy detected in the same row or column.
+Lightning Bomb
+Your bombs explode into lethal electric sparks instead of normal fire.
+Blow Bomb
+When this bomb is interacted with, it splits into several smaller bombs.
+Remote-Controlled Bomb
+Hold A when placing it, steer with the arrows, and release A to detonate.
+Clock
+While held, opponents, their bombs and world objects move at 25% speed. You and your bombs remain at full speed.
+Crumble Bomb
+A fragile bomb that explodes when thrown or when it collides with a wall.
+Bowling Bomb
+Once kicked or thrown, it keeps rolling and shoves anything in its path.
+Salt Bomb
+Shoots bursts of salt that do not trigger other bombs. In Health Bar mode, one hit drains all HP.
+Missile Bomb
+Takes off after a second and explodes on impact. Kick, throw or punch it to aim its flight!
+Light Bomb
+Explodes diagonally in an X-shaped pattern.
+Star Bomb
+When punched or thrown, it arcs through the air toward the nearest player.
+Vacuum Bomb
+Pulls other bombs beside it when they are aligned in the same row or column.
+Side-Bounce Bomb
+Its flames turn sideways when they hit solid walls or soft blocks. They can turn again while they still have range.
+ID 201 - Unassigned
+Not implemented yet.
+ID 202 - Unassigned
+Not implemented yet.
+ID 203 - Unassigned
+Not implemented yet.
+ID 204 - Unassigned
+Not implemented yet.
+ID 205 - Unassigned
+Not implemented yet.
+ID 206 - Unassigned
+Not implemented yet.
+ID 207 - Unassigned
+Not implemented yet.
+ID 208 - Unassigned
+Not implemented yet.
+ID 209 - Unassigned
+Not implemented yet.
+ID 210 - Unassigned
+Not implemented yet.
+ID 211 - Unassigned
+Not implemented yet.
+ID 212 - Unassigned
+Not implemented yet.
+ID 213 - Unassigned
+Not implemented yet.
+ID 214 - Unassigned
+Not implemented yet.
+ID 215 - Unassigned
+Not implemented yet.
+ID 216 - Unassigned
+Not implemented yet.
+ID 217 - Unassigned
+Not implemented yet.
+ID 218 - Unassigned
+Not implemented yet.
+ID 219 - Unassigned
+Not implemented yet.
+ID 220 - Unassigned
+Not implemented yet.
+ID 221 - Unassigned
+Not implemented yet.
+ID 222 - Unassigned
+Not implemented yet.
+ID 223 - Unassigned
+Not implemented yet.
+ID 224 - Unassigned
+Not implemented yet.
+Golden Remote Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Penetration Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Bouncing Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Power Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Mine Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Search Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Devastating Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Cherry Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Bubble Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Pile Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Heavy Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Magnet Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Lightning Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Blow Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Remote-Controlled Bomb
+Golden bomb variant; special effect not defined yet.
+ID 240 - Unassigned
+Not implemented yet.
+Golden Crumble Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Bowling Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Salt Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Missile Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Light Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Star Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Vacuum Bomb
+Golden bomb variant; special effect not defined yet.
+Golden Side-Bounce Bomb
+Golden flames turn sideways at solid walls or soft blocks repeatedly, limited only by their remaining range.
+ID 249 - Unassigned
+Not implemented yet.
+ID 250 - Unassigned
+Not implemented yet.
+ID 251 - Unassigned
+Not implemented yet.
+ID 252 - Unassigned
+Not implemented yet.
+ID 253 - Unassigned
+Not implemented yet.
+ID 254 - Unassigned
+Not implemented yet.
+ID 255 - Unassigned
+Not implemented yet.
+ID 256 - Unassigned
+Not implemented yet.
+ID 257 - Unassigned
+Not implemented yet.
+ID 258 - Unassigned
+Not implemented yet.
+ID 259 - Unassigned
+Not implemented yet.
+ID 260 - Unassigned
+Not implemented yet.
+ID 261 - Unassigned
+Not implemented yet.
+ID 262 - Unassigned
+Not implemented yet.
+ID 263 - Unassigned
+Not implemented yet.
+ID 264 - Unassigned
+Not implemented yet.
+ID 265 - Unassigned
+Not implemented yet.
+ID 266 - Unassigned
+Not implemented yet.
+ID 267 - Unassigned
+Not implemented yet.
+ID 268 - Unassigned
+Not implemented yet.
+ID 269 - Unassigned
+Not implemented yet.
+ID 270 - Unassigned
+Not implemented yet.
+ID 271 - Unassigned
+Not implemented yet.
+ID 272 - Unassigned
+Not implemented yet.
+Ice Bomb
+Freezes the area for a few seconds and leaves the ground slippery.
+Hurricane Bomb
+Creates a whirlwind that knocks nearby players away and stuns them.
+ID 275 - Unassigned
+Not implemented yet.
+ID 276 - Unassigned
+Not implemented yet.
+ID 277 - Unassigned
+Not implemented yet.
+ID 278 - Unassigned
+Not implemented yet.
+ID 279 - Unassigned
+Not implemented yet.
+ID 280 - Unassigned
+Not implemented yet.
+ID 281 - Unassigned
+Not implemented yet.
+ID 282 - Unassigned
+Not implemented yet.
+ID 283 - Unassigned
+Not implemented yet.
+ID 284 - Unassigned
+Not implemented yet.
+ID 285 - Unassigned
+Not implemented yet.
+ID 286 - Unassigned
+Not implemented yet.
+ID 287 - Unassigned
+Not implemented yet.
+ID 288 - Unassigned
+Not implemented yet.
+ID 289 - Unassigned
+Not implemented yet.
+ID 290 - Unassigned
+Not implemented yet.
+ID 291 - Unassigned
+Not implemented yet.
+ID 292 - Unassigned
+Not implemented yet.
+ID 293 - Unassigned
+Not implemented yet.
+ID 294 - Unassigned
+Not implemented yet.
+ID 295 - Unassigned
+Not implemented yet.
+ID 296 - Unassigned
+Not implemented yet.
+ID 297 - Unassigned
+Not implemented yet.
+ID 298 - Unassigned
+Not implemented yet.
+ID 299 - Unassigned
+Not implemented yet.
+ID 300 - Unassigned
+Not implemented yet.
+ID 301 - Unassigned
+Not implemented yet.
+ID 302 - Unassigned
+Not implemented yet.
+ID 303 - Unassigned
+Not implemented yet.
+ID 304 - Unassigned
+Not implemented yet.
+ID 305 - Unassigned
+Not implemented yet.
+ID 306 - Unassigned
+Not implemented yet.
+ID 307 - Unassigned
+Not implemented yet.
+ID 308 - Unassigned
+Not implemented yet.
+ID 309 - Unassigned
+Not implemented yet.
+ID 310 - Unassigned
+Not implemented yet.
+ID 311 - Unassigned
+Not implemented yet.
+ID 312 - Unassigned
+Not implemented yet.
+ID 313 - Unassigned
+Not implemented yet.
+ID 314 - Unassigned
+Not implemented yet.
+ID 315 - Unassigned
+Not implemented yet.
+ID 316 - Unassigned
+Not implemented yet.
+ID 317 - Unassigned
+Not implemented yet.
+ID 318 - Unassigned
+Not implemented yet.
+ID 319 - Unassigned
+Not implemented yet.
+ID 320 - Unassigned
+Not implemented yet.
+Apple
+Grants points when collected. Point value not defined yet.
+Ice Cream
+Grants points when collected. Point value not defined yet.
+Cake
+Grants points when collected. Point value not defined yet.
+Popsicle
+Grants points when collected. Point value not defined yet.
+French Fries
+Grants points when collected. Point value not defined yet.
+ID 326 - Unassigned
+Not implemented yet.
+ID 327 - Unassigned
+Not implemented yet.
+ID 328 - Unassigned
+Not implemented yet.
+ID 329 - Unassigned
+Not implemented yet.
+ID 330 - Unassigned
+Not implemented yet.
+ID 331 - Unassigned
+Not implemented yet.
+ID 332 - Unassigned
+Not implemented yet.
+ID 333 - Unassigned
+Not implemented yet.
+ID 334 - Unassigned
+Not implemented yet.
+ID 335 - Unassigned
+Not implemented yet.
+ID 336 - Unassigned
+Not implemented yet.
+ID 337 - Unassigned
+Not implemented yet.
+ID 338 - Unassigned
+Not implemented yet.
+ID 339 - Unassigned
+Not implemented yet.
+ID 340 - Unassigned
+Not implemented yet.
+ID 341 - Unassigned
+Not implemented yet.
+ID 342 - Unassigned
+Not implemented yet.
+ID 343 - Unassigned
+Not implemented yet.
+ID 344 - Unassigned
+Not implemented yet.
+ID 345 - Unassigned
+Not implemented yet.
+ID 346 - Unassigned
+Not implemented yet.
+ID 347 - Unassigned
+Not implemented yet.
+ID 348 - Unassigned
+Not implemented yet.
+ID 349 - Unassigned
+Not implemented yet.
+ID 350 - Unassigned
+Not implemented yet.
+ID 351 - Unassigned
+Not implemented yet.
+ID 352 - Unassigned
+Not implemented yet.
+ID 353 - Unassigned
+Not implemented yet.
+ID 354 - Unassigned
+Not implemented yet.
+ID 355 - Unassigned
+Not implemented yet.
+ID 356 - Unassigned
+Not implemented yet.
+ID 357 - Unassigned
+Not implemented yet.
+ID 358 - Unassigned
+Not implemented yet.
+ID 359 - Unassigned
+Not implemented yet.
+ID 360 - Unassigned
+Not implemented yet.
+ID 361 - Unassigned
+Not implemented yet.
+ID 362 - Unassigned
+Not implemented yet.
+ID 363 - Unassigned
+Not implemented yet.
+ID 364 - Unassigned
+Not implemented yet.
+ID 365 - Unassigned
+Not implemented yet.
+ID 366 - Unassigned
+Not implemented yet.
+ID 367 - Unassigned
+Not implemented yet.
+
+@SECTION LOUIE_GLOSARY
+LOUIES
+Special ability: A
+Louie
+Kerooi
+Throws bombs in front of you, just like the Bomb Punch item.
+Hanerooi
+Jumps over a regular tile or short bursts of fire.
+Marooi
+Rolls at high speed until stopped by an obstacle. Great for dodging attacks and collecting items.
+Galooi
+Kicks soft blocks forward. Kicked blocks pass their momentum to others, causing chain reactions. Great early in the match.
+Magicalooi
+Places all your available bombs in front of you, just like the Line Bomb item.
+Nagurooi
+Hits other players and briefly stuns them, creating an opening to trap them between two bombs.
+Mamorooi
+Uses its helmet to block explosions in the direction you face. It also protects you from being stunned by bombs falling from above if you are not holding the C button.
+Tamerooi
+Fires a burst of flame almost instantly, then briefly slows you down while its power recharges.
+Metalooi
+Can take two hits instead of one. You can launch it like a rocket, but you lose it. After taking a hit, you move more slowly until Louie is destroyed.
+Robo Louie 2
+Robotic variant with a special attack.
+Warooi
+Pushes other players forward with a shoulder charge.
+Digitalooi
+Teleports to an opponent in a straight line.
+Torooi
+Turns any bomb in front of you into an item. Time it with the battle clock to get useful items.
+Bottlooi
+Rapidly throws bottles that push bombs, destroy items, and can slightly slow other players.
+Bundorooi
+Stores a bomb in its bag so you can place it somewhere else.
+Gozarooi
+After pressing C, slides in the chosen direction while false silhouettes appear in the other directions to confuse opponents.
+Tatarooi
+Creates a curse that can affect the player or remove an existing curse. Use it near opponents to infect them by surprise.
+Buckarooi
+Throws a boomerang that collects items over hard and soft blocks. It also detonates bombs on contact.
+
+@SECTION SKULLS_GLOSARY
+CURSES
+Effect applied by the real Skull mechanics.
+Skull
+Extreme speed
+Runs far faster than normal.
+Unstable speed
+Movement speed fluctuates while running.
+Slow movement
+Moves much more slowly.
+Minimum fire
+Bombs have minimum blast range.
+Short fuse
+Bombs explode sooner than normal.
+Long fuse
+Bombs take longer than normal to explode.
+No bombs
+Cannot place bombs until the effect expires.
+Automatic bombs
+Automatically drops bombs without pressing the button.
+Disorientation
+Reverses movement directions for the configured duration.
+Total invisibility
+The bomber fades in and out, staying invisible to everyone for the configured duration.
+Skull sentence
+Spawns a devastating bomb on infection and another every 3 seconds, with half the fuse.
+Absolute darkness
+Leaves a circle of visibility around your bomber while the rest of the arena goes dark.
+Puppets
+Others mimic the cursed bomber, but the puppets cannot pass through walls or soft blocks.
+Leaky pockets
+Drops one of your inventory items every 0.5 seconds with a brief shake.
+Slippery Feet
+Every tile you walk over briefly turns to ice, making players slide.
+Ghost Bombs
+You see fake bombs that vanish without exploding.
+
+@SECTION SHOP
+Shop
+GACHA BOM
+Sold
+Got Character!!
+[T1]
+Free
+€[T1]
+Press A button to throw in [T1] coins!
+You need more coins!
+Congratulations! You have them all!
+Check the GACHA BOM for more characters!
+Rolls: [T1]
+Check the Shop for more characters!
+Exclusive!!
+Unreleased
+SNES Color
+SNES Purple
+
+@SECTION CUSTOMIZATION_SKINS
+Bomber Skin
+Louie Skin
+Bomb Skin
+LOUIE SKINS
+Coming soon...
+Customization
+
+@SECTION MATCH_HUD_TITLES
+Power Bomberman [T1]\nAn unofficial tribute to Bomberman\n[T2] A dedicated group of fans\nBomberman (c) 1983-2019 Hudson Soft./Konami\n\nThis game is work-in-progress.\nEverything is subject to change.
+MATCH [T1]
+MATCH INFINITY
+[T1]-WIN BOUT
+GAME START
+REVERSI BATTLE
+DODGE BATTLE
+SCORE BATTLE
+? BATTLE
+Spectator
+Full Map
+Group Camera
+Players
+Free Cam
+Player
+Bot
+Revenge
+Hud
+Mode
+Zoom
+or
+Middle click
+
+@SECTION RESULTS_PAUSE
+WARNING!!
+There are no wrap-around borders on this stage.
+Battle Results
+Frags
+Get ready for Match [T1]
+Cancel the battle?
+STG
+The Ultimate Match
+Resume
+Force Draw
+Quit
+Are you sure you want to quit?
+Are you sure you want to force a draw?
+Local battle paused
+Spectating online
+Turbo Mode
+Local
+Remaining [T1] - Round [T2]
+Round [T1]
+Unknown map
+Unknown variant
+Wide [T1]
+Remaining [T1]
+Playing
+Hurry Up
+Paused
+Remaining [T1]/[T2]
+Sudden Death
+Online
+Eliminated - Spectating
+Remaining [T1]/[T2] teams
+Room: [T1]
+Round [T1] - Match finished
+Revenge Bomber
+Net [T1]
+Extended [T1]
+Getting ready
+Server: [T1]
+
+@SECTION MODIFIER_MINECRAFT
+Minecraft
+Five hearts, starting push and drill. Drill soft blocks three times to break them; fire deals continuous damage.
+Fight with five hearts.
+
+@SECTION MODIFIER_PUSHABLE_BLOCKS
+Pushable blocks
+Walk against soft blocks to push them. They slide until they collide and transfer movement to other blocks and bombs.
+Push soft blocks to slide them.
+
+@SECTION TOUCH_UI
+Cancel
+Save
+Preset name
+Search
+Exit
+Accept
+Back
+Choose
+Random
+Favorite
+Palette -
+Palette +
+Variant
+Presets
+Advanced
+Confirm
+Continue
+Square
+Rounded
+Circle
+D-pad
+Start
+Actions
+Triggers
+Interface
+Single
+Group
+All
+Move buttons apart
+Drag the buttons
+Apply to
+Selection
+Reset
+Scale [T1]
+Opacity [T1]
+Shape [T1]
+Reset all
+Spectate
+Rejoin queue
+Kick [T1]
+Yes
+No
+Vote to kick
+No eligible players
+Battle settings
+Select stage
+Add bots
+Edit room
+Player [T1]
+No players
+Configure
+Vote to kick
+Update
+Close
+New version available
+Overpowered has been updated to [T1]
+Your version: [T1]
+Save changes
+Find or host a game
+Find a game
+Starting LAN...
+Searching for a game...
+START
+SEL
+CHAT
+HUD
+CAM
+TAB
