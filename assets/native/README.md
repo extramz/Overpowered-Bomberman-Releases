@@ -1,14 +1,14 @@
-# Bibliotecas por plataforma
+# Native libraries
 
-Las bibliotecas nativas se incluyen en los paquetes de cada versión de [Releases](https://github.com/extramz/Overpowered-Bomberman-Releases/releases). El catálogo de recursos comunes no instala código ejecutable.
+Each game package includes the native libraries for its platform. The shared asset catalog does not install executable code.
 
-| Directorio | Uso |
+| Directory | Purpose |
 | --- | --- |
-| windows/x64 | DLL de Windows x64. El controlador input_sdl3 usa SDL3.dll. |
-| linux/x64 | Reservado para bibliotecas .so de Linux. |
-| macos/x64 | Reservado para bibliotecas .dylib de macOS Intel. |
-| macos/arm64 | Reservado para bibliotecas .dylib de Apple Silicon. |
-| android/arm64-v8a | ABI de 64 bits de Android. Las bibliotecas se integran en el APK. |
-| android/armeabi-v7a | ABI de 32 bits de Android. Las bibliotecas se integran en el APK. |
+| windows/x64 | Windows libraries, including the SDL3 controller bridge |
+| linux/x64 | Reserved for Linux shared libraries |
+| macos/x64 | Reserved for Intel Mac libraries |
+| macos/arm64 | Reserved for Apple silicon libraries |
+| android/arm64-v8a | 64-bit ARM libraries bundled in the APK |
+| android/armeabi-v7a | 32-bit ARM libraries bundled in the APK |
 
-Los directorios reservados indican la organización prevista. La disponibilidad de cada plataforma se consulta en los archivos de la versión publicada.
+See [Releases](https://github.com/extramz/Overpowered-Bomberman-Releases/releases) for available builds. A reserved directory does not imply a playable build.
