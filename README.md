@@ -1,7 +1,6 @@
 # Overpowered Bomberman
 
-Overpowered is an unofficial mod of Power Bomberman by Alesso0182 for Windows and Android. Plant bombs, open paths through the arena, and trap your opponents in chain reactions. In matches with Revenge Bomber enabled, eliminated players can keep attacking from the edge of the arena.
-
+Overpowered is an unofficial mod of Power Bomberman by Alesso0182 for Windows and Android.
 Play local battles, join an online room, or play with friends on the same network. Resource packs let you change character skins, bombs, items, flames, sound effects, and music.
 
 ## First beta
@@ -30,7 +29,7 @@ Open **Resource Packs** to manage your packs. Keep custom files in the mods fold
 - **Windows** — `mods/` next to the game executable.
 - **Android** — `Android/media/com.alessomods.overpowered/mods/` when shared storage is available. You can also use the in-game file picker.
 
-The public beta includes sound effects and voices. Commercial soundtracks are excluded. You can add your own tracks through Resource Packs.
+The public beta includes sound effects and voices. You can add your own tracks through Resource Packs.
 
 ## Credits
 
