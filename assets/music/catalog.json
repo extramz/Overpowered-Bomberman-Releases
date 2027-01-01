@@ -1,0 +1,3081 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "legacy": "03 Redial.mp3",
+      "file": "battle/tracks/bomberman_hero/03_redial.mp3",
+      "sha256": "b15995e55b54e7f05cdeff826957f6503da79080fd90f12e5634375cb521d036",
+      "size": 4324058
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_key_trial.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_key_trial.ogg",
+      "sha256": "5f9829d42953178741c2b54e1adef61084d1c69db91a4bc89a6877e9cb8b3399",
+      "size": 614127
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_key_trial_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_key_trial_start.ogg",
+      "sha256": "f3404dea45f40a5a09f40435da63baf3902463473a396ecdf46649494b9b8ea8",
+      "size": 91045
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_king_and_knights.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_king_and_knights.ogg",
+      "sha256": "f3750d942f8e58c66daa4672ed3e04eae8c97663f9d5dd84ebe9494a3c4e1a6f",
+      "size": 985357
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_king_and_knights_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_king_and_knights_start.ogg",
+      "sha256": "15d331b34becb95c716068548a962cfdb550d294eb7e9dc8ddbb33d8bafadb34",
+      "size": 119788
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_royal.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_royal.ogg",
+      "sha256": "9f3c583a175ca0729fb8955ee057e66a7f576a2e9d1417f5900903c6170e1a57",
+      "size": 1092415
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_royal_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_royal_start.ogg",
+      "sha256": "01efa0645ad82a9eea8c6c76b3d479321b1247a7d92711f9d67a8e3c2c3c0054",
+      "size": 98962
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_score_attack.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_score_attack.ogg",
+      "sha256": "8470e51698040fcc56a2f74c805ed9478a34afd948c200003ea842714f6f3f49",
+      "size": 892486
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_score_attack_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_score_attack_start.ogg",
+      "sha256": "4d00fccd170f45f9d37d3d32c667d7e980c1685a374e55b23c7fa70a56269df3",
+      "size": 94058
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_survival.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_survival.ogg",
+      "sha256": "f673741956ad24506d5aa498bbb6ec1d1627b936dfa2dd3026c8a52254852efc",
+      "size": 953138
+    },
+    {
+      "legacy": "battle/64tsa/bgm_battle_survival_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_battle_survival_start.ogg",
+      "sha256": "45beae5dcdbdfa318e9d3e2fd90fc8dc25da2a8c425a0f4fa3b8691d6127068d",
+      "size": 124737
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_angel_light_shadow.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_angel_light_shadow.ogg",
+      "sha256": "e7ec08b57cb4d3fdce0adbff615c34a221c666fef0e80879ee58bddeccf618a3",
+      "size": 781623
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_angel_light_shadow_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_angel_light_shadow_start.ogg",
+      "sha256": "9bc51c16477be7f9a5ff6abe9243c2c7b95cbb0dddc60713859c7cc405601863",
+      "size": 192519
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_astral_knight.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_astral_knight.ogg",
+      "sha256": "a21fc508828343a7c07fb29a4c86be74fde3e1418d1cfdca00f35e027943e54b",
+      "size": 942050
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_astral_knight_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_astral_knight_start.ogg",
+      "sha256": "2f4617986e3dbb794b811972fbb98d258c5073194310708754dea2f16fdb9abb",
+      "size": 133579
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_mihaele.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_mihaele.ogg",
+      "sha256": "13435ce520ef8e7f9fb36e1c6d9ec17d693582190d13bd84b9b06485408b8945",
+      "size": 1081322
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_mihaele_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_mihaele_start.ogg",
+      "sha256": "2656f53fb2165e84254e0e5a0f8e9638ea7ffec72e7fc347c52293a8ff8ec9af",
+      "size": 97170
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_rukifellth.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_rukifellth.ogg",
+      "sha256": "dfe6e7f7b3a6a9d0060b7e6dedb92e0de9b534f29ae45864b9800e043f0c6a78",
+      "size": 851711
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_rukifellth_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_rukifellth_start.ogg",
+      "sha256": "e810738366e5b6c6f0be03a226e5cfb3f9692bba36daf3dd654d5bb3085998f8",
+      "size": 204142
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_sthertoth.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_sthertoth.ogg",
+      "sha256": "b79a8728fe0eeb107c731b8ae8b1abc699e1e25f492360c6820bfe5a3a4a6aa1",
+      "size": 1000279
+    },
+    {
+      "legacy": "battle/64tsa/bgm_boss_sthertoth_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_boss_sthertoth_start.ogg",
+      "sha256": "efe779ef0b6b54ffd7199f99e654f2d763a9c97259e8a0d18b6dd42b9f0338f0",
+      "size": 209593
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w1_2_alcatraz_second_mix.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w1_2_alcatraz_second_mix.ogg",
+      "sha256": "60e703c4b45a84efd2cbe1e2f096e39ee24868ade38ab7b64a2e34036f2801c2",
+      "size": 1072875
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w1_2_alcatraz_second_mix_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w1_2_alcatraz_second_mix_start.ogg",
+      "sha256": "19bfd61c3922a1449262092beb44523c8175372fb365e9f3a0a64af3dcbcb41a",
+      "size": 122396
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w1_3_destroy_gravity_generator.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w1_3_destroy_gravity_generator.ogg",
+      "sha256": "c8387cae8b3cd9a7f4402bd7f3dacaa6cee4229c57ab7db44d17f39214426846",
+      "size": 1305965
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w1_3_destroy_gravity_generator_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w1_3_destroy_gravity_generator_start.ogg",
+      "sha256": "1f1773b4800c13586ac899346c40070a8e60717ceea60ff4bf1882033a247efb",
+      "size": 197921
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w1_alcatraz.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w1_alcatraz.ogg",
+      "sha256": "52bdac2e5a7c656e783617178832e6cf65ea5b47ac7ec8987a8090306bca95d2",
+      "size": 1005293
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w1_alcatraz_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w1_alcatraz_start.ogg",
+      "sha256": "cf0162e3810414f05ccbb27e97f3e043eb573831a7e40c8893e834d357a4d689",
+      "size": 100719
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w2_2_aquanet_second_mix.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w2_2_aquanet_second_mix.ogg",
+      "sha256": "2c7ca5a54e8c75b8ecf54b68eff10916ab381183efa23de4029f1345285974ec",
+      "size": 1324517
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w2_2_aquanet_second_mix_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w2_2_aquanet_second_mix_start.ogg",
+      "sha256": "4b413f743032c6cc2df7e419fde3b5b0917d27e1fa3bcfe6818b3af2054a8e35",
+      "size": 111614
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w2_aquanet.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w2_aquanet.ogg",
+      "sha256": "b5f8d528d8fbe5e3f7bc9e461606850ba2f2c435397cdfe70cc33df679e9cbe4",
+      "size": 1309666
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w2_aquanet_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w2_aquanet_start.ogg",
+      "sha256": "2fb87763507eb3e4137f19e400b1d76662e66f6d02b0069e587e6679a62a8a45",
+      "size": 113522
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w3_2_horizon_second_mix.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w3_2_horizon_second_mix.ogg",
+      "sha256": "0517a38b9383800abd6b2bc8100b40159e2825eeabf592954840244c79acfdd1",
+      "size": 940734
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w3_2_horizon_second_mix_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w3_2_horizon_second_mix_start.ogg",
+      "sha256": "6da7b9f35522927f0b8287fa6f73d9faf73bdba74dd0a2699f682c26f17290d7",
+      "size": 135741
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w3_horizon.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w3_horizon.ogg",
+      "sha256": "e0204ca96d9420ca27e602218742bd399b50bf048187ade131d0e3ec2bd2fb6c",
+      "size": 996464
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w3_horizon_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w3_horizon_start.ogg",
+      "sha256": "856988515f3bc26313d52e290257bd56b2ff50c1b4e7c1ae91cdee81d566b2fd",
+      "size": 105510
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w4_2_starlight_second_mix.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w4_2_starlight_second_mix.ogg",
+      "sha256": "98d215f09c8580b053cb5e454f10d709777a0c74c9395222937b056c2e752be8",
+      "size": 1223156
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w4_2_starlight_second_mix_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w4_2_starlight_second_mix_start.ogg",
+      "sha256": "51218d72a49c55f6a7e758ddffc989d231508b7646ad97b1ca024138e0c788c5",
+      "size": 97656
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w4_starlight.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w4_starlight.ogg",
+      "sha256": "b5cdcc9392a561e7bcb2a424a7251364914f3b17742274b19b9b9f59f774c50a",
+      "size": 785138
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w4_starlight_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w4_starlight_start.ogg",
+      "sha256": "76fff2fd36281881d2ec7811eeb247092949ed2425e6da8dbee96d14f61d25a5",
+      "size": 228341
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w5_2_neverland_second_mix.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w5_2_neverland_second_mix.ogg",
+      "sha256": "a82d014e46273789142609cc3c3d7a27a6c00ac6f5266d0c21b6628dba8fb63d",
+      "size": 608810
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w5_2_neverland_second_mix_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w5_2_neverland_second_mix_start.ogg",
+      "sha256": "edcb994062ab56d792fe430ed1353462c0b739fa8fb974751cc66f3d3fc7e565",
+      "size": 115629
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w5_neverland.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w5_neverland.ogg",
+      "sha256": "a253da8a08ee8f5777551c206d31ca14954beb61f0dbc1b6651915ee254040ea",
+      "size": 608859
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w5_neverland_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w5_neverland_start.ogg",
+      "sha256": "95c0d814d44758d726cdb6ca3ad6eadf985224139b1ad0627f2ba2a933923a84",
+      "size": 142986
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w6_2_haunted_house.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w6_2_haunted_house.ogg",
+      "sha256": "5196c22f78cc29ac9d4675d32bbd28601128e8876025de6961c5d944f57ee9e8",
+      "size": 1054206
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w6_2_haunted_house_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w6_2_haunted_house_start.ogg",
+      "sha256": "08b0f3aab05c07eb326b8f47324248226805e2f1c240150b369e2055154353e7",
+      "size": 89399
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w6_epikyur.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w6_epikyur.ogg",
+      "sha256": "5c5670ba68f9594fbe6654a498e29c25fbfa816771ca31fb453ad8f1c8473253",
+      "size": 1271329
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w6_epikyur_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w6_epikyur_start.ogg",
+      "sha256": "b72cc7a397814edd47096124be685f9e082be987370b0e7fc4d9e1a7c16946e1",
+      "size": 222184
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w7_2_thantos_second_mix.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w7_2_thantos_second_mix.ogg",
+      "sha256": "d600eb42a0b7e39ebc65d760c11271029c2e22d6c04615022d0886cd846609db",
+      "size": 1238167
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w7_2_thantos_second_mix_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w7_2_thantos_second_mix_start.ogg",
+      "sha256": "a1585ab6d1374f0207ba849b3b1f34d550b75835291eeca2489322ed06ef6be0",
+      "size": 126483
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w7_thantos.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w7_thantos.ogg",
+      "sha256": "488979d9198ad853c1d4986e2e15a469a479d4b875d3f4b218bc72446c6696b0",
+      "size": 1240886
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w7_thantos_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w7_thantos_start.ogg",
+      "sha256": "9146ea9a51a28ab96868dd6a05bfbade23dc05806e0f0e053d635ed99e9c220e",
+      "size": 88417
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w8_warship_noah.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w8_warship_noah.ogg",
+      "sha256": "2473601fe1f10c3c6892371fb6d0a696297847cf5ba09ee35baffce76aff9021",
+      "size": 976519
+    },
+    {
+      "legacy": "battle/64tsa/bgm_stage_w8_warship_noah_start.ogg",
+      "file": "battle/tracks/bomberman_64_tsa/bgm_stage_w8_warship_noah_start.ogg",
+      "sha256": "406d5e78a05a53e614fba68096841f775cce8b9c9934a6b8c7af57113d3a8a52",
+      "size": 100927
+    },
+    {
+      "legacy": "battle/atomicA.ogg",
+      "file": "battle/tracks/atomic_bomberman/atomic_a.ogg",
+      "sha256": "12acecb661ef469141f70e46e9fd7a69d504ecc61a6e1b855057c489006bf8a8",
+      "size": 6247383
+    },
+    {
+      "legacy": "battle/blastA__180571_2512005.ogg",
+      "file": "battle/tracks/bomberman_blast/blast_a.ogg",
+      "loop_start": 180571,
+      "loop_end": 2512005,
+      "sha256": "1d9ed497ea4efbdb698da62f4999ae25aff3da15c2422b5afa4871a7d2deb19e",
+      "size": 2307381
+    },
+    {
+      "legacy": "battle/blastB__69735_2366965.ogg",
+      "file": "battle/tracks/bomberman_blast/blast_b.ogg",
+      "loop_start": 69735,
+      "loop_end": 2366965,
+      "sha256": "9e1b96800375d10890a714ae354ee403e9756a6baa000c44411eb36c50fdec2d",
+      "size": 2565103
+    },
+    {
+      "legacy": "battle/bomberboy__0_567132.ogg",
+      "file": "battle/tracks/bomberman_boy/bomberboy.ogg",
+      "loop_start": 0,
+      "loop_end": 567132,
+      "sha256": "3e4f506276c18d3c28d7b9e0ede678b31a7879c05e1db25d1b33cecb1cd4e4a0",
+      "size": 629669
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_altair_phase_1.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_altair_phase_1.ogg",
+      "sha256": "b31c71b7039ce73175d70812bd00403ba14055bc64555e7f4a7b4870ac5854f1",
+      "size": 611543
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_altair_phase_1_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_altair_phase_1_start.ogg",
+      "sha256": "4a537e936104073e1a6ec613007028d87499b1846481dd3d8de5a5e1287c67b0",
+      "size": 233278
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_altair_phase_2.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_altair_phase_2.ogg",
+      "sha256": "dd8b7109d3451465d4df8d061ccc4157d152fde3a10124f997714b14149a8724",
+      "size": 591600
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_altair_phase_2_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_altair_phase_2_start.ogg",
+      "sha256": "4c7d69035821b8fb7b12544f06418f82e1fdb50e9a0eebef5bd24eb322850a24",
+      "size": 216244
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_masker.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_masker.ogg",
+      "sha256": "e82e100017c3a3d719140f0cbc5a36db2cf0f07bf9c3d32af2622159ea320d0c",
+      "size": 924765
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_masker_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_masker_start.ogg",
+      "sha256": "750457b7c7fe65fecf1de143d2d7b6975478d30f764aa0095c0c3606e6dd4218",
+      "size": 251597
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_sirius_phase_1.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_sirius_phase_1.ogg",
+      "sha256": "882317601d2fcbb629950dfd0b99f60de5a6234060b0e016fb50581ffc2406c2",
+      "size": 700302
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_sirius_phase_1_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_sirius_phase_1_start.ogg",
+      "sha256": "cf4d88dce11663b1799e8c46c8e231f858e2ef1cd2e51829b7ef5afb4e00c5c5",
+      "size": 306163
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_sirius_phase_2.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_sirius_phase_2.ogg",
+      "sha256": "2d72577753d31936202bf1488f5681b04f31b26aacfca89f3931904169d4b34f",
+      "size": 680060
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_sirius_phase_2_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_sirius_phase_2_start.ogg",
+      "sha256": "752014e5199971275070bff9d2f84ef61ac0ff9904e1de5288185a2ff552ca89",
+      "size": 180886
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_sirius_phase_3.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_sirius_phase_3.ogg",
+      "sha256": "168fc7fabf9808f5a9ff90eaec69ce1d6f259f78f353f55828163f08497f7937",
+      "size": 539794
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_sirius_phase_3_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_sirius_phase_3_start.ogg",
+      "sha256": "b3fb6cacb5fac431a31b489a82ddce3ac5036d72fe51173661a310db87c0f866",
+      "size": 226820
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_terror.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_terror.ogg",
+      "sha256": "0d029e6c0cd17578ba3c7d7395d5d975b3b12d5fc920df374270475826dde41c",
+      "size": 532907
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_boss_terror_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_boss_terror_start.ogg",
+      "sha256": "3154a2a94d17f8dbb38f7a1fd56bc848a1241d3887055c5e370785047327a4a8",
+      "size": 225036
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w1_green_garden.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w1_green_garden.ogg",
+      "sha256": "b62e60b59d52ae1922560ef61ff7526a3e3002d1fbc922c3cd53bcd70ba1890a",
+      "size": 1153189
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w1_green_garden_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w1_green_garden_start.ogg",
+      "sha256": "2d2b1f4eb48300753744713a2495ac232baf3ec66d1710df586464dff2f65fbf",
+      "size": 241613
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w2_blue_resort.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w2_blue_resort.ogg",
+      "sha256": "762442fcbf849f6a5d0f8807e0f5015c8c3550133694f66862ffed5d6bcf01cd",
+      "size": 1395223
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w2_blue_resort_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w2_blue_resort_start.ogg",
+      "sha256": "9e8b69b345a0e8bd6d9d52ed167d713b8a5b4c9300f33d2bd77ec0b97278996e",
+      "size": 201837
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w3_red_mountain.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w3_red_mountain.ogg",
+      "sha256": "36e929be3a6a1dd6ae3c27338b95823b91976b91d2229bec9a7d1353c175a6e1",
+      "size": 1318957
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w3_red_mountain_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w3_red_mountain_start.ogg",
+      "sha256": "ad0757f4a9e48799f5085ebda91be285c53a90e57b0f85dd5916a9d17aa5fd62",
+      "size": 83007
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w4_white_ice.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w4_white_ice.ogg",
+      "sha256": "c5b30c502a67967f8ea2ba28ef97ec76ccd88f612748adcb3ec30497673ef2fc",
+      "size": 1184654
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w4_white_ice_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w4_white_ice_start.ogg",
+      "sha256": "da4bc9633125d86c82bec5b0ecbb5eba2aa239c56cbb1cdecfd0143d4d9d21ed",
+      "size": 408283
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w5_black_city.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w5_black_city.ogg",
+      "sha256": "9941c73f3fab6fc46a5a7d28d8bedc9aa348a818d31ae7be32a040c21b09f1c3",
+      "size": 1271764
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w5_black_city_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w5_black_city_start.ogg",
+      "sha256": "463dd04df20bc876168c312861e2024b388165c85db4ea01f0b1d380fc28a2fa",
+      "size": 213002
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w6_rainbow_palace.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w6_rainbow_palace.ogg",
+      "sha256": "70c8b74b92649fd78d53a6373679e06479cd8f3e60159146c84f52baff513566",
+      "size": 1186617
+    },
+    {
+      "legacy": "battle/bomberman64/bgm_stage_w6_rainbow_palace_start.ogg",
+      "file": "battle/tracks/bomberman_64/bgm_stage_w6_rainbow_palace_start.ogg",
+      "sha256": "63f2f3e97612f75b43133834df2b466ca48a61a30b73173f4e2826a759b9a65a",
+      "size": 177977
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w1_quarry.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w1_quarry.ogg",
+      "sha256": "f7ae7bd7c999718c142495e49f61d9e52537068905fb6f7ebed0fb2e79e7b797",
+      "size": 1268163
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w1_quarry_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w1_quarry_start.ogg",
+      "sha256": "9689159c275356774f4b20cabd428559d7c858dfd7577500e7dc491f6b3cf356",
+      "size": 105382
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w2_blossom.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w2_blossom.ogg",
+      "sha256": "40000319d281fb8d825eead578e4f9be1e50c5a0e45d3c64fbde79492ee24561",
+      "size": 800001
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w2_blossom_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w2_blossom_start.ogg",
+      "sha256": "e982e64ce3672b24dbbaa7da9d5c13bf94043dde10503432d3af832aaf92fc8f",
+      "size": 26129
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w3_inferno.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w3_inferno.ogg",
+      "sha256": "bfec73cffd8310f6610ddf3f4d951be34788c614e8ad375ef5835b92f72c79dc",
+      "size": 989993
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w3_inferno_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w3_inferno_start.ogg",
+      "sha256": "f5dbce8677ba218c7a9d9c27033ebb9ca6a78bd8ae68c5cc76f318ed7090214c",
+      "size": 21616
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w4_wither.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w4_wither.ogg",
+      "sha256": "2893f8fe4693958d840accf8dd8f13a97011c82b9480e53e4253c24bc7101075",
+      "size": 885277
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w4_wither_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w4_wither_start.ogg",
+      "sha256": "0fc15ca4f21838df7d189388c3c98ceff29ffa2e972ce008e31511d0e0b2eb9a",
+      "size": 77403
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w5_surf.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w5_surf.ogg",
+      "sha256": "f9aee405c2282c2ea52c90d8592342ef996e330e7b18b4fcb431f4eb85fe6118",
+      "size": 1215160
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w5_surf_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w5_surf_start.ogg",
+      "sha256": "ed0a0381dcce34fcd03bf017fb44ec4e1dcbabe26400a4bd91f166ce2a3cbbda",
+      "size": 20023
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w6_icicle.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w6_icicle.ogg",
+      "sha256": "ca71b52360ae9618a0b832742247c3f9690cf767bed78efe1c3c8671fd547e2e",
+      "size": 1138587
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w6_icicle_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w6_icicle_start.ogg",
+      "sha256": "fbd63386ebe42cea5572a30a987b95c7634f9badc4c56cb7faf445e6ff6f8300",
+      "size": 29734
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w7_techo.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w7_techo.ogg",
+      "sha256": "c940c18f5347ad641c1acb8c9ae6003b16d94d46e7c9bca75231ab186bc9d16b",
+      "size": 646531
+    },
+    {
+      "legacy": "battle/bomberman93/bgm_stage_w7_techo_start.ogg",
+      "file": "battle/tracks/bomberman_93/bgm_stage_w7_techo_start.ogg",
+      "sha256": "9292d1fd9816779447a9717bceceeec1a468417eca88043cd4ae6c6cf6693781",
+      "size": 23660
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_battle_01.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_battle_01.ogg",
+      "sha256": "dee7fbe2ff70b0e5334de54eefe6643606d5f49bede4b9d8cf79a28b4583d88b",
+      "size": 1605272
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_battle_01_start.ogg",
+      "sha256": "caeb9f9ac4ba0a3c96cb0bc8cae5fe4128a123ff9efa5f436dc22679c3b5f6d5",
+      "size": 71817
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_01.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_01.ogg",
+      "sha256": "e12bb981c4ab58ff95a84849ebf995c9a835d995a73c577c44fd1704e743ca44",
+      "size": 878128
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_01_start.ogg",
+      "sha256": "b1a5622da6cc6b2681b70d20f31e59091a8dc2802e80e172ee8881a2eb0f7c46",
+      "size": 279960
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_02.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_02.ogg",
+      "sha256": "756f4b3b1bf76c0566f1d10a3b796dba9f30e797d035f03e2c6810ece2654e5b",
+      "size": 856584
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_02_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_02_start.ogg",
+      "sha256": "b7c5664b5ad07d7c04b3f8bc201ca5734c97215ea11b107bf15ba233921cb0b8",
+      "size": 695043
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_final_phase_1.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_final_phase_1.ogg",
+      "sha256": "4d757a09960387451cc2c126d9fc9a8cca43f56ffaa9aeb55470b9a34044e412",
+      "size": 783888
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_final_phase_1_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_final_phase_1_start.ogg",
+      "sha256": "210378031fe946146ff5dc0f98831e0e6a4019a028ddc61dc0b09ba6b9102576",
+      "size": 415647
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_final_phase_2.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_final_phase_2.ogg",
+      "sha256": "b7e789c3458bae693318a32f1aa615e4ca240ad3f631929df9a2de98655a5102",
+      "size": 893182
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_final_phase_2_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_final_phase_2_start.ogg",
+      "sha256": "93299c95758ad82d0a3c4bf30e37328ba8958f438440aaf6f11e508ce0e634b5",
+      "size": 318982
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_final_phase_3.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_final_phase_3.ogg",
+      "sha256": "70376800f5b161384feff79d63282df60346b6047e058edb026d872efd6b61f7",
+      "size": 468458
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_boss_final_phase_3_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_boss_final_phase_3_start.ogg",
+      "sha256": "b8bd450ad00fca1cb5f60cd574416cfa7a8ec4a6417febf4a8104654db42119f",
+      "size": 450870
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w1_jammin_jungle.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w1_jammin_jungle.ogg",
+      "sha256": "f36465d394fc9ea280e3999bff5a3fa0f1b6b04573d4b7782db6765b314f3e88",
+      "size": 1210387
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w1_jammin_jungle_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w1_jammin_jungle_start.ogg",
+      "sha256": "895eb7dd3e0bc482f6b0fa1730f49423a57af4fd8a91b880af7f7dd4a88cb3da",
+      "size": 758844
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w2_vexin_volcano.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w2_vexin_volcano.ogg",
+      "sha256": "dd2325418614bc21f537c0cca5178c37e9b21ac7a5d21ed2c473a5fdf4f0aa1c",
+      "size": 1596169
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w2_vexin_volcano_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w2_vexin_volcano_start.ogg",
+      "sha256": "67902f078982cb7a2f9f5f48db35a7c40b1d48c7607bdce06c65200ce7e5f831",
+      "size": 797247
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w3_slammin_sea.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w3_slammin_sea.ogg",
+      "sha256": "f09cf1f54795c8292af334fb13f06e6d00a89ffbd4fe65636ca061329089d230",
+      "size": 1738933
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w3_slammin_sea_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w3_slammin_sea_start.ogg",
+      "sha256": "4418c5e0f3db95d74253b28b4ff10a10f9abd48b4297140b42600f9f1ffed636",
+      "size": 385306
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w4_crankin_castle.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w4_crankin_castle.ogg",
+      "sha256": "59aadaff8c00f2eccfa0860c28764e26cb18b16d7fcffe898762c139314f1c6c",
+      "size": 1795646
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w4_crankin_castle_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w4_crankin_castle_start.ogg",
+      "sha256": "660b29ef0d9cd64e53828f50673e97497ab0d1c0552892aea580b6d433e324df",
+      "size": 773532
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w5_thrashin_tundra.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w5_thrashin_tundra.ogg",
+      "sha256": "54135aade9fb4c09b32b4fd9488aa6401878d8b9f7966eb8f70d4130e08738a9",
+      "size": 1505839
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w5_thrashin_tundra_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w5_thrashin_tundra_start.ogg",
+      "sha256": "838028b669eb6d2282f045da0671dc987db9327e9c560e337cd2091e68bb7bf0",
+      "size": 825657
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w6_final_area.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w6_final_area.ogg",
+      "sha256": "42b5a15941935629004ef51dd6a8f59c2d0285edf2941d08882a386f69e0147c",
+      "size": 1197567
+    },
+    {
+      "legacy": "battle/bomberman94/bgm_stage_w6_final_area_start.ogg",
+      "file": "battle/tracks/bomberman_94/bgm_stage_w6_final_area_start.ogg",
+      "sha256": "5dc104c9b04aa6a3ecca72b6509d2dd25a43f56daf0a7f5781e2feb7ac7c005d",
+      "size": 678494
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_boss_four_devils.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_boss_four_devils.ogg",
+      "sha256": "406e9b72bd67dad362fd6793a1996509baaed4897beaad90bb118a821f695f94",
+      "size": 739565
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_boss_four_devils_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_boss_four_devils_start.ogg",
+      "sha256": "f701756f7ac6b8460e8faf3071b474a27232827b8e602e185111f2e30166da35",
+      "size": 40572
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_boss_nitros.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_boss_nitros.ogg",
+      "sha256": "c3e866a5d93ed9ea34bc8d04dc371c70caf0c0d47297a0a4d2bb448b3068cd84",
+      "size": 680503
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_boss_nitros_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_boss_nitros_start.ogg",
+      "sha256": "b3195a0dec28da7a6c0443d1825901875b8a88dc81403e7c8bdf770e6ad58909",
+      "size": 82479
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_action_scene_a.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_action_scene_a.ogg",
+      "sha256": "ba440ba0c77c6a5c35571acda4d1f8bff85c8187037020e35630c40cf27b0a33",
+      "size": 642913
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_action_scene_a_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_action_scene_a_start.ogg",
+      "sha256": "7095924ce75cb1bbcf2692782226c89fb7d378c44cf01060588dd514346af77d",
+      "size": 226936
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_action_scene_b.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_action_scene_b.ogg",
+      "sha256": "a388f911bb1ec0dc964eae2418f7807440333a3f3534da2fa9ac5cdeee8d958e",
+      "size": 765848
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_action_scene_b_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_action_scene_b_start.ogg",
+      "sha256": "101a2d478278eb32902b435e72d2ac917aac685640cc92feb255d24ac4d3907f",
+      "size": 136519
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_action_scene_c.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_action_scene_c.ogg",
+      "sha256": "9fe7d34a4cc4c7ad7e9d404f6413ee0b7124fb9915f765ae67b38c9ec24e96d1",
+      "size": 773024
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_action_scene_c_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_action_scene_c_start.ogg",
+      "sha256": "47bb362481e7e2e0f43ef14e92e5d7ce7250c5ef905656d067e1d2cd87c8bb00",
+      "size": 33481
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_bomber_jet.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_bomber_jet.ogg",
+      "sha256": "e6e627aae87bb87a2b8f3b4317a404ef8332e7a0359542f242feb5cac3bff0fb",
+      "size": 664893
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_bomber_jet_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_bomber_jet_start.ogg",
+      "sha256": "bc80b115d07e45ed4bd0d54e25292c9f411544dafc626ec09432a294dcdba8e5",
+      "size": 131970
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_bomber_marine.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_bomber_marine.ogg",
+      "sha256": "23e3594d2032e71d4857e616b4ec7e6127cf693c3156d7931d64389de5e86400",
+      "size": 676361
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_bomber_marine_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_bomber_marine_start.ogg",
+      "sha256": "7d4094d81946ab16ac41c581599c320dea7169acb67a34d22d4bf3873f2e37c1",
+      "size": 301672
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_bomber_slider.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_bomber_slider.ogg",
+      "sha256": "0f461775b0b8ecc08233d61f42374f3e7dffc2419a41fc0342ecf3bcc6c971fb",
+      "size": 907506
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_bomber_slider_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_bomber_slider_start.ogg",
+      "sha256": "dba28b20183c5334f79bb38faf43706a7551f4fe045c9f827d818c670a0f94f5",
+      "size": 54549
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_dark_cave.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_dark_cave.ogg",
+      "sha256": "37cc877b100e7a435020b4355ee34082329932960f85554a5f5716672d3d31d0",
+      "size": 747214
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_dark_cave_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_dark_cave_start.ogg",
+      "sha256": "4a7f10a603065d5f163d6dda4bb71dbdff0fb0aaa65d564a4ee8d8e91d47f040",
+      "size": 238892
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_mad_garden.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_mad_garden.ogg",
+      "sha256": "41fdf128a626e70f77a683f3d54d7b9f7bfd214536c8c4f719a1edecb2532314",
+      "size": 759618
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_mad_garden_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_mad_garden_start.ogg",
+      "sha256": "ca4e3bd52a6f1c9ca359071440d6d34e6a3f21df74dd9cf99d23db1ae685ed9d",
+      "size": 33031
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_pyramid_eye.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_pyramid_eye.ogg",
+      "sha256": "91438e792882967ea15b7e1f33fa4beb2a474011bcdb2d00b480b2e68f0728cb",
+      "size": 653451
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/bgm_stage_pyramid_eye_start.ogg",
+      "file": "battle/tracks/bomberman_hero/bgm_stage_pyramid_eye_start.ogg",
+      "sha256": "93c46746e6d633e7fcb5025d4f21598457888518c5d8f8dd0b60f14065b07bed",
+      "size": 413618
+    },
+    {
+      "legacy": "battle/bomberman_hero_n64/LEO VOICE BANK.ogg",
+      "file": "battle/tracks/bomberman_hero/leo_voice_bank.ogg",
+      "sha256": "3986224f7c4c669010f35f617181f15a2c4c7138493efd8d6f9b5c326435ee9d",
+      "size": 966207
+    },
+    {
+      "legacy": "battle/bombermands/bgm_battle_01.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_battle_01.ogg",
+      "sha256": "936a1912e6d5ff7fd78080a127f1b1594dc08f7b1311dae215163776bb6aa9b0",
+      "size": 634377
+    },
+    {
+      "legacy": "battle/bombermands/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_battle_01_start.ogg",
+      "sha256": "a83887a082054d2deb3054dc1e1c3a52e4226ec4e4eeabe44d0f9cc14a945355",
+      "size": 141171
+    },
+    {
+      "legacy": "battle/bombermands/bgm_boss_01.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_boss_01.ogg",
+      "sha256": "2ef24fe4a6bb9a1fb7b54bac2ff0d5500deef3ee1ad0e0a01de399e681a91a5c",
+      "size": 499180
+    },
+    {
+      "legacy": "battle/bombermands/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_boss_01_start.ogg",
+      "sha256": "c0d436116270965efa7317e4604bafefd03617396deeb435e852bc91c4b2468d",
+      "size": 80151
+    },
+    {
+      "legacy": "battle/bombermands/bgm_boss_final.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_boss_final.ogg",
+      "sha256": "f9c8b69da70d9cc91b4f0ed37a45b47b242a92564ac4c321671c4d1401c1f68f",
+      "size": 559011
+    },
+    {
+      "legacy": "battle/bombermands/bgm_boss_final_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_boss_final_start.ogg",
+      "sha256": "77290322a6c8a5653d5cb92a580b7562c8ba152c9ad9095434eb6162335087c5",
+      "size": 167350
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_bonus.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_bonus.ogg",
+      "sha256": "31b527c9d156396b6b68ab4e053c0f2b7db0e8d616f8fdfc83992442fec8101b",
+      "size": 451972
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_bonus_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_bonus_start.ogg",
+      "sha256": "6a6b0eb0063ccca1d95b6c5c7015676424a30249af7e89468826070e4265b008",
+      "size": 100263
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w10_area_10.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w10_area_10.ogg",
+      "sha256": "59bbf8e6dc3a61eed31a010f12bc5d570351295e30adb77eb2ac192f5facbf03",
+      "size": 637522
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w10_area_10_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w10_area_10_start.ogg",
+      "sha256": "ca0a3dffb144b207447b3a9d923f8ae6191885d2cb1a66d93197e1b84fccc04f",
+      "size": 88154
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w1_area_01.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w1_area_01.ogg",
+      "sha256": "7b6b354ad0f336bd6b7970d8588277ec8506992bc0aeb6fd905cfca25a07ec9f",
+      "size": 594543
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w1_area_01_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w1_area_01_start.ogg",
+      "sha256": "1a989dfbc93210c8d646d1d1f6f5fe6905d672c904741854bc53c68ee1ca403d",
+      "size": 129876
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w2_area_02.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w2_area_02.ogg",
+      "sha256": "bb1b4bf3a12b70087be6c5b55f01db14e9e1b862ff866b87ffdcc4bbdea435a9",
+      "size": 545899
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w2_area_02_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w2_area_02_start.ogg",
+      "sha256": "fa3c49a777e0f0bd4cba16a7c3587ff2f6cbbf58682a108404da8afaedb06207",
+      "size": 112287
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w3_area_03.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w3_area_03.ogg",
+      "sha256": "4451edc9a6e0f3424dab2f079f7482e372721e5815d49d6bb2edc8856cc07dde",
+      "size": 544451
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w3_area_03_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w3_area_03_start.ogg",
+      "sha256": "01849a511a8799dabb3d54014b95e29e8df69b0b84e7e7132378d6fb03cebdc8",
+      "size": 103080
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w4_area_04.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w4_area_04.ogg",
+      "sha256": "c87e825ebd8da72f71b883a2ba27974763a179110a766b0efbff5229fb6e193a",
+      "size": 512531
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w4_area_04_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w4_area_04_start.ogg",
+      "sha256": "f752df08943d0ea35d9668a7e89e6c96ef5ec15c780f3ec43c4977d63cf15df0",
+      "size": 33630
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w5_area_05.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w5_area_05.ogg",
+      "sha256": "d3e96b68cc2f6aafad89da53ff399b9e69efdb1e9a4a2fbf51ebe518d1b2be46",
+      "size": 432938
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w5_area_05_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w5_area_05_start.ogg",
+      "sha256": "60fb129457635bd2539e2811471a114f45f7f509a9320677e024e63c14ae3a31",
+      "size": 109950
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w6_area_06.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w6_area_06.ogg",
+      "sha256": "295b3168628e34b7284b147188adf3d16a8113502ee8c4a202f986bb0632a959",
+      "size": 530942
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w6_area_06_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w6_area_06_start.ogg",
+      "sha256": "b509b7418761b044ac9891c0f37f35b69ef60783b7c82e891160e8c07ee4657b",
+      "size": 94996
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w7_area_07.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w7_area_07.ogg",
+      "sha256": "4042fa84f0086eed8eb553004fc3ba6885727047d6309c4b005c1a204125ba15",
+      "size": 700205
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w7_area_07_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w7_area_07_start.ogg",
+      "sha256": "ca3e9312376fb8515a20cdcc33f66dd76f9ec0432a9c7ebe2d54c1171cb7185a",
+      "size": 93603
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w8_area_08.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w8_area_08.ogg",
+      "sha256": "861cb37c43ffacd3c4103d6d97f1b739259ed681c3373641386f95496df0d37a",
+      "size": 682315
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w8_area_08_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w8_area_08_start.ogg",
+      "sha256": "5be762a9e0e20fd94bd424779826489aa81feefbbab994dbe4cc7f77645934fb",
+      "size": 43635
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w9_area_09.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w9_area_09.ogg",
+      "sha256": "09b16d3d7ab0336cdf6ab2d32e2c94bc7d8f226260cdec893cbd01e74de077f3",
+      "size": 520514
+    },
+    {
+      "legacy": "battle/bombermands/bgm_stage_w9_area_09_start.ogg",
+      "file": "battle/tracks/bomberman_ds/bgm_stage_w9_area_09_start.ogg",
+      "sha256": "7c5b11cb177a3bdf5267ee6df60700c6419417e32ebb25129609a189b02d3c76",
+      "size": 96037
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_battle_01.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_battle_01.ogg",
+      "sha256": "d463eba20891a1ccc7ee3855ce1e875d5b5c020cd591b0ef03a55b24062ee4a2",
+      "size": 428028
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_battle_01_start.ogg",
+      "sha256": "1136638152160c34e81d2e19692b7c64982ffdcdc0f58d6206b6e38d14533c51",
+      "size": 173393
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_boss_01.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_boss_01.ogg",
+      "sha256": "5e329e273a684d6c2d69b37cac6518d1c9b060670088a17448be2d3821998112",
+      "size": 811112
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_boss_01_start.ogg",
+      "sha256": "34348069f2b8a996c3e65bb7525af725393064313af0b7a38725bdd7c5103942",
+      "size": 21993
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_boss_final.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_boss_final.ogg",
+      "sha256": "93c230de0af0063a24579debb1b21b990f6184aa818741fa299b64854b5c5fe9",
+      "size": 436618
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_boss_final_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_boss_final_start.ogg",
+      "sha256": "0e9a6b66eee93c11c21af613a6243bc5b8538dddffaca47dcce58893fc00dc72",
+      "size": 147434
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_bgm1.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_bgm1.ogg",
+      "sha256": "ec792bb50906ccf9ac662163e6bcff811bfdbb8d3d5d2349d1a4d0797da2101a",
+      "size": 1314486
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_bgm1_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_bgm1_start.ogg",
+      "sha256": "72f68c62335061f5ceeb98a5a1054ebe75d42224c3b30f81e01264e5652230a8",
+      "size": 537916
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_bgm2.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_bgm2.ogg",
+      "sha256": "28f49b0ffde5a66d564097a326831ee551c77ce3c9190a7070c3891cb6b3fb10",
+      "size": 689208
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_bgm2_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_bgm2_start.ogg",
+      "sha256": "04d0d9ca5fa0e37aa2a19c938d09b359622f0fc2fce114993a168c6678d1c4c2",
+      "size": 241586
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_bgm3.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_bgm3.ogg",
+      "sha256": "68187493fe19e000375afa5a8650e1f0a589ab0b35639da0db11c4f031fd12cc",
+      "size": 795968
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_bgm3_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_bgm3_start.ogg",
+      "sha256": "9b2655693027d9c09b6923733d4eb36c54ea4784d68473b1a3b8ce85f65a18f2",
+      "size": 213599
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_fire_suit.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_fire_suit.ogg",
+      "sha256": "7b9ce7c2727319b43db31d02e45c58be4f6673eb1c59b7bc21086af1b713573f",
+      "size": 464216
+    },
+    {
+      "legacy": "battle/bombermanpce/bgm_stage_fire_suit_start.ogg",
+      "file": "battle/tracks/bomberman_pce/bgm_stage_fire_suit_start.ogg",
+      "sha256": "78cd7483e5becb86184c7719b7aab005562e59159a769dc8dc827282dd036f3b",
+      "size": 195566
+    },
+    {
+      "legacy": "battle/generationA.ogg",
+      "file": "battle/tracks/bomberman_generation/generation_a.ogg",
+      "sha256": "bbfcdd63d8481aaec6034b00a47358e6aa950e557ea9e9f399323709f08a2b16",
+      "size": 6944553
+    },
+    {
+      "legacy": "battle/hitencharabom.ogg",
+      "file": "battle/tracks/hiten_charabom/hitencharabom.ogg",
+      "sha256": "a44aaa7abf744dc930310e33ee819ba748dfaf59d135c0e10825a20d482a1521",
+      "size": 18223141
+    },
+    {
+      "legacy": "battle/jettersA__1616731_4351512.ogg",
+      "file": "battle/tracks/bomberman_jetters/jetters_a.ogg",
+      "loop_start": 1616731,
+      "loop_end": 4351512,
+      "sha256": "968eff4595eb91414d84298934f7599ce3dc725f92e0c09ae6b9e3d9732d6753",
+      "size": 6156306
+    },
+    {
+      "legacy": "battle/liveA__181349_4465850.ogg",
+      "file": "battle/tracks/bomberman_live/live_a.ogg",
+      "loop_start": 181349,
+      "loop_end": 4465850,
+      "sha256": "e5d3e5ba091c291710eb84a26b6a4b2d0b0fc5d94dc49bf5c0f2a7c80a5f4ad7",
+      "size": 9105280
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_battle_01.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_battle_01.ogg",
+      "sha256": "16aad0acee291b1cea576ca6a552f19e7fb03e2f16bfd760e54ba1399a70043c",
+      "size": 305656
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_battle_01_start.ogg",
+      "sha256": "b4cd67785a237db64f982312352f8568054247f206fa68d3c20ba611e515fed8",
+      "size": 8428
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_battle_02.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_battle_02.ogg",
+      "sha256": "bbf71efb7345c775c741eb0953b9c9c51478dcaff0741206ade15ada54816011",
+      "size": 565350
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_battle_02_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_battle_02_start.ogg",
+      "sha256": "688e8dbf144d6caa0c61fdb60d21cd96fbfe7b9aae09f16944f6f1ed05e02aee",
+      "size": 7251
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_boss_01.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_boss_01.ogg",
+      "sha256": "5b6156cd7d5bc6d54956fcfb39309a2296f96fe3a537a6d2c3316e60df00f174",
+      "size": 321193
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_boss_01_start.ogg",
+      "sha256": "a2b6be7332335a77650a06b75b4e9b51b2ec985d0fbe7205d5ab2dbd3d096a6b",
+      "size": 7291
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_boss_02.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_boss_02.ogg",
+      "sha256": "90d095e724879a0f189f870c1092cdaad8d7da91b9cb9a60b1cd16f70abe3950",
+      "size": 134234
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_boss_02_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_boss_02_start.ogg",
+      "sha256": "06051e613e98499c8a57e8686f4bf5640a76a6e03db5c2237989eb4dba19d2d4",
+      "size": 7805
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_boss_final.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_boss_final.ogg",
+      "sha256": "f8723aec2bf218d3337301edca9f9c8ad53376a8b9f7e5f9500a8fd5a9851c7d",
+      "size": 258514
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_boss_final_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_boss_final_start.ogg",
+      "sha256": "b1d6d27477c3ab2e2bda328536473cfacb2e9e4fe7c9801efeede1b1d66c5e8b",
+      "size": 7672
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w1_world.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w1_world.ogg",
+      "sha256": "ae02c4b55801ffc85588fe51c712a98fe65a5d3e64a2ee35dff7df4df9f78c70",
+      "size": 539679
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w1_world_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w1_world_start.ogg",
+      "sha256": "6554702084f8e4e971575342d5f480cfa6222747729372b774b62353905f3797",
+      "size": 8098
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w2_world.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w2_world.ogg",
+      "sha256": "dd87872fa81eecfa916fdba2362d1204f73dec65a68c167c39931222ffa2bb99",
+      "size": 292963
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w2_world_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w2_world_start.ogg",
+      "sha256": "eea86a49cf0c0cb9ef4a4e03d53d1316eb6de67ca909bcd8408878b89e0e27ec",
+      "size": 8590
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w3_world.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w3_world.ogg",
+      "sha256": "c62314cd0d469487d95d503b7931ad7a9cc2a4907ea71470dd2aacf1c613f5e8",
+      "size": 278949
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w3_world_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w3_world_start.ogg",
+      "sha256": "9e6dfcc5fbc579d8d99c585a12c27ad573f4cd2450eefa6e67eac1dc526b47e2",
+      "size": 8116
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w4_world.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w4_world.ogg",
+      "sha256": "ad95b3d23a82a41eeb45455cb6a39d4fe3f97aba33471ef5cd42151e570085ac",
+      "size": 480383
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w4_world_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w4_world_start.ogg",
+      "sha256": "a1ccaf346a796da94e8e8eedf000b35d716a487f56e33e3274c8c7703f953cff",
+      "size": 8445
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w5_world.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w5_world.ogg",
+      "sha256": "4d4221276b8f2245b0f7b91d76bd4fbbfa914fb25a418b654ae23dc55270cfb1",
+      "size": 596338
+    },
+    {
+      "legacy": "battle/neo_bomberman/bgm_stage_w5_world_start.ogg",
+      "file": "battle/tracks/neo_bomberman/bgm_stage_w5_world_start.ogg",
+      "sha256": "9e66a0e0ae812646beb0bbd257d1699e3da0c2484b8cb1939ee56de0dd2b52c2",
+      "size": 9078
+    },
+    {
+      "legacy": "battle/neoA__0_901982.ogg",
+      "file": "battle/tracks/neo_bomberman/neo_a.ogg",
+      "loop_start": 0,
+      "loop_end": 901982,
+      "sha256": "65b8d3d9b75bd5935df578cede454bef7297a26997c85a9e60533f72f0285825",
+      "size": 808516
+    },
+    {
+      "legacy": "battle/neoB__844230_1688460.ogg",
+      "file": "battle/tracks/neo_bomberman/neo_b.ogg",
+      "loop_start": 844230,
+      "loop_end": 1688460,
+      "sha256": "ed2fb8267718cb23255c550ccfcf72f79d53ec27117452434d5ab891b17482a1",
+      "size": 1402831
+    },
+    {
+      "legacy": "battle/nes/bgm_stage_bonus.ogg",
+      "file": "battle/tracks/bomberman_nes/bgm_stage_bonus.ogg",
+      "sha256": "cabc73fc9ad1557231a1e0c6610be19c5a4464e4d67c36aadf412dd90149cca9",
+      "size": 97053
+    },
+    {
+      "legacy": "battle/nes/bgm_stage_bonus_start.ogg",
+      "file": "battle/tracks/bomberman_nes/bgm_stage_bonus_start.ogg",
+      "sha256": "5341800b5d55b95949939cd0072a3501f580c73a0a8c55d75e313043e75a235d",
+      "size": 99684
+    },
+    {
+      "legacy": "battle/nes/bgm_stage_main.ogg",
+      "file": "battle/tracks/bomberman_nes/bgm_stage_main.ogg",
+      "sha256": "24f35071a9e6d17eaee410ac4df3ea35df164fad4da9bd53ae0c43c2744ac631",
+      "size": 89522
+    },
+    {
+      "legacy": "battle/nes/bgm_stage_main_start.ogg",
+      "file": "battle/tracks/bomberman_nes/bgm_stage_main_start.ogg",
+      "sha256": "15fabb2b51d0efbcfbde644eda6bd5a883e195107a05b0b30d8222dad8e9967e",
+      "size": 96288
+    },
+    {
+      "legacy": "battle/nesII__614003_2658882.ogg",
+      "file": "battle/tracks/bomberman_2_nes/nes_ii.ogg",
+      "loop_start": 614003,
+      "loop_end": 2658882,
+      "sha256": "ea18aef7b034e0157716fb16711c9cd51992aeef5be33834cc29a79cf0e5c0d6",
+      "size": 3614331
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_ghost_area.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_ghost_area.ogg",
+      "sha256": "7591e1e7bc7aba597fc6725ddcad8f79d2dda5422429fdc9663c1ce4599e247e",
+      "size": 772071
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_ghost_area_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_ghost_area_start.ogg",
+      "sha256": "6a7bea0e1dd50e187a4282a70489c70f34b8e250c1b47c7109a2d7a8fcd7c31f",
+      "size": 94813
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_go_go_course.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_go_go_course.ogg",
+      "sha256": "f964e5641dab1da849d954e9f2492ff16fc06c7566070db274610faad7ebbdf5",
+      "size": 1030147
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_go_go_course_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_go_go_course_start.ogg",
+      "sha256": "35fd66471c77e1c6fd75a02999a6e05deaedc0e9ab1c29f3f9ffc7fc32422a62",
+      "size": 60911
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_ice_castle.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_ice_castle.ogg",
+      "sha256": "7d772dfee6ca69036c472ad415195970ab03b1280644d468b3cf886ca7be8573",
+      "size": 788029
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_ice_castle_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_ice_castle_start.ogg",
+      "sha256": "16bd2e5bbb7fda0ea64f54b317fd59694489421ae83af03e2e13f1b3b5c12c0e",
+      "size": 137578
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_jura_park.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_jura_park.ogg",
+      "sha256": "3e3e0effb2fc6ed3ed4239b2a07276ebe66745ede4a05f40586e687ebb773c3d",
+      "size": 1040582
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_jura_park_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_jura_park_start.ogg",
+      "sha256": "c120229866ae509a062625b32d68c1d94211ad95cced25506746f8d0dad75c38",
+      "size": 177817
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_karakuriteien.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_karakuriteien.ogg",
+      "sha256": "68a56b9373e0605cf32d9bb87fc85509caede62c6aed5ced783f37b348a99c88",
+      "size": 888946
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_karakuriteien_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_karakuriteien_start.ogg",
+      "sha256": "6624fc42a62497f249ed49622feee7b9ce1a0947843ad82d228234d0def6a327",
+      "size": 51277
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_marchen_world.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_marchen_world.ogg",
+      "sha256": "6680988140ae046eb0bdfbb51a5d7e060de59b5b57aa8a72451739b77eeb7e43",
+      "size": 935514
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_marchen_world_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_marchen_world_start.ogg",
+      "sha256": "9e13bae5e786e8aae2727d48c64ca5c045973d8f4c184969041c62bba6b31705",
+      "size": 56603
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_standard.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_standard.ogg",
+      "sha256": "ccff35ddb1d3c69a80d3e25aef48f4edd37cecffed77a827b260c166a2741428",
+      "size": 786422
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_standard_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_standard_start.ogg",
+      "sha256": "d5facaed5df47ca316411d31285ca1a7c1a202f3e49373808d352174b2259932",
+      "size": 152838
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_star_field.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_star_field.ogg",
+      "sha256": "2e04459188cf53e02215dc7e36fc3d323177226ac145b259d3041907985a3a72",
+      "size": 904235
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_star_field_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_star_field_start.ogg",
+      "sha256": "a571e32fcf4104c60e688b024c5ac888f32ca233e076592c54ede1c9456c78f1",
+      "size": 97559
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_toy_world.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_toy_world.ogg",
+      "sha256": "04abdc4aa9df1ed5aebf6f3288003f87482abc5c2885b3ef1fee0130bf090c67",
+      "size": 1013891
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_toy_world_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_toy_world_start.ogg",
+      "sha256": "923ee6f58e65d47e7833df941372c2eab6b840195d0a383361e98596b3550648",
+      "size": 91502
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_wonder_park.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_wonder_park.ogg",
+      "sha256": "85c81de7bc783245d5b64d2e5212e4bc4e38c053994320e2b5f7c3c62934a36d",
+      "size": 930396
+    },
+    {
+      "legacy": "battle/net_de_bomberman/bgm_battle_wonder_park_start.ogg",
+      "file": "battle/tracks/net_de_bomberman/bgm_battle_wonder_park_start.ogg",
+      "sha256": "ff2cead0bbaf0322aa07810275e0e44a73d2ad5c4514381d6d2436712effc996",
+      "size": 94974
+    },
+    {
+      "legacy": "battle/netdeA__258122_3097804.ogg",
+      "file": "battle/tracks/net_de_bomberman/netde_a.ogg",
+      "loop_start": 258122,
+      "loop_end": 3097804,
+      "sha256": "4b8c1b93ef9be04c453ac4f3c98ef37bec73e00706d969c19715a850a9229110",
+      "size": 2588935
+    },
+    {
+      "legacy": "battle/onlinedcA__258820_3098437.ogg",
+      "file": "battle/tracks/bomberman_online_dc/onlinedc_a.ogg",
+      "loop_start": 258820,
+      "loop_end": 3098437,
+      "sha256": "f671cb371496ad0cb8ce812657ab005047d93dbfb4a39f3a69749add9d4a86aa",
+      "size": 3782516
+    },
+    {
+      "legacy": "battle/onlinedcB__135916_2553301.ogg",
+      "file": "battle/tracks/bomberman_online_dc/onlinedc_b.ogg",
+      "loop_start": 135916,
+      "loop_end": 2553301,
+      "sha256": "648e1a6496f3d8879b53c51edcd5b78cc96867c2d5fb61a07b0f32b484ba8a8c",
+      "size": 2627462
+    },
+    {
+      "legacy": "battle/onlinedcC__246044_2768828.ogg",
+      "file": "battle/tracks/bomberman_online_dc/onlinedc_c.ogg",
+      "loop_start": 246044,
+      "loop_end": 2768828,
+      "sha256": "1d8f76e70b8cef1ba0929687581ab91e4a2820e8e98ed75a82593dd7b41961e2",
+      "size": 3038488
+    },
+    {
+      "legacy": "battle/onlinejapanA__325942_5210738.ogg",
+      "file": "battle/tracks/bomberman_online_japan/onlinejapan_a.ogg",
+      "loop_start": 325942,
+      "loop_end": 5210738,
+      "sha256": "f8caef801b6af86c22f82f85fe5b976c9d16384523a8504e07814ed6025b23ff",
+      "size": 5606887
+    },
+    {
+      "legacy": "battle/onlinejapanB__154050_2617354.ogg",
+      "file": "battle/tracks/bomberman_online_japan/onlinejapan_b.ogg",
+      "loop_start": 154050,
+      "loop_end": 2617354,
+      "sha256": "9fa6825ed564c4e12ce1d83c1d50c730719c237cd60ef9047f83e3a27ab51871",
+      "size": 2866607
+    },
+    {
+      "legacy": "battle/onlinejapanC__67521_2521781.ogg",
+      "file": "battle/tracks/bomberman_online_japan/onlinejapan_c.ogg",
+      "loop_start": 67521,
+      "loop_end": 2521781,
+      "sha256": "a1abd080fbca8a1b51cd8bfaaa99cf58283340502b27ae6bd875a46107954faa",
+      "size": 2412086
+    },
+    {
+      "legacy": "battle/panibomworld.ogg",
+      "file": "battle/tracks/panic_bomber_world/panibomworld.ogg",
+      "sha256": "da2ea4393c95bbe0df5ed48aead061fddcfcc434333c9ab062b94b28d7b46b68",
+      "size": 2202404
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_boss_final.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_boss_final.ogg",
+      "sha256": "9b13e64b6a6b5cb9eb1f99996124c899d408d169556b1fea6cc66be7d853e3e8",
+      "size": 1313895
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_boss_final_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_boss_final_start.ogg",
+      "sha256": "d0532a20e8f0305d2e1aa01f2544c99a105892b02e762c4fd646ec35aa53faf5",
+      "size": 43228
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_01.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_01.ogg",
+      "sha256": "0aad1bf1687473f42605797180aa20f9286d58a630075732d538b398af3846f2",
+      "size": 1447873
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_01_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_01_start.ogg",
+      "sha256": "983b2aeeac1a4a468e30850a6b350f65914d66371ba14ab7c73fc359f06bf4bc",
+      "size": 416089
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_02.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_02.ogg",
+      "sha256": "61020d033055fa42315b83eb5331388497d78b003c0028553cd82b6d481b3e05",
+      "size": 581868
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_02_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_02_start.ogg",
+      "sha256": "8934a4d9a97c428291bb1f5a394d55eb562eebbd961d91ed1ca90dab25270a66",
+      "size": 28052
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_03.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_03.ogg",
+      "sha256": "9aa8d2e308ddcaa75636946f225b5aa6892b20f4843a1527418cf3edbd1e3dc3",
+      "size": 1041494
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_03_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_03_start.ogg",
+      "sha256": "b7f93d955eae0146687f5b421e952eff0d98a68e941b9adbc7362e1092a520b9",
+      "size": 64767
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_04.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_04.ogg",
+      "sha256": "2d872e33a9f46fed9115f8162256ffa68c43ad9e863e31ac0f58e8040a001aab",
+      "size": 579625
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_04_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_04_start.ogg",
+      "sha256": "710014afeac9915e3cd7204d5302cfda353da31876c501b4dfb0021f2b21d449",
+      "size": 54721
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_05.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_05.ogg",
+      "sha256": "3d5a96f70f4a5e9d9d846d995180f6f49b2529f55de526c6d77ffd9efeeef318",
+      "size": 790865
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_05_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_05_start.ogg",
+      "sha256": "7a9dcc4d3f82ef4af9616ae484ccb1776291576a981e43a7bf021cbf1c09755a",
+      "size": 62611
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_06.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_06.ogg",
+      "sha256": "2cf2da7cef47b20f197d14b5e9f1e7e8e7de3db3a002b0030ad9f8e023ebe4f5",
+      "size": 898292
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_06_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_06_start.ogg",
+      "sha256": "1025ef163919686a1189255aff1d27a2b8f69b3e6480dfdabfff1e76f06bf710",
+      "size": 41033
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_07.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_07.ogg",
+      "sha256": "85e37a6a96f5305fbbbeb3ba18f2ebd265b8051f7878ebcd6d328e7e9a8b6247",
+      "size": 1012059
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_07_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_07_start.ogg",
+      "sha256": "d5ed2ac9b220ab0a98cf7c6325000ea38170b62b71adc65ab9594549ff68efcf",
+      "size": 45379
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_08.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_08.ogg",
+      "sha256": "5ccff571a800bb85b8b87fe6a72fa24765d1cb8a29fb069c23cf878cde04ee54",
+      "size": 1193231
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_08_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_08_start.ogg",
+      "sha256": "051d8adeb49038abbbcbdcec3bc9204796a3fa96e575202f588d2409335d82d7",
+      "size": 90434
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_09.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_09.ogg",
+      "sha256": "dc493a0971073783fd241a16d441e63364c29502dd8ef06d0be529b1fdf8db77",
+      "size": 1611553
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_09_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_09_start.ogg",
+      "sha256": "76025ff641b778f27dc418d249aa8fc42764e017a5a572914617be5537417888",
+      "size": 134592
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_10.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_10.ogg",
+      "sha256": "28b1b07e9b19b1143acfa27c648a56d6256746c53ef07c5e36e74f57d22ffd6a",
+      "size": 552185
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_10_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_10_start.ogg",
+      "sha256": "2bad9c163a22bc881d431ec17e0c7e15e564ffd39e4c8fbe953ed3187a86ae01",
+      "size": 207806
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_11.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_11.ogg",
+      "sha256": "557ae8a81f1fb21f1820b0adc6670b48d10fa2821c775d262fff3136938faa5c",
+      "size": 500028
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_11_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_11_start.ogg",
+      "sha256": "3b172cda2c0b9425c191b98a0ca59016cc240e146efadc7b8cf940a1d1745578",
+      "size": 71840
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_12.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_12.ogg",
+      "sha256": "b125b9be569d4d8ba748c46e9aba82ee589053bcbace4cf1cbe3e8d623d5b85e",
+      "size": 462810
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_12_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_12_start.ogg",
+      "sha256": "4b5333dbbaf487b803f7accad14d35c63725d13472a972491c6b3e74c75f9883",
+      "size": 45455
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_13.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_13.ogg",
+      "sha256": "bb90d9bb96f1483777e3dbe2173530f920e0a916537ec24452dc9d2dcaee7cc8",
+      "size": 2038839
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_13_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_13_start.ogg",
+      "sha256": "92da250a14bf2116fde4340afccb86315ef63bd4a381f385169547a920be3237",
+      "size": 23061
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_14.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_14.ogg",
+      "sha256": "3539e54f221caefae2e2e62ecc63a9d89f528a6a1b5443848b7c421af2a082b7",
+      "size": 1377485
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_14_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_14_start.ogg",
+      "sha256": "ee313d677c03a6d8cec4cf323fa54f6e2d5736fc08735956006a295df6ba11d0",
+      "size": 51055
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_15.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_15.ogg",
+      "sha256": "22aec72198f8c3f7fc3fea4f1f6c4390119efb529b41c3ca441381c502ec9199",
+      "size": 1202145
+    },
+    {
+      "legacy": "battle/panic_bomber_pce/bgm_stage_15_start.ogg",
+      "file": "battle/tracks/panic_bomber_pce/bgm_stage_15_start.ogg",
+      "sha256": "af6b0071842239cbeccaaca84258275072258cd224dba00b818754998204ce62",
+      "size": 63994
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_battle_item.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_battle_item.ogg",
+      "sha256": "e76b1410264e20c4d9bebf362dfe6c2494aa7f45e536ee8bc8e398fdd4307833",
+      "size": 761670
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_battle_item_start.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_battle_item_start.ogg",
+      "sha256": "3307f8febff89843663b2dab57221ee80c5e062d3906bc5b7d485292cbfdd259",
+      "size": 496651
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_battle_normal.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_battle_normal.ogg",
+      "sha256": "0b1482ff264c6bf4ac5ab9cf914d55ada594f3f1f290c664ae8e1a5d0ab1d12b",
+      "size": 765392
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_battle_normal_start.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_battle_normal_start.ogg",
+      "sha256": "00efa5f025867d392d57f75b985a1625c6bc1892ef04368fd9b0c2dfcea826cc",
+      "size": 202937
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_bonus_challenge_attack.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_bonus_challenge_attack.ogg",
+      "sha256": "ea56e5136f26495ef420ba9842baefce565a0343bdf297e96e40ad0e89c4d975",
+      "size": 769664
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_bonus_challenge_attack_start.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_bonus_challenge_attack_start.ogg",
+      "sha256": "0377535203b3dd6d948805e9c09e7e2ceaf0b6542e917fcbbe5cf2e14a24d97b",
+      "size": 694151
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_bonus_score_attack.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_bonus_score_attack.ogg",
+      "sha256": "6c8bcea960d09f3d70a8ba6781fe4319a71d1168d5d86aed23b35b580e718e84",
+      "size": 932253
+    },
+    {
+      "legacy": "battle/panic_bomber_psp/bgm_bonus_score_attack_start.ogg",
+      "file": "battle/tracks/panic_bomber_psp/bgm_bonus_score_attack_start.ogg",
+      "sha256": "651aad18d340f73096e30d5f3f9ee1e1f24be91e71cf3d6d8af65e996e33a6a7",
+      "size": 442623
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_animal_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_animal_bomber.ogg",
+      "sha256": "dcca675f7987f2b61bc2f3650df6ee63f5586cb95316f6a15d36578b7ff8fb98",
+      "size": 747636
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_animal_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_animal_bomber_start.ogg",
+      "sha256": "d9023875882028e18a9ce36fb9a936a3ae30ad207580c7eafe2ed6eb58b8f272",
+      "size": 161585
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_bagulor.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_bagulor.ogg",
+      "sha256": "79cb0f98941f4fa3365d455198a808afd7d651e865f8bdb059f3e3027d863c58",
+      "size": 1069779
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_bagulor_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_bagulor_start.ogg",
+      "sha256": "b5b22d98aba6a39ac9be821ed21d7773a9cb9c826f625b331a9088b689fc83e5",
+      "size": 95213
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_bomb_gunman.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_bomb_gunman.ogg",
+      "sha256": "b13639d732cc37dcd84ebc8f2f01ddbe32b2ec0b9564f3f8168f87b8ba4e4105",
+      "size": 829893
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_bomb_gunman_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_bomb_gunman_start.ogg",
+      "sha256": "45e3ce8d083c8b8f511033f977ced3652b65006ea452f102e5206c3391839b3e",
+      "size": 180308
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_karaoke_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_karaoke_bomber.ogg",
+      "sha256": "7ed28f8deaf466052809670c132939e05ea04e66713ffcb96f3cd905bf49deb8",
+      "size": 1028315
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_karaoke_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_karaoke_bomber_start.ogg",
+      "sha256": "0af7bae2ba3104bcaae7f3630546713c4934d0fa6226457334f65cd4b05f7331",
+      "size": 188069
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_metal_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_metal_bomber.ogg",
+      "sha256": "2fada4f33ba32818c98d82bfc58d2f35ab290687c6abd1522d7cf1d9978edea5",
+      "size": 822188
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_metal_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_metal_bomber_start.ogg",
+      "sha256": "8680ae3775c48bd10f5869bf8a2af4252f4cf0a0bd4d48f6bee53900bfebbd6a",
+      "size": 117722
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_pretty_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_pretty_bomber.ogg",
+      "sha256": "0cee6fd59ee520cbe32c5af735c264675147a9b329c9e547e58347761df34a49",
+      "size": 759187
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_pretty_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_pretty_bomber_start.ogg",
+      "sha256": "28f2b3b4374501b655397ac7871ff88da8f1352957f8fa51d2de54196675c9c6",
+      "size": 287081
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_raster_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_raster_bomber.ogg",
+      "sha256": "2eca516db92181780fd57901b8ada12ccd0e0c11d98a3354937418819a123ff0",
+      "size": 569751
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_raster_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_raster_bomber_start.ogg",
+      "sha256": "4c34bbea4bc7e327c95557b8ce9ef9e27b383fdbec28e118c17e55981963acee",
+      "size": 189778
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_shadow_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_shadow_bomber.ogg",
+      "sha256": "05171e937f1a2aac39845a58fc2e3a4be57df82c82dc9e78b23b9de8ab34ea45",
+      "size": 697775
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_shadow_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_shadow_bomber_start.ogg",
+      "sha256": "d50f980a7723ea7039c995a1d2620d9ca5be52f25398b3ee8862ad40f7e0e017",
+      "size": 263548
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_space_bomber.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_space_bomber.ogg",
+      "sha256": "046b7bed45a089c976696cc02c1cef17c87dec06f2ef102684501a98a58f1a84",
+      "size": 906256
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_boss_space_bomber_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_boss_space_bomber_start.ogg",
+      "sha256": "47f24b21e123489b704a3586061f15277aaf84467c644bd2ee6fcc0bdd8cc4e8",
+      "size": 151639
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w1_jamaica.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w1_jamaica.ogg",
+      "sha256": "f88d21611d58478b7e22eeec230aca90fded3b23415788ca2e7e9aa4728b5872",
+      "size": 405110
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w1_jamaica_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w1_jamaica_start.ogg",
+      "sha256": "f71e22e6a057bbb953981985e683a22d58f965e9488a9384d872fb16dd47d649",
+      "size": 100804
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w2_england.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w2_england.ogg",
+      "sha256": "bef614d2b034cca9acd030ef121756416f660fa50246408a0bd5a1b9505c3299",
+      "size": 1020237
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w2_england_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w2_england_start.ogg",
+      "sha256": "68447f81db41d45f33143b12277e22749886d0c640381c66bd926568eb13ef0b",
+      "size": 369506
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w3_usa.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w3_usa.ogg",
+      "sha256": "d9eef5dc0ef12c61bc55d5b45432da4bc355ea48f06ab9d166cc1f70c10a9cdd",
+      "size": 585183
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w3_usa_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w3_usa_start.ogg",
+      "sha256": "c1687e9d2e3806f8f585d48e7655392c67c193fa76aee1d859c33a5ca56cf37f",
+      "size": 164158
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w4_kenya.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w4_kenya.ogg",
+      "sha256": "ceacb77403d46f6ac1c1d68c1f1f4fe2700a74851ff31bbe5b4e09ff3b885756",
+      "size": 783504
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w4_kenya_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w4_kenya_start.ogg",
+      "sha256": "2c182a53763d545fd1a0ff53805d9a0ad5eaf6c70113212ff46471d3f9e07403",
+      "size": 116186
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w5_japan.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w5_japan.ogg",
+      "sha256": "fa6375e8880f76b80f3c89c0f69eff763f9d1bbf4c8c5cb25f49df701adc55ae",
+      "size": 387583
+    },
+    {
+      "legacy": "battle/panicbomberw/bgm_stage_w5_japan_start.ogg",
+      "file": "battle/tracks/panic_bomber_w/bgm_stage_w5_japan_start.ogg",
+      "sha256": "a371d4e4ec24901396dcd069f6cab75b347653e285aa676b9cd5330294a9fa64",
+      "size": 97505
+    },
+    {
+      "legacy": "battle/partyeditionA__258208_2430880.ogg",
+      "file": "battle/tracks/bomberman_party_edition/partyedition_a.ogg",
+      "loop_start": 258208,
+      "loop_end": 2430880,
+      "sha256": "96a5debff9a979bdd244fa087636c10a6f1e77fe946b9fbcdd5a514c5019424b",
+      "size": 3588697
+    },
+    {
+      "legacy": "battle/pce94__949992_3429274.ogg",
+      "file": "battle/tracks/bomberman_94/pce94.ogg",
+      "loop_start": 949992,
+      "loop_end": 3429274,
+      "sha256": "f0da967f247917a4c9842e492de80d05d63dd8af15b33c4042e894570925de0a",
+      "size": 5373479
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_01_rock.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_01_rock.ogg",
+      "sha256": "daa372b8c0d9353db9c016d7b3c8592eb10325edce8fdea0b248a058e4918ae3",
+      "size": 505615
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_01_rock_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_01_rock_start.ogg",
+      "sha256": "6252db24f320c3fc5a41296010ac125aa4091c959efafe3ee263fe03d6845473",
+      "size": 191805
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_02_metal.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_02_metal.ogg",
+      "sha256": "70dccfe7149c8c6f0572105991355e46c99b37039e8767e26fc1314269fde3a3",
+      "size": 946174
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_02_metal_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_02_metal_start.ogg",
+      "sha256": "06f1c0ad6f4d578cfe1ee78a675254ae84a3bcfca7bb1ee3c37ef6315b6eaba3",
+      "size": 167323
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_03_remix.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_03_remix.ogg",
+      "sha256": "6e6699dab3ad41104259eb2d8a310722450c9f27d450837d2a1004ff31317507",
+      "size": 880072
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_03_remix_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_03_remix_start.ogg",
+      "sha256": "022a215d915f9d56c4d884e389c2d426bc0d98737c8f69b818d69ba2488b36c3",
+      "size": 179063
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_04_techno.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_04_techno.ogg",
+      "sha256": "6b1f60ccd27742231366ebf47f26a9b7964450f00d9753676b9d14ef7348fa5b",
+      "size": 934429
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_04_techno_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_04_techno_start.ogg",
+      "sha256": "faa7f45100717c3b7315e076ddbccbe12ad1afa8c571e783318fa9e2f9edd456",
+      "size": 199826
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_05_rap.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_05_rap.ogg",
+      "sha256": "a2d0afc3ee7fd25ab04a6ac8b65310e711a261922e1617e4dd86d87492465556",
+      "size": 873144
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_battle_05_rap_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_battle_05_rap_start.ogg",
+      "sha256": "c0224f43b9c389182568249fad4f5b295857acbed1e1f7d89ec967c67fc6f1e7",
+      "size": 187516
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_boss_dealing_with_bagular.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_boss_dealing_with_bagular.ogg",
+      "sha256": "0360d40f9d4d765c0da68ad2a9fc4ef2af17c8282df23b72d43ae498dff0cbf7",
+      "size": 2268393
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_boss_dealing_with_bagular_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_boss_dealing_with_bagular_start.ogg",
+      "sha256": "8c15e70f1b02e2faf983c552aee82435189747e2871505ca320fc39c2cf0629e",
+      "size": 409819
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_bonus.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_bonus.ogg",
+      "sha256": "a15bc688194a97092e81bafb48f75103573cd23ea2ab0c1f64ec521072ced848",
+      "size": 476251
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_bonus_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_bonus_start.ogg",
+      "sha256": "00850049816c6499f328cd74de17e5a120e0809c2c7af5e4c3d7404b223ca0cf",
+      "size": 187114
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w10_bagular_spaceship.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w10_bagular_spaceship.ogg",
+      "sha256": "6d1846fc281e6012b1fee3b4cb0f7d6579aa651ad399052ff0a42f45f1b6c2c6",
+      "size": 1076742
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w10_bagular_spaceship_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w10_bagular_spaceship_start.ogg",
+      "sha256": "82e7f7e59d4c656223d2d61f0305aef32084a93fb8a30712b29d7d1a5d264e09",
+      "size": 188674
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w2_jungle_world.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w2_jungle_world.ogg",
+      "sha256": "bd81601a6aca31906640b1a3e13e84a6d8893701c9dbc158763d3c732cdbad3e",
+      "size": 932174
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w2_jungle_world_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w2_jungle_world_start.ogg",
+      "sha256": "7a462d43969491c22959a4fed7373bcd96da1b988081e90046432bc9e730aaaa",
+      "size": 240692
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w4_spook_world.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w4_spook_world.ogg",
+      "sha256": "6ead7040d77255e7b41163a2aac92007c8a609e372353d4e89726d08501913e6",
+      "size": 1041368
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w4_spook_world_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w4_spook_world_start.ogg",
+      "sha256": "585083655165f5564cdf8c8c11d0c7d4a498711cbe1fae826781baaa4d5e8b9a",
+      "size": 205341
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w5_ice_world.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w5_ice_world.ogg",
+      "sha256": "da800a48d6aa0bb74c930901a8259477a88cd520d462bd5b3b16474ce45275df",
+      "size": 882910
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w5_ice_world_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w5_ice_world_start.ogg",
+      "sha256": "38bf325fda024ad1264b4e2136cdd0cb44111faa8c837aa5b95d9acf8f3bee13",
+      "size": 237034
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w6_lava_world.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w6_lava_world.ogg",
+      "sha256": "ba590fa401243d7381d58248dd50ca7d02b12bfeca3af2948edefa736f6520c8",
+      "size": 773912
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w6_lava_world_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w6_lava_world_start.ogg",
+      "sha256": "a29529480e3ecca6541049e09e8f99c031b4233a08cfed184d6bce5745eb1d8a",
+      "size": 357854
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w8_mech_world.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w8_mech_world.ogg",
+      "sha256": "fed366578b1de9ae0282ee5f569da70c6bbabd3309ae10bde6d719527e2c2d4f",
+      "size": 953508
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w8_mech_world_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w8_mech_world_start.ogg",
+      "sha256": "4150bdc5f9549802f8f3a290c8a6fb0104a4b879676aeddcd83552386f0f08fa",
+      "size": 255743
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w9_future_world.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w9_future_world.ogg",
+      "sha256": "2433eb077d639489dee13174a39445c914b23e8a49ad9c17ad35e299fb3829a2",
+      "size": 1013740
+    },
+    {
+      "legacy": "battle/psp_bomberman/bgm_stage_w9_future_world_start.ogg",
+      "file": "battle/tracks/bomberman_psp/bgm_stage_w9_future_world_start.ogg",
+      "sha256": "0ab65de2bb93c55cbf97ac493a76e2ac959b0c5691d930f5815b6cb7bbf74315",
+      "size": 269232
+    },
+    {
+      "legacy": "battle/quest.ogg",
+      "file": "battle/tracks/bomberman_quest/quest.ogg",
+      "sha256": "ae20e693a69f1c6a4e962d4f0ed179d64c3a6824bc6b48e69dc686e0a39e3f64",
+      "size": 2938948
+    },
+    {
+      "legacy": "battle/saturn.ogg",
+      "file": "battle/tracks/saturn_bomberman/saturn.ogg",
+      "sha256": "9c7d5b927581086d5c63ce1213d0aeae488d76277695d38667e54ed3e2665e0b",
+      "size": 7400773
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_decisive_battle.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_decisive_battle.ogg",
+      "sha256": "1e347e13b6770ed80f7ec345f26de0608cab952eeab16f53052c21f4f56edd96",
+      "size": 1003762
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_decisive_battle_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_decisive_battle_start.ogg",
+      "sha256": "74b8870bd12793ec1c87d5a1906284b92ae0fff10fb8c677fc3e56564e60ca52",
+      "size": 355952
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_floating_castle.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_floating_castle.ogg",
+      "sha256": "d8a17de6b728c8c98debf7bc1d1d6e578909d19fa58212bfda033fea712093e8",
+      "size": 1281845
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_floating_castle_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_floating_castle_start.ogg",
+      "sha256": "a7e71914e5b5df4180fcab7adec049554ee73f4126871de31b3e9ad843648509",
+      "size": 162038
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_flower_garden.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_flower_garden.ogg",
+      "sha256": "e4f7a21c6860dc91ec15cd8ca533400176325a61b0d5ef2df23a11baac0ad6e8",
+      "size": 906701
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_flower_garden_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_flower_garden_start.ogg",
+      "sha256": "5e073e494c2a8c06fae962ad31337924534ae53098fd511299a4bc8fe7eaac38",
+      "size": 131212
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_nature.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_nature.ogg",
+      "sha256": "035ae1a040eb465b4385cd2d94cb083d8b82e5fb967971152c0b77a72f364f3f",
+      "size": 1132827
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_nature_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_nature_start.ogg",
+      "sha256": "affecf5ca13ebd5bcd367e15d2b21db94407e757817555b82ef5899053bdea62",
+      "size": 61822
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_northern_country.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_northern_country.ogg",
+      "sha256": "08a662083e678e4d2bced85389b43b93107fbc414461b1e2306c83160f9f5df7",
+      "size": 981566
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_northern_country_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_northern_country_start.ogg",
+      "sha256": "69c7fefc60c9f779f61c265e736e7aeb564f50bc216c34644d082624bc0151c7",
+      "size": 161373
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_southern_island.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_southern_island.ogg",
+      "sha256": "0455986f401b93560aa1bd8b4cf1981573a0ffd5a7606173ce576dd9fef8c070",
+      "size": 1370670
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_southern_island_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_southern_island_start.ogg",
+      "sha256": "21eb96eb56c16d1864e3cb6dca94529ff31d0c937b43a86aabdcc7abef513a02",
+      "size": 15003
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_unnamed_castle.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_unnamed_castle.ogg",
+      "sha256": "abb120ab99d914ca8ad65e71b16351fcbf9fb7e045891173b58b95761525a277",
+      "size": 1709365
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_unnamed_castle_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_unnamed_castle_start.ogg",
+      "sha256": "0004afd78d989fcf40eee082f6a54e0dadf69508b93be54e7772d549b2bec05d",
+      "size": 5533
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_usual.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_usual.ogg",
+      "sha256": "19b1a50785909393bcc1f8a1ec41e2bc134f3c59d16458ab40eb251e6a31ea3d",
+      "size": 1512894
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_usual_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_usual_start.ogg",
+      "sha256": "43c72459b9294db34c872dc33827c16f1ffe15badacce308ec53a726613b0a45",
+      "size": 4672
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_war_palace.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_war_palace.ogg",
+      "sha256": "010c09a16633b46d9df222a00f49f27c41b7c0a817ba7ec5ba4dc09757b5da43",
+      "size": 1466397
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_war_palace_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_war_palace_start.ogg",
+      "sha256": "891510aa354d519efa07db45bcdde66ba958498ad5055b1a85087c0e6fc0ab1c",
+      "size": 111888
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_wasteland.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_wasteland.ogg",
+      "sha256": "cff8beda04664607abd60f313f90a4a3232499d3414419f36982b18199b1f8d1",
+      "size": 1357625
+    },
+    {
+      "legacy": "battle/saturn_bomberman_fight/bgm_battle_wasteland_start.ogg",
+      "file": "battle/tracks/saturn_bomberman_fight/bgm_battle_wasteland_start.ogg",
+      "sha256": "dfb1344ba0911c9a67c428d49569a92c0ac1314af127e57ab669bf5bcebbd220",
+      "size": 16840
+    },
+    {
+      "legacy": "battle/saturnA.ogg",
+      "file": "battle/tracks/saturn_bomberman/saturn_a.ogg",
+      "sha256": "1db0d4b3096a105d9bd646af59bf4e19f674a41c77bcb429f70cf53fd1df80ea",
+      "size": 7440757
+    },
+    {
+      "legacy": "battle/saturnboss.ogg",
+      "file": "battle/tracks/saturn_bomberman/saturnboss.ogg",
+      "sha256": "80553364e72a0ba665a21713dda6c829e89c574d7c7709e28a02dd740ee3d43d",
+      "size": 5750753
+    },
+    {
+      "legacy": "battle/super/bgm_battle_01.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_battle_01.ogg",
+      "sha256": "b24158d20a2ace2c30a02da7d37cfe0aec5b8b145be6ebd723aedb501738033a",
+      "size": 351537
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w1_peace_town.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w1_peace_town.ogg",
+      "sha256": "82d4415ba07d612b59b6a9db4c29a7f740f9f5b2bd57cf859d3ac2175f604757",
+      "size": 963877
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w1_peace_town_start.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w1_peace_town_start.ogg",
+      "sha256": "754814800de68c5d2d77c113f5dc70f649bdb22437596abea8d3d63f4f61793e",
+      "size": 531468
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w2_suburbs.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w2_suburbs.ogg",
+      "sha256": "c9592664041521420d5044f17dce3c16ccb833a194c2ed84b06299d5367f1020",
+      "size": 532043
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w2_suburbs_start.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w2_suburbs_start.ogg",
+      "sha256": "3a8d7f937d725fdf33a63f7930cdf564e967f137c13080a91b841d54e6967927",
+      "size": 378310
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w3_amusement_park.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w3_amusement_park.ogg",
+      "sha256": "103f587937fa06700d345d530685bbd0b8ca2fdb7c26862de054bc4e6ebdaac6",
+      "size": 615223
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w3_amusement_park_start.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w3_amusement_park_start.ogg",
+      "sha256": "08fd9cb6207d4b7964ba0853c1e1dc1f6af5a077be0154416e8e2343d237a8ea",
+      "size": 313523
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w4_boss_base.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w4_boss_base.ogg",
+      "sha256": "51803fdf4f82a221ce27bf78010fd92a37c9943772e4341c8ad2103438e6ae9e",
+      "size": 664698
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w4_boss_base_start.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w4_boss_base_start.ogg",
+      "sha256": "18b200275b3f51b4d84a03683c8dc76de90ccc974a6f80932439e5916f3af254",
+      "size": 256826
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w5_diamond_tower.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w5_diamond_tower.ogg",
+      "sha256": "f65deb2ae09e0d00b25a4c38c7a829335df04fb66ae790606257047129614d43",
+      "size": 367691
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w5_diamond_tower_start.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w5_diamond_tower_start.ogg",
+      "sha256": "d340d4c7e9a825edfafc4a2d0df39cc332dcd5db9fd2dd06da8f7d9568882a40",
+      "size": 194277
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w6_mechanical_castle.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w6_mechanical_castle.ogg",
+      "sha256": "f528a439600e95ebf8012a147ba25247751fbda8aea02f9ace69c47a799d934e",
+      "size": 547471
+    },
+    {
+      "legacy": "battle/super/bgm_stage_w6_mechanical_castle_start.ogg",
+      "file": "battle/tracks/super_bomberman_1/bgm_stage_w6_mechanical_castle_start.ogg",
+      "sha256": "11f7a7d646c1904ce023ecd1084779095a9045b14c7b626e9660bf9fdb3165f3",
+      "size": 214311
+    },
+    {
+      "legacy": "battle/super2/01_WAV_PCM/bgm_bonus_score_attack.wav",
+      "file": "battle/tracks/super_bomberman_2/pcm/bgm_bonus_score_attack.wav",
+      "sha256": "ba2a71f96931d89f5580ba6e6b5f70dafe23ff8645552bdde207324959b2a641",
+      "size": 10092362
+    },
+    {
+      "legacy": "battle/super2/01_WAV_PCM/bgm_stage_w4_factory_start.wav",
+      "file": "battle/tracks/super_bomberman_2/pcm/bgm_stage_w4_factory_start.wav",
+      "sha256": "d10916a77422d9fe2c4e572988ddec506fdd2c6b81896d47f93af7615419fa05",
+      "size": 1936230
+    },
+    {
+      "legacy": "battle/super2/02_OGG_remultiplexado/bgm_bonus_score_attack.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_bonus_score_attack.ogg",
+      "sha256": "6cfcf1278842c4458cd264cf316c8a13ab44760ec091b9834258b613bc3d7878",
+      "size": 932118
+    },
+    {
+      "legacy": "battle/super2/02_OGG_remultiplexado/bgm_stage_w4_factory_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/remux/bgm_stage_w4_factory_start.ogg",
+      "sha256": "fe9218bf8ecd9e4f69c224c6d42ab521200af98a92e1bd90230b5b35131d49a2",
+      "size": 194582
+    },
+    {
+      "legacy": "battle/super2/bgm_battle_01.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_battle_01.ogg",
+      "sha256": "ed8fe0d5bbe5ba2ec35b2cb4bb570ae5944783245cb95ca0495b554991d2d1f6",
+      "size": 1577560
+    },
+    {
+      "legacy": "battle/super2/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_battle_01_start.ogg",
+      "sha256": "0db03fc4af2e84846f0eca5e9f9e2fe0ee2f85e060efb420e1a014b81fd48721",
+      "size": 147785
+    },
+    {
+      "legacy": "battle/super2/bgm_battle_02.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_battle_02.ogg",
+      "sha256": "be3e01dc33145048857768a4d6cff57b9d95a28cc793e10a9e14584e022c41ca",
+      "size": 556767
+    },
+    {
+      "legacy": "battle/super2/bgm_battle_02_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_battle_02_start.ogg",
+      "sha256": "f1c8526e2d5c1d06d8b319caa3d9398ec78f38bdf8f5cf266eeeffdf86b376c4",
+      "size": 41091
+    },
+    {
+      "legacy": "battle/super2/bgm_battle_03.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_battle_03.ogg",
+      "sha256": "c2c1e490349efe17dca4976d3c9e9a53891ba4b7e214e614920712eb9b0b10d7",
+      "size": 1729491
+    },
+    {
+      "legacy": "battle/super2/bgm_battle_03_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_battle_03_start.ogg",
+      "sha256": "336c2a3b19edbebfc5a820443233d2d0fa87c3799080c6e2a7ab5172aada1dc2",
+      "size": 133331
+    },
+    {
+      "legacy": "battle/super2/bgm_boss_dastardly_bomber.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_boss_dastardly_bomber.ogg",
+      "sha256": "9e96a081148d46ed8f26ca690c398f1876f733281fae1a6a8c5a9985d6b8ceea",
+      "size": 1105771
+    },
+    {
+      "legacy": "battle/super2/bgm_boss_dastardly_bomber_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_boss_dastardly_bomber_start.ogg",
+      "sha256": "c8f66cee0fdc3e5578d054bc01d763f89f199f3202934bbea936893427dfb032",
+      "size": 135016
+    },
+    {
+      "legacy": "battle/super2/bgm_boss_dastardly_machine.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_boss_dastardly_machine.ogg",
+      "sha256": "e922f9386b1c04880acd6bfcab6c0d19c566ae5e091b4a7af33b2e8e50d9d6b6",
+      "size": 1376086
+    },
+    {
+      "legacy": "battle/super2/bgm_boss_dastardly_machine_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_boss_dastardly_machine_start.ogg",
+      "sha256": "c55ebd615493698aeec6ab3fd44c50e2b17f4141fbfb0257f0c21d39dcccd9bf",
+      "size": 118589
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w1_castle.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w1_castle.ogg",
+      "sha256": "e5a4a42fc5d0316b910e7f8789382265a8a4978c37740883e91a30e16c512c85",
+      "size": 1563787
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w1_castle_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w1_castle_start.ogg",
+      "sha256": "4816c4ff74da95ef6cc5521a6c5b0f1ca7f7c1e2010bf7d6534023bac7640109",
+      "size": 150818
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w2_flame.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w2_flame.ogg",
+      "sha256": "d011d5a7cc3a42d4e3c04ab307b000f3c543164bd7ee05517e298acd21cbb59a",
+      "size": 1553900
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w2_flame_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w2_flame_start.ogg",
+      "sha256": "e2b4083ef54148edc9430ec961a7f5b3c0c30aca05940d1dbf80f7bab8e6b2fd",
+      "size": 175468
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w3_amusement_park.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w3_amusement_park.ogg",
+      "sha256": "46b44491824ed5eb2f4021545968220d9b297e9a82a4f414f8af91a85035d899",
+      "size": 770613
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w3_amusement_park_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w3_amusement_park_start.ogg",
+      "sha256": "1b9cbd928373c1f0acf3e3f844d4a5f694d659091b8199f45a21c3113388bc18",
+      "size": 140195
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w4_factory.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w4_factory.ogg",
+      "sha256": "2c6b03e267ad1f0beae88ded66830dc95c3fd31c3aa064ccd24f575fd4f976f9",
+      "size": 1718546
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w4_factory_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w4_factory_start.ogg",
+      "sha256": "8832ddaa702df9e54aaa35f0881fdb4dda14cd153bcf02c5eadbb01502264db2",
+      "size": 194829
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w5_dark.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w5_dark.ogg",
+      "sha256": "d69606fbe8ff154a70b581ae75156dc55d7e65b70a3d2921afec35191b4c2bb6",
+      "size": 2125359
+    },
+    {
+      "legacy": "battle/super2/bgm_stage_w5_dark_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/bgm_stage_w5_dark_start.ogg",
+      "sha256": "19dc5ee8ec06321a188ed4c2ba95d25f5bd2066aa608a2be8d70c3041865304e",
+      "size": 134508
+    },
+    {
+      "legacy": "battle/super2/Nueva carpeta/bgm_stage_w4_factory_start.ogg",
+      "file": "battle/tracks/super_bomberman_2/alternate/bgm_stage_w4_factory_start.ogg",
+      "sha256": "8832ddaa702df9e54aaa35f0881fdb4dda14cd153bcf02c5eadbb01502264db2",
+      "size": 194829
+    },
+    {
+      "legacy": "battle/super5/bgm_battle_01.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_battle_01.ogg",
+      "sha256": "a5aa6981fa7c2ac9a98de1dcd2614ccfe210ba0c4067ce28311a4a13b780aea8",
+      "size": 1235733
+    },
+    {
+      "legacy": "battle/super5/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_battle_01_start.ogg",
+      "sha256": "0d8f513b4c43c6e651209cf051f193236ad42fcb09a91fb89fe3560cd65963fc",
+      "size": 308079
+    },
+    {
+      "legacy": "battle/super5/bgm_battle_02.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_battle_02.ogg",
+      "sha256": "0f25ced12ebb21a4098aedee0148f4711c346fc3fb9da2d0bb00d4512f0c1216",
+      "size": 1063788
+    },
+    {
+      "legacy": "battle/super5/bgm_battle_02_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_battle_02_start.ogg",
+      "sha256": "b94f819bd49779bcab74b8c38e81f98243d025e98d1ba69e97eb64b8b775ab76",
+      "size": 106182
+    },
+    {
+      "legacy": "battle/super5/bgm_boss_01.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_boss_01.ogg",
+      "sha256": "abf6fed663dce677c5adcac4aad69a6fa7bbc269397c3876b947888a54d82935",
+      "size": 779200
+    },
+    {
+      "legacy": "battle/super5/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_boss_01_start.ogg",
+      "sha256": "dc821e34e2c1b5ac95684f43b290dab1a6bcd29821835d37a3e87cb16faf2323",
+      "size": 90874
+    },
+    {
+      "legacy": "battle/super5/bgm_boss_imposter.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_boss_imposter.ogg",
+      "sha256": "6ce7d3354d749ceef8d0d687301874cc4deecee1389d045a9aa68b9fe490f8aa",
+      "size": 1074106
+    },
+    {
+      "legacy": "battle/super5/bgm_boss_imposter_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_boss_imposter_start.ogg",
+      "sha256": "dc2991f4d792372224268c2da28afdbf5d607c0d955e8fae471bc9316d667a76",
+      "size": 114476
+    },
+    {
+      "legacy": "battle/super5/bgm_boss_master_of_time.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_boss_master_of_time.ogg",
+      "sha256": "00785b8430e847b4837cde725392750db701b7245dc2def9c99841df34e47cfe",
+      "size": 2200841
+    },
+    {
+      "legacy": "battle/super5/bgm_boss_master_of_time_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_boss_master_of_time_start.ogg",
+      "sha256": "3516b51b1f0ce01b2caf4f38cb1ca6bdebd9162695d7b2793e3352e4596d2adc",
+      "size": 140428
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w1_techno_town.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w1_techno_town.ogg",
+      "sha256": "94f339ba6912c9a3095b20345c372c0bddbce74bbc3b569a5e171ce2e05e985c",
+      "size": 1098046
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w1_techno_town_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w1_techno_town_start.ogg",
+      "sha256": "0dc6e0540edb1224f25d3f5331ca4be61fe79577f03fbf2d87da05eeb5411741",
+      "size": 389223
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w2_space_station.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w2_space_station.ogg",
+      "sha256": "3a14ecc57e540441d6fa2dcee6cf95e59e79460d2527c35567dd014b98209bce",
+      "size": 1441280
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w2_space_station_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w2_space_station_start.ogg",
+      "sha256": "a181e9b12b36e0b73c74ae85e0f1e16e29e77fc8beaecdc337678ed964b27116",
+      "size": 215575
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w3_five_planets.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w3_five_planets.ogg",
+      "sha256": "cb2f3f8f22be4cd764217a603a4338bef67119c1b75ef57d6165ac53202cb010",
+      "size": 1028842
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w3_five_planets_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w3_five_planets_start.ogg",
+      "sha256": "387990a53a285258ca88a58a49ffd22c29f22d6f8a50d616137f0b744774b35f",
+      "size": 288808
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w4_time_warp.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w4_time_warp.ogg",
+      "sha256": "907e70298fbe20a3168b328817ebef00d3f270534da2574c1214fc0d8a51252d",
+      "size": 1302706
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w4_time_warp_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w4_time_warp_start.ogg",
+      "sha256": "4d467b316b4776f1950ce430af0205468dd49e159d7e3fc88553f0bf2f90d7e6",
+      "size": 132315
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_1_radio_tower.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_1_radio_tower.ogg",
+      "sha256": "feb2c8bf1815142059a323f6de1777a789c5cc99153fdb5d173a653ff599f079",
+      "size": 634319
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_1_radio_tower_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_1_radio_tower_start.ogg",
+      "sha256": "8c5b0efb163645d8c4ae4b3235cf627b3dc9b6b11ead6541951f06cda33c52a7",
+      "size": 201399
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_2_music_box.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_2_music_box.ogg",
+      "sha256": "4dc86709eaa89aff15c62df4eec2b79bc10f681b0bc52b78f488e3e81f1e17fe",
+      "size": 1179125
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_2_music_box_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_2_music_box_start.ogg",
+      "sha256": "a37e9a997ac1156937ad3c4008e0087005f94c7d59f37369d9629010f2f02dbc",
+      "size": 137350
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_3_night_carnival.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_3_night_carnival.ogg",
+      "sha256": "0344ec51344441c43592e79e958059e30bedc61a398adff4d4a71f7107b609e6",
+      "size": 799570
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_3_night_carnival_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_3_night_carnival_start.ogg",
+      "sha256": "d5fb4baf29abfb7b7d1b35e43fdd62ec9a9669b9fb53be044101f8c25966d4d3",
+      "size": 207201
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_4_nuts_and_bolts.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_4_nuts_and_bolts.ogg",
+      "sha256": "0eb07e2efba95b78211d4af9c59b5d939f3d7ec21e4316fd90286315855a8173",
+      "size": 1362452
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_4_nuts_and_bolts_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_4_nuts_and_bolts_start.ogg",
+      "sha256": "9822712c3bbf9a277ff0e33fcc2f4ee3f5079665f6a7fea6b365eb9b729c6b92",
+      "size": 198077
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_5_machinery.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_5_machinery.ogg",
+      "sha256": "2e15a85f0dc17136a376ff96726427ec479228cc52484b76d357b3a07171bdba",
+      "size": 1151341
+    },
+    {
+      "legacy": "battle/super5/bgm_stage_w5_5_machinery_start.ogg",
+      "file": "battle/tracks/super_bomberman_5/bgm_stage_w5_5_machinery_start.ogg",
+      "sha256": "0f2472556295d67a7e4065cdb5e8d52217d8e3292f26c4f7ec1a89a10f1826a3",
+      "size": 259701
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_battle_01.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_battle_01.ogg",
+      "sha256": "5063507ccb7c7d33152177716a9bdc7e0f9e59924859fcdde9adcf1f15a8f592",
+      "size": 1334957
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_battle_01_start.ogg",
+      "sha256": "4a420cdf3d421257aecbc7e19181ebdb20bd2a8c73c497345f7f5d746343f6a9",
+      "size": 270574
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_boss_01.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_boss_01.ogg",
+      "sha256": "5cc0c3269a58a57d28205be54f4b7b0497e070db50a1508af2eee66f36ff0a52",
+      "size": 428912
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_boss_01_start.ogg",
+      "sha256": "674aa9800653257c9289b5a5da3946d73369671af72d3e0e5844073aa5d47ad4",
+      "size": 164778
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_boss_02.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_boss_02.ogg",
+      "sha256": "349fa79656de13293f7b99e76fe4f1ce29d2b533fc230ff5f85a5415d96bba31",
+      "size": 325555
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_boss_02_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_boss_02_start.ogg",
+      "sha256": "f4a8b50cedd75852632f28a71141534420f8eba11889eb2792dbed028779ea9f",
+      "size": 325115
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w1_subaru.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w1_subaru.ogg",
+      "sha256": "9331a3e0518a3bba6eadd013182019510314c001a0dce726fc89c22f70481bf9",
+      "size": 1193478
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w1_subaru_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w1_subaru_start.ogg",
+      "sha256": "4eb9deff1fd9fde0085c1d246c34f79b90305739ecd8ac3faa04813ed1cc92ff",
+      "size": 78604
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w2_murod.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w2_murod.ogg",
+      "sha256": "538743e136fe84cf5491751835539da1daed8adec69f923130c4c34316b7b3ca",
+      "size": 638001
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w2_murod_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w2_murod_start.ogg",
+      "sha256": "3828eebaabe42947bb0d7821d097abdb353379f61906967d1d57422d39b9820d",
+      "size": 270349
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w3_aquanet.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w3_aquanet.ogg",
+      "sha256": "6aebbdc8d0633d3d8e361ce5ef4c8c7a1d40ce6fb52ebaf9828ef72b8eb85611",
+      "size": 694666
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w3_aquanet_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w3_aquanet_start.ogg",
+      "sha256": "1ba721f156eafd17c1b14cc057077338b9d0801a1e633da1b3d89df959612531",
+      "size": 241782
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w4_pyrmid.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w4_pyrmid.ogg",
+      "sha256": "ba233d55536c64bce5ecb05d846e554e00355e79095e99fe7ccbdbb8afa7aa4d",
+      "size": 1059147
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w4_pyrmid_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w4_pyrmid_start.ogg",
+      "sha256": "6cb1459e47680647bfb854b2d2726f7ef9f9bf4d3f30f028e1d2bd2662a9b769",
+      "size": 148180
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w5_siren.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w5_siren.ogg",
+      "sha256": "d94721439aceea8e7deec02cab131a118b4d3584e232b4eac31071d52469b938",
+      "size": 967771
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w5_siren_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w5_siren_start.ogg",
+      "sha256": "46803a71a5b5ff4c8e34236e1cc3ad6ecf982c05d414adefe3f0e6eb77df9466",
+      "size": 143430
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w6_boss_base.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w6_boss_base.ogg",
+      "sha256": "c1671fc0d5ec7f18cd31e8234a14176241d0574a243721d665af1c905602dd17",
+      "size": 683813
+    },
+    {
+      "legacy": "battle/superbomberman3/bgm_stage_w6_boss_base_start.ogg",
+      "file": "battle/tracks/super_bomberman_3/bgm_stage_w6_boss_base_start.ogg",
+      "sha256": "5874d54dd533b6a58a5709172e3782774a1e903bcc7683d38236dd12fa790581",
+      "size": 131889
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_battle_01.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_battle_01.ogg",
+      "sha256": "6b58e599ec50a772f42664aa4d57b5a52faa11dd0fa32b0e858ee0a47cb776a4",
+      "size": 1310806
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_battle_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_battle_01_start.ogg",
+      "sha256": "0be756296dbabbbe08a82f5243608ba38472ace1af7598b7f4e994e98e5a114e",
+      "size": 161441
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_battle_champions.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_battle_champions.ogg",
+      "sha256": "de51b3740b378f0ba5ccce5a8eb9206d85d7b3c9e13a6ef3075ea5797f3b1fcf",
+      "size": 1065129
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_battle_champions_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_battle_champions_start.ogg",
+      "sha256": "34eba3010f7f055b881e9f706113b087c1146d9b10ed35c468f4c89e83068738",
+      "size": 48061
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_boss_01.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_boss_01.ogg",
+      "sha256": "fba9d77e80554bef59f3b4f5bcd9793c956aab066ab98efcb83379a883ba5c90",
+      "size": 422643
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_boss_01_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_boss_01_start.ogg",
+      "sha256": "7f0653b09d4016f57de43445a1f4764d2ecf104c69e4e3153c15e2bfd9f5753b",
+      "size": 83890
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_boss_02.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_boss_02.ogg",
+      "sha256": "fa2083d8218c794f3f121802116c382d507d715aa48342201eda6e98d52850b5",
+      "size": 321324
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_boss_02_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_boss_02_start.ogg",
+      "sha256": "1da1074aacca78c78bbcfee5d59f5c691598f337b10673648b8fc9ac5efcbdd3",
+      "size": 76531
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_bonus.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_bonus.ogg",
+      "sha256": "d7a8028d0390f5d4163da2e11d433c42eb1d1bddcf1916fc196ca4d5b996dc2f",
+      "size": 437103
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_bonus_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_bonus_start.ogg",
+      "sha256": "a58c744d9f34b8d0d453d2c8ffd7f7f77c0bdf97a717404a6fcf5fb3cbbde2bb",
+      "size": 120082
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w1_prehistoric.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w1_prehistoric.ogg",
+      "sha256": "e79ee849551a61349125ad1511e8aae1cec3385c0fd93af6dadd95b76378546d",
+      "size": 1084664
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w1_prehistoric_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w1_prehistoric_start.ogg",
+      "sha256": "5df33bafa5da84efea0363929abea373c475b310c72e3f5550b04ba6f8e43fd5",
+      "size": 147633
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w2_edo_japan.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w2_edo_japan.ogg",
+      "sha256": "3cad1f6ca44193a52ca92e949e0518a3728641e0006aaf0de182cc0de29cf7f7",
+      "size": 1114675
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w2_edo_japan_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w2_edo_japan_start.ogg",
+      "sha256": "74c54147f4da5e4672dd54da87aea8189cd21ed8737072a0248da4b06fdae9fe",
+      "size": 169502
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w3_modern_city.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w3_modern_city.ogg",
+      "sha256": "f25449ef8ad3df444f3e5ba5ca07e468eba08f9751be11ed9b3d95463cab75ac",
+      "size": 938767
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w3_modern_city_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w3_modern_city_start.ogg",
+      "sha256": "954d578668673750453165b7fc7111bbe35179c95922b007596e86b511074c2a",
+      "size": 118850
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w4_hyper_space.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w4_hyper_space.ogg",
+      "sha256": "74ef305276559c857b4f922a672607e8d9cdd830b43e75f51089356d19427691",
+      "size": 967769
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w4_hyper_space_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w4_hyper_space_start.ogg",
+      "sha256": "210a85ae9145a895b6406c8e9632070dbdea97172f264418c1e0bb0b105eaa82",
+      "size": 120186
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w5_boss_base.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w5_boss_base.ogg",
+      "sha256": "2d6fcd3e328c67984247b514efadfead254cc13703d62e5a89dc41eeb4b638c5",
+      "size": 693799
+    },
+    {
+      "legacy": "battle/superbomberman4/bgm_stage_w5_boss_base_start.ogg",
+      "file": "battle/tracks/super_bomberman_4/bgm_stage_w5_boss_base_start.ogg",
+      "sha256": "042078302d6713cbcf6f4ae661dddecc0b113da3e872d8e19023d15b40c0d674",
+      "size": 124723
+    },
+    {
+      "legacy": "battle/superrA__410516_3278423.ogg",
+      "file": "battle/tracks/super_bomberman_r/superr_a.ogg",
+      "loop_start": 410516,
+      "loop_end": 3278423,
+      "sha256": "c61da5185016b673cf359f638d69a5f978fbc13a6f1c3911cf8567b223ddd5e0",
+      "size": 4764369
+    },
+    {
+      "legacy": "battle/superrB__330678_3241277.ogg",
+      "file": "battle/tracks/super_bomberman_r/superr_b.ogg",
+      "loop_start": 330678,
+      "loop_end": 3241277,
+      "sha256": "f3b4458cd95cae0f69aca00ab41cd599d90146c92e3fc9993989b543c15ee21b",
+      "size": 4651075
+    },
+    {
+      "legacy": "battle/superrC__326860_3315284.ogg",
+      "file": "battle/tracks/super_bomberman_r/superr_c.ogg",
+      "loop_start": 326860,
+      "loop_end": 3315284,
+      "sha256": "82ca6d46b9bf7eabda80d4f9df58c9806a9a9531aff689d8a2412bc9873666fc",
+      "size": 4791518
+    },
+    {
+      "legacy": "battle/tournament.ogg",
+      "file": "battle/tracks/bomberman_tournament/tournament.ogg",
+      "sha256": "58d8c615b9b3a38da05f9ae03a1d9f642fe092f69670f9cbe52a9cebf3803d32",
+      "size": 2215843
+    },
+    {
+      "legacy": "battle/world__1169845_5251619.ogg",
+      "file": "battle/tracks/bomberman_world/world.ogg",
+      "loop_start": 1169845,
+      "loop_end": 5251619,
+      "sha256": "42f900b62a0feda449f9354e8233f5ae09244143ea7e736d8ced237ba264632f",
+      "size": 7741464
+    },
+    {
+      "legacy": "battle/worldACB__385081_1924126.ogg",
+      "file": "battle/tracks/bomberman_world_arcade/world_acb.ogg",
+      "loop_start": 385081,
+      "loop_end": 1924126,
+      "sha256": "31d50b0d3fee532afafb2d1a220ab035218fcb7a6434f144c22ff9296b32c132",
+      "size": 1807202
+    },
+    {
+      "legacy": "battle/worldPSX__1169845_5251619.ogg",
+      "file": "battle/tracks/bomberman_world_psx/world_psx.ogg",
+      "loop_start": 1169845,
+      "loop_end": 5251619,
+      "sha256": "d4c9a71a6a9691cf01b46295d64bdb3dee87e5a8c3778758babfa86f0680f26d",
+      "size": 7737900
+    },
+    {
+      "legacy": "battle_draw.ogg",
+      "file": "battle/events/draw.ogg",
+      "sha256": "c9decb6e84f9a784f3179a0286d08b58c6ddbc63dbcdd6e1f7d001d03498f564",
+      "size": 66304
+    },
+    {
+      "legacy": "battle_menu__172032_3593674.ogg",
+      "file": "battle/events/menu.ogg",
+      "loop_start": 172032,
+      "loop_end": 3593674,
+      "sha256": "c6390cfac1734796c4c1a2e1d7cdb5b898c6bf478b9106c91e24dab3ece5d687",
+      "size": 1543686
+    },
+    {
+      "legacy": "battle_scoreboard.ogg",
+      "file": "battle/events/scoreboard.ogg",
+      "sha256": "dcfc83dd7c2fb0f63606c233212c5e102534e2ee85ec63fd5140b5a6584f6ee5",
+      "size": 47473
+    },
+    {
+      "legacy": "battle_start.ogg",
+      "file": "battle/events/start.ogg",
+      "sha256": "99fbe5a1e68f5a7701dd1d7f8926a2c94e73e9dd0ff51eef64f056892a46c550",
+      "size": 48242
+    },
+    {
+      "legacy": "battle_victory.ogg",
+      "file": "battle/events/victory.ogg",
+      "sha256": "3256da6678a28b2a987519b7d0f329babc42b7405a7977c696619241b6fff5f0",
+      "size": 2323719
+    },
+    {
+      "legacy": "item_help.ogg",
+      "file": "menus/item_help.ogg",
+      "sha256": "5aac3126d785c6384c8493554da8e3ab536dc320350c5c233df6d815ed664fe3",
+      "size": 4438342
+    },
+    {
+      "legacy": "main_menu__43008_1003235.ogg",
+      "file": "menus/main_menu.ogg",
+      "loop_start": 43008,
+      "loop_end": 1003235,
+      "sha256": "71611912595b1b5c1f978dea33fc695e2db1d86ece910ea12bed811c40972aa2",
+      "size": 551890
+    },
+    {
+      "legacy": "menus/credits_menu.ogg",
+      "file": "menus/credits_menu.ogg",
+      "sha256": "a0612f0669d0104b6a983cc6b96a4699fd279e3f4998efe3debb097171a2552f",
+      "size": 2667094
+    },
+    {
+      "legacy": "menus/intro_mod.mp3",
+      "file": "menus/intro_mod.mp3",
+      "sha256": "7e2c4ed748595d66f6b779202493295293c50aeb39692bbaf138e2a56e7bb949",
+      "size": 2523782
+    },
+    {
+      "legacy": "online_lobby__57344_1878909.ogg",
+      "file": "online/lobby.ogg",
+      "loop_start": 57344,
+      "loop_end": 1878909,
+      "sha256": "8eb3117b550123330a023ed4dd3b5316d410cfbb77fe3b858e35638a19db0c99",
+      "size": 845610
+    },
+    {
+      "legacy": "online_results__640217_5414962.ogg",
+      "file": "online/results.ogg",
+      "loop_start": 640217,
+      "loop_end": 5414962,
+      "sha256": "c784fbc730481f9224be2370ba6e905d982e17fc0c5ad950ea13c6450239d6cf",
+      "size": 2087273
+    },
+    {
+      "legacy": "options.ogg",
+      "file": "menus/options.ogg",
+      "sha256": "1f8940227eac18e3cdaf87e2ee9449b93e046869ba4b9338fae628046b5fd651",
+      "size": 703434
+    },
+    {
+      "legacy": "redial__288904_1873719.ogg",
+      "file": "battle/tracks/bomberman_hero/redial.ogg",
+      "loop_start": 288904,
+      "loop_end": 1873719,
+      "sha256": "ede2c9a951f9c05c1ba3e23182965a30fb01d5b18e505d7d04ff45c6a4dd44eb",
+      "size": 1019071
+    },
+    {
+      "legacy": "resource_menu.ogg",
+      "file": "menus/resource_menu.ogg",
+      "sha256": "9d5c0317c9abcf65b9ceb3ea61ba6f54bb6e65cefe058e0b248d3303793b17a6",
+      "size": 657797
+    },
+    {
+      "legacy": "shop__76283_1173581.ogg",
+      "file": "menus/shop.ogg",
+      "loop_start": 76283,
+      "loop_end": 1173581,
+      "sha256": "c6547c6c8bffb29e869c1c0f361578700c71303641ce54d676ec380916661ca8",
+      "size": 676405
+    },
+    {
+      "legacy": "title.ogg",
+      "file": "menus/title.ogg",
+      "sha256": "03fd3a842a6f594cba0b9ba343efd9de007938667d9bbfe027b2a0d84c2d78ad",
+      "size": 632516
+    },
+    {
+      "legacy": "turbo_bonus.ogg",
+      "file": "turbo/bonus.ogg",
+      "sha256": "1a440947887fc675755d25a55b7581549fa45bdb17f2a311be7056e5c061191d",
+      "size": 175649
+    },
+    {
+      "legacy": "turbo_defeat.ogg",
+      "file": "turbo/defeat.ogg",
+      "sha256": "1f29f31db04ca9fa83a73545ab929f2a8a7c9793303c1209c3cee71e6d833f60",
+      "size": 39222
+    },
+    {
+      "legacy": "turbo_ending.ogg",
+      "file": "turbo/ending.ogg",
+      "sha256": "6eba20a53cb17ed1caaee174329c11b8c00f90ad153b4bea82ca7521dd920eb2",
+      "size": 1515049
+    },
+    {
+      "legacy": "turbo_gameover.ogg",
+      "file": "turbo/game_over.ogg",
+      "sha256": "d200ea7d65dc2dc2de1ac1db9b76ec8cd6c854d2c97369f0a19a5e8eb8ddff8d",
+      "size": 95154
+    },
+    {
+      "legacy": "turbo_menu.ogg",
+      "file": "turbo/menu.ogg",
+      "sha256": "22046d3ab9711f1644742d1ca903d93126a468e7a674d294f60da3fe1b30c7fe",
+      "size": 1064259
+    },
+    {
+      "legacy": "turbo_power.ogg",
+      "file": "turbo/power.ogg",
+      "sha256": "1c864e879f2347e358d32bcfa3a66941bb2be2a964221d0605941adb233e7f9c",
+      "size": 103418
+    },
+    {
+      "legacy": "turbo_stage.ogg",
+      "file": "turbo/stage.ogg",
+      "sha256": "62e6b67ec09546f35494b1330a4fb9a98162b7ec5bc8d2e1cd173729530894f8",
+      "size": 105566
+    },
+    {
+      "legacy": "turbo_stageclear.ogg",
+      "file": "turbo/stage_clear.ogg",
+      "sha256": "65a58de4c04ea8f8c4642d31b2dbd13d66cd88de207c1dfd9517332d272fc601",
+      "size": 45151
+    },
+    {
+      "legacy": "turbo_stagestart.ogg",
+      "file": "turbo/stage_start.ogg",
+      "sha256": "9c70e90ca3eb1b6e71f7889a73342f85341f655e1b4443be3bd3f26b31f9cd7b",
+      "size": 48156
+    }
+  ]
+}
